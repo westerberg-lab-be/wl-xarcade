@@ -182,15 +182,15 @@ Raspberry Pi's SC1566 and the module PIM722 (section 4).
 | (with the camera) | the camera's GPIO cord with open ends | The adapter from the camera's own connector to J11 pin 2 and to that ground. **Not on the order: the camera is not chosen, and its connector decides the cord** |
 | 1803578, 1803594, 1803581, 1803633 | MC 1,5/n-ST-3,81 plugs for J4, J5, J9, J10 | all Active, ≥ 3 731 in stock |
 | 1757019 | MSTB 2,5/2-ST-5,08 plug for J11 | Active, 50 008. Its pitch differs from J4's plug, so the two cannot be swapped (K6). |
-| 1407285 | M12 A-coded 8-pos cable, shielded, 2 m | the front-module cable (R40). Active, stock not shown. |
-| 1556854 | M12 8-pos female panel feed-through | Active, stock not shown |
+| 1407285 | M12 A-coded 8-pos cable, shielded, 2 m | the front-module cable (R40). Active, stock not shown. **2026-12-27: none at DigiKey, not sold at Farnell.** It is a plug-to-socket cable (male to female); nothing equal was found in stock at DigiKey. To look at: RS 859-2342, Phoenix Contact, 8-way male to female, 1.5 m (not compared). |
+| 1556854 | M12 8-pos female panel feed-through | Active, stock not shown **2026-12-27: none at DigiKey or Farnell.** Candidate: TE **T4131012081-000**, A-coded 8-pole female, solder cups, 2 A, 30 V, IP67, 2 767 at DigiKey, $16.54. Its nut is on the front, not the rear: check its hole and the panel before buying. |
 | NBB75FI × 2 | Neutrik insulated BNC female-to-female feedthrough, panel mount | **R76, first choice**, with the cable below: J12 and J8 to the back box's wall (two, not four: R77). **Buy nothing until the box's depth and panel thickness are known.** **The shell must be insulated from the panel** (it is DGND; the box may be earthed). Neutrik: "Isolated panel mount (solves potential grounding problems …)", "Insulation resistance > 5 GΩ", "Dielectric strength 1,5 kVdc", rated < 50 V; it does not say between which parts the two figures hold, so bring-up 2.8 measures it. 75 Ω, harmless at these lines' speeds. Panel hole Ø12.7 +0.1/0 with a flat 5.6 ± 0.05 from the centre; 34 mm long, 11 mm of it each end; 16 mm hex, so 18.5 mm across the corners. **The drawing gives no maximum panel thickness.** DigiKey Active, $13.35, 165 in stock (2026-12-13) |
 | 415-0028-012 × 2 | Cinch Johnson cable, SMA straight plug to BNC straight plug, RG-316, 12 in | **R76, first choice.** The BNC plug mates the feedthrough's inside end, the SMA plug the board's jack. Its SMA plug is Cinch's 142-0403-011 (the maker's cable guide): 5/16 in nut, 17.9 mm long. That drawing says 7–10 in-lb, the jack's datasheet 0.57 N·m (5 in-lb): use the jack's. DigiKey Active, $27.33, 282 in stock (2026-12-13). Same series: 6 in ($26.66, 140), 500 mm ($28.80, 29) |
 | SM-BF50+ | Mini-Circuits adapter, SMA male to BNC female | **R76,** bench only. DigiKey Active, 1 414 in stock (2026-12-13). Not on two neighbouring jacks at once |
 | DSTCP-ST × 2 | L-com ST dust cap, for the two HFBR-2412TZ ports (U17, U18) | **Opaque (metal or black), never clear:** room light through a clear cap can make the witness receiver read "armed and idle" (wl-xreward contract s4). DigiKey 5073-DSTCP-ST-ND: black rubber, Active, 652 in stock, $7.62 (2026-12-19). L-com's page says only "plastic" and gives no colour, so check the cap is black and opaque on arrival. If it is not, L-com FOC-STMSC (metal cap and chain, $11.39) replaces it. |
 | 472706201 × 4 | C&K hex nut, 3/8-32 UNEF-2B, 2.29 mm thick | One per HFBR port (U16-U18, U22), no washer: the box wall must be <= 2.81 mm. DigiKey CKN1828-ND, Active, 2 195 in stock, $0.82 (2026-12-19). |
-| FODSTC50-03 | L-com ST-ST duplex cord, 50/125 OM2, 3 m | Reward (U16) and witness (U17). OM2 to OM4 all work. Length assumed until the box is known. l-com.com, 2026-12-19; price, stock and status UNVERIFIED. |
-| FCA-M2SR-STST-03M × 2 | L-com ST-ST simplex cord, 50/125 OM2, 3 m | Status (U18), and the stop light (U22). l-com.com 2026-12-19: $10.09, 2 to ship. Length assumed. |
+| FODSTC50-03 | L-com ST-ST duplex cord, 50/125 OM2, 3 m | Reward (U16) and witness (U17). OM2 to OM4 all work. Length assumed until the box is known. l-com.com, 2026-12-19; price, stock and status UNVERIFIED. **2026-12-27: none at DigiKey.** Candidate: UNC Group **FJ5GSTST-03M**, ST-ST duplex, 50/125 OM3, 3 m, 92 in stock, $12.86 (listing read, data sheet not). |
+| FCA-M2SR-STST-03M × 2 | L-com ST-ST simplex cord, 50/125 OM2, 3 m | Status (U18), and the stop light (U22). l-com.com 2026-12-19: $10.09, 2 to ship. Length assumed. **2026-12-27: none at DigiKey in 1, 2, 3 or 5 m.** A second FJ5GSTST-03M has the two fibres, if its pair can be parted: the stop light's is a cord of its own, marked STOP. |
 | USB2AC1M | StarTech USB 2.0 cable, A male to C male, 1 m, shielded | J14 (the stop and status port, R79, R124) to a **Type-A** port on the **kiosk's PC, not the recorder**. The length is assumed until the box is known. DigiKey 5214-USB2AC1M-ND, Active, 46 in stock, $17.13 (2026-12-19). |
 | NC3FD-LX-BAG | XLR 3-pole female panel receptacle | Active, 271. Do not fit its optional pin-1-to-shell link. |
 | NC3MXX | XLR 3-pole male cable plug | Active, 643. **Its shell must not be linked to pin 1** (review K7). Neutrik's datasheet (17.06.2025) gives a zinc die-cast shell and no shell contact, so nothing in the plug links them. The cable builder must not add one. |
@@ -273,13 +273,18 @@ Send these with the order, besides U1's and J1's notes in §2.
 
 ## 7. Before paying
 
+**The board does not wait for phase 0** (the owner, 2026-12-27: "no first measurements. i want a complete board"),
+and the box is built around the board. What the order itself needs is the owner's yes to the quote, points 1 to 5,
+and a PGA2350 to send to PCBWay. On 2026-12-27 DigiKey had none of it (about 5 weeks) and Anodas called it temporarily
+out of stock; Pimoroni's own shop could not be read by a script, so a person has to look.
+
 1. The quote says 4 layers, 1.6 mm, ENIG, **outer copper 1 oz and inner copper 1 oz**, 5 boards,
    1 of them assembled.
 2. The PGA2350's headers are on its underside, the short 2.54 mm tails pointing down, away from
    the module. Pad A1, the corner next to GP0/GP1/GP2, is marked on the module before it is sent.
 3. J1 is on the **bottom** in PCBWay's preview, and its pin 1 (the square pad, at (108.37, 104.77)) is where the board has it: **look at J1's side and turn in their preview before paying.** KiCad's file gives a bottom part's turn as the board does. PCBWay's help page says positions are read from the top for both sides, but not which way a turn counts, how a part lies at 0 degrees or where its pin 1 is then, so the file alone doesn't settle it.
 4. D1, U11, the clamps and other diodes (D5–D16) and the ICs are turned as on the board in PCBWay's preview.
-5. Stock on the day: R49 (349 on 2026-12-07), J1 (165) and the SMA jacks (2 000 on 2026-12-13).
+5. Stock on the day, the tightest first (2026-12-27): J1 (164), U15 (255), the SMA jacks (314), Q1 to Q5's AO3400A (767), U9 (769), F1 and F3 (866).
 6. The fibre parts (R77, R79, R125): U16, U22, U17 and U18 (HFBR-1414TZ ×2, HFBR-2412TZ ×2) are **through-hole**,
    marked THT on PCBWay's BOM and **assembled by PCBWay**; only U1 is consigned. U15 (TPS7B8150),
    U19 (CP2105) and J14 (the second USB-C) are surface-mount. The quote still says 5 boards,
@@ -288,11 +293,11 @@ Send these with the order, besides U1's and J1's notes in §2.
    never clear** (DSTCP-ST ×2; a clear cap lets room light read as "armed, idle"), four C&K
    472706201 nuts, a duplex and two simplex 50/125 ST-ST cords, and the USB cable for J14 (USB-A end to
    the kiosk PC). Two BNC feedthroughs and two cables, not four.
-8. **The owner's items before the order** (wl.yaml `next`; none can be done from this repository):
-   - the **UNVERIFIED rows** of §3 and §4 (TPS7B8150QDRVRQ1, HFBR-2412TZ,
-     FODSTC50-03): read each product page for status and stock before paying;
+8. **The owner's items** (none can be done from this repository). Since 2026-12-27 none of them holds the board's order: they
+   belong to the module, the cords and the box, and the caliper check comes before the module is pinned:
+   - the **fibre cords' order codes** (§4: FODSTC50-03 had no stock on 2026-12-27);
    - the **fibre cord lengths**, assumed to be 3 m (FODSTC50-03 and its simplex mate), inside
-     wl-xreward's 100 m and two-mating corner;
+     wl-xreward's 100 m and two-mating corner. The stop light's cord is one unbroken cord;
    - the **B5 caliper**: the PGA2350's underside parts against the 2.54 mm header insulator
      (§1's B5, `bringup.md`);
    - the **back box**: its wall at most **2.81 mm** with the C&K nut alone (otherwise buy the

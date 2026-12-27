@@ -57,13 +57,16 @@ status:
   next: >-
     Phase 0 has not been run (docs/superpowers/plans/2026-12-06-phase0-spike.md):
     it measures the host's direct display and the touch panel's latency, needs
-    the host the lab builds (an RTX 5050 PC, the design's D13) and the Beetronics 19TS7M, and was meant to come before any
-    other purchase. Owed to wl-xcon (its XC-681), whose kiosk mode waits on it:
+    the host the lab builds (an RTX 5050 PC, the design's D13) and the Beetronics 19TS7M, and no longer comes
+    before the carrier's order. Owed to wl-xcon (its XC-681), whose kiosk mode waits on it:
     the panel's axis ranges, mapping and contact size, which need phase 0.
     (Its other half, the identity feed's format, is docs/identity-feed-note.md.)
-    The carrier's PCBWay order waits for the owner's pre-order items
-    (hardware/carrier/procurement-check.md section 7): the stock
-    of FODSTC50-03 (every board part was in stock at DigiKey on 2026-12-27, R142, R143); the fibre cord lengths, assumed to be 3 m;
+    The carrier's PCBWay order does not wait for phase 0 (the owner,
+    2026-12-27). It needs the owner's yes to the quote and a PGA2350 module
+    to send along, which DigiKey did not have on 2026-12-27; every other
+    board part was in stock there that day (R142, R143). Not needed for the
+    order, but before the board is used (hardware/carrier/procurement-check.md
+    section 7): the fibre cords, out of stock at DigiKey, and their lengths, assumed to be 3 m;
     the B5 caliper (the PGA2350's underside against the header insulator);
     and the back box: a wall of at most 2.81 mm with the nut alone
     (otherwise HFBR-4411Z hardware), the wall rebate of floorplan.md

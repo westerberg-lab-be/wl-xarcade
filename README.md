@@ -57,8 +57,9 @@ microcontroller at the top left and the four fiber ports down the left edge.*
 | The front of the station | Drawings for a plywood mock-up; nothing cut |
 | All parts together | Hours of rehearsal on simulated hardware, with faults caused on purpose. wl-xcon is played by a stand-in |
 
-**Next:** the first measurements on the real screen and computer
-([phase 0](docs/superpowers/plans/2026-12-06-phase0-spike.md)), which wait for the parts to be bought. The exact status is in [`wl.yaml`](wl.yaml).
+**Next:** ordering the reward board, which waits for its microcontroller module to be in stock and for the quote.
+The first measurements on the real screen and computer ([phase 0](docs/superpowers/plans/2026-12-06-phase0-spike.md)) are
+separate and wait for their own parts. The exact status is in [`wl.yaml`](wl.yaml).
 
 ## Try it
 
