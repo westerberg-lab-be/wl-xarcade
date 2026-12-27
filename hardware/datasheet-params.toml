@@ -788,7 +788,7 @@ vbr_min_v_1ma = 8.5
 vc_max_v_1a = 13.4               # Maximum Clamping Voltage @ IP = 1 A
 vc_typ_v_17a = 18.5              # Typical Clamping Voltage @ 8/20 us @ IPP 17 A
 id_max_ua_vwm = 2.0
-esd_contact_min_kv = 8.0         # IEC 61000-4-2 contact, min
+esd_contact_min_kv = 8.0         # the level we test at (IEC 61000-4-2 level 4), not a sheet figure: this sheet says only "ESD protection 30 kV max"
 ppp_w_8_20us = 350.0
 bidirectional = true
 cj_typ_pf = 3.0                  # Typical Capacitance @ 0 V, 1 MHz

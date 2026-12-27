@@ -138,7 +138,7 @@ instead**; each BOM line says so, and PCBWay reads it there. Any other substitut
 
 | Was | Is | Why it is equal | Allowed |
 |---|---|---|---|
-| CL32B106KBJNNNE (C1, C27 to C29) | KYOCERA AVX 12105C106KAT4A | 10 µF, 10 %, 50 V, X7R, 1210; 2.8 mm high at most, as against 2.7. The regulators ask 1 µF or more, 5 Ω or less (U15). The AVX sheet has no DC-bias curve; see below | CL32B106KBJNNNE; TDK C3225X7R1H106K250AC |
+| CL32B106KBJNNNE (C1, C27 to C29) | KYOCERA AVX 12105C106KAT4A | 10 µF, 10 %, 50 V, X7R, 1210; 2.8 mm high at most, as against 2.7. The regulators ask 1 µF or more, 5 Ω or less (U15). DC bias: see below | CL32B106KBJNNNE; TDK C3225X7R1H106K250AC |
 | CL10B105KA8NNNC (nine 1 µF) | KEMET C0603C105K3RACTU | 1 µF, 10 %, 25 V, X7R, 0603 | CL10B105KA8NNNC; TDK CGA3E1X7R1E105K080AC |
 | CL10B104KB8NNNC (seventeen 100 nF) | YAGEO CC0603KRX7R9BB104 | 100 nF, 10 %, 50 V, X7R, 0603 | CL10B104KB8NNNC |
 | GRM1885C1H103JA01D (C19) | YAGEO CC0603JRNPO9BN103 | 10 nF, 5 %, 50 V, C0G, 0603 | GRM1885C1H103JA01D; TDK C1608C0G1H103J080AA |
@@ -152,15 +152,17 @@ instead**; each BOM line says so, and PCBWay reads it there. Any other substitut
 
 **The clamps, place by place** (3 pF where there was 1 pF):
 
-- **D8, LICK_RAW:** behind 10 kΩ to 3.3 V, 2 pF more is 20 ns, on a signal of milliseconds. A strike still leaves the 1 kΩ and
-  D10 with 10 mA at most.
+- **D8, LICK_RAW:** behind 10 kΩ to 3.3 V, 2 pF more is 20 ns, on a signal of milliseconds. A strike that the
+  clamp holds at 13.4 V (1 A) puts about 10 mA through the 1 kΩ and D10; at 8 kV, where it reaches about 20.8 V, about 17 mA, or 21 mA
+  if negative. D10 carries 300 mA repeated.
 - **D13, MASS:** a slow voltage from the mass module; through 100 Ω the corner is at 500 MHz. The clamp's slope is a little
   lower: at 8 kV the jack stays within ±20.8 V (it was 21.5), the ADC's pins within ±0.23 V (`ch1_esd.cir`).
 - **D9, D14 and D16, 5 V lines:** beside microfarads or a divider, 2 pF is nothing. 8 V of standoff over 5.25 V.
 - **D15, LICK_MOD:** 330 Ω × 3 pF is 1 ns, on a 38 kHz square wave.
 - None of the six is on a USB data line: those have the TPD2E2U06.
 
-**Capacitors under voltage.** X7R loses capacitance with DC, and no maker's sheet read here gives the curve. The board doesn't lean on it:
+**Capacitors under voltage.** X7R loses capacitance with DC. KYOCERA AVX's curve for the 10 µF (12105C106KAT2A, the same part on a smaller reel) reads about −5 % at
+5 V and −19 % at 12 V: with the tolerance and the temperature, about 7.3 and 6.2 µF are left. The 1 µF has no curve read. The board doesn't lean on either:
 U15 needs 1 µF of the 10 µF at 5 V, C1 and C27 are bulk on 12 V, a quarter of the rating, and the 1 µF parts see 5 V or less of 25.
 
 **AO3400A** (Q1 to Q5): 767 from Alpha & Omega, for a need of 5. If it runs out, onsemi's NTR4170NT1G (30 054) will do **for Q1 to

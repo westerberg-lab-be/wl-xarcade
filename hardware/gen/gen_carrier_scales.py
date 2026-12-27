@@ -51,8 +51,8 @@ ch1, THE MASS MODULE: TI ADS131M02IPWR (SBAS853A), TSSOP-20 (ads131m02.pins_tsso
     of the divider: the ratio, measured from a stiff source, never sees it. In use the error
     is I_leak x the module's source resistance: <= 0.2 mV at 100 Ohm (part-selection s16.4).
   - ESD on the panel BNC (R42): Bourns CDSOD323-T08C, bidirectional, centre to shell
-    ([cdsod323_t08c]): VWM 8 V, so off across the module's +-5 V; IEC 61000-4-2 contact
-    +-8 kV (min). The divider alone does not survive a contact discharge: in
+    ([cdsod323_t08c]): VWM 8 V, so off across the module's +-5 V; tested at IEC 61000-4-2
+    contact +-8 kV (our level; its sheet says "30 kV max"). The divider alone does not survive a contact discharge: in
     hardware/spice/ch1_esd.cir at 8 kV without the TVS the pin goes to +4.2 V with 85 mA in
     the AVDD diode, or to -96 V, and the 82.5k sees 7.8 kV. With it the BNC is held to
     +-20.8 V, the pins stay within +-0.23 V (the 2 x 1k / 10 nF filter integrates the
