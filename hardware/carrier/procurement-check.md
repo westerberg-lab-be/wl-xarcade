@@ -170,6 +170,9 @@ keep the AO3400A: their margins at rest are worked out with its threshold of 0.6
 Not read: TDK's and Panasonic's own data sheets (their sites refused the download); their parts are allowed on DigiKey's figures and are nobody's first choice here.
 **Stock is a snapshot: look again on the day of the order.**
 
+Off the board, also at 0 at DigiKey that day: the fibre cords (FODSTC50-03, FCA-M2SR-STST-03M), the front module's cable and socket (1407285, 1556854),
+Raspberry Pi's SC1566 and the module PIM722 (section 4).
+
 ## 4. Off-board items (in `carrier-bom-order.csv`, Reference "--")
 
 | Order code | Item | Note |
