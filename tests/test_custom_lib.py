@@ -140,10 +140,17 @@ def test_stock_dose_buffer_pins_match_the_toml():
     assert (p["1"].etype, p["2"].etype, p["4"].etype) == ("input", "input", "tri_state")
 
 
-def test_stock_opa376_pins_are_out_1_vminus_2_inp_3_inn_4_vplus_5():
-    p = stock("Amplifier_Operational", "OPA376xxDBV")
-    assert p["2"].name == "V-" and p["5"].name == "V+"
-    assert (p["1"].etype, p["3"].name, p["4"].name) == ("output", "+", "-")
+def test_stock_opa376_pins_are_the_sc70s_and_not_the_sot23s():
+    """TI SBOS406G s5: the DCK (SC70-5) has +IN 1, V- 2, -IN 3, OUT 4, V+ 5; the DBV (SOT-23-5), which this board had until
+    ruling R143, OUT 1, +IN 3, -IN 4. The symbol must be the DCK's: the DBV's would put the output on +IN."""
+    def order(name):
+        p = stock("Amplifier_Operational", name)
+        assert p["2"].name == "V-" and p["5"].name == "V+"
+        return {"INP": next(n for n, q in p.items() if q.name == "+"), "INN": next(n for n, q in p.items() if q.name == "-"),
+                "OUT": next(n for n, q in p.items() if q.etype == "output"), "VMINUS": "2", "VPLUS": "5"}
+    dck = {k: str(v) for k, v in P["opa376"]["pins_dck"].items()}
+    assert order("OPA376xxDCK") == dck == {"INP": "1", "VMINUS": "2", "INN": "3", "OUT": "4", "VPLUS": "5"}
+    assert order("OPA376xxDBV") != dck
 
 
 def test_stock_ao3400a_cannot_be_placed_which_is_why_it_is_custom():

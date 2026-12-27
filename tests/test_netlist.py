@@ -190,7 +190,7 @@ _TX_PART = ("wl-xarcade:HFBR-1414TZ", "HFBR-1414TZ")
 _Q = ("wl-xarcade:AO3400A", "AO3400A")
 DOSE_NETS = {
     "DOSE_5V": [("74xGxx:74AHCT1G126", "SN74AHCT1G126DBVR", "4"),        # Y
-                ("74xGxx:74LVC1G17", "SN74LVC1G17DBVR", "2"),            # RWD_CMD tap, A
+                ("74xGxx:74LVC1G17", "SN74LVC1G17DBVT", "2"),            # RWD_CMD tap, A
                 ("Device:R", "4.7k", "*"),                               # R32, the gate pull-down (R126)
                 (*_Q, _FET_PIN["G"]),                                    # the reward LED's FET
                 ("Connector:TestPoint", "DOSE_5V", "1")],                # the bench's pad (R130)
@@ -285,20 +285,20 @@ PULLED_NODES = {
                                           _mcu("ADC_SYNC_RST_N")]},
     "ADC_CS_N": {"ADC_CS_N": [_R("4.7k"), ("wl-xarcade:ADS131M02", "ADS131M02IPWR", "12"),
                               _mcu("ADC_CS_N")]},
-    "LICK_MOD": {"LICK_MOD": [_R("330"), _R("100k"), ("Device:D_TVS", "CDSOD323-T08LC", "1"),
+    "LICK_MOD": {"LICK_MOD": [_R("330"), _R("100k"), ("Device:D_TVS", "CDSOD323-T08C", "1"),
                               ("Connector_Generic:Conn_01x08", "FRONT MODULE (to 1556854)", "4")]},
     **{f"LIGHT_{c}_GATE": {f"LIGHT_{c}_GATE": [_R("100"), _R("10k"), _GATE],
                            f"LIGHT_{c}": [_R("100"), _mcu(f"LIGHT_{c}")]} for c in "RGA"},
     "VBUS_SENSE": {"VBUS_SENSE": [_R("47k"), _R("68k"), _mcu("VBUS_SENSE")]},
     "DOSE_5V": {"DOSE_5V": DOSE_NETS["DOSE_5V"]},
-    "WITNESS": {"WITNESS": [("74xGxx:74LVC1G17", "SN74LVC1G17DBVR", "4"), _R("47k"),
+    "WITNESS": {"WITNESS": [("74xGxx:74LVC1G17", "SN74LVC1G17DBVT", "4"), _R("47k"),
                             (*_PI, str(chk.PARAMS["rpi_header"]["gpio_pins"]["23"])),
                             _mcu("WITNESS")]},
     "MCU_RUN": {"MCU_RUN": [("wl-xarcade:PGA2350", "PGA2350", chk.PARAMS["pga2350"]["pads"]["RUN"]),
                             ("Switch:SW_Push", "RUN", "1"), _R("10k"), ("Device:C", "100nF X7R", "*")]},
     "WITNESS_IN": {"WITNESS_IN": [
         ("wl-xarcade:HFBR-2412TZ", "HFBR-2412TZ", str(chk.PARAMS["hfbr_2412tz"]["pins"]["data"])),
-        _R("680 1%"), ("74xGxx:74LVC1G17", "SN74LVC1G17DBVR", "2"),
+        _R("680 1%"), ("74xGxx:74LVC1G17", "SN74LVC1G17DBVT", "2"),
         ("Connector:TestPoint", "WITNESS_IN", "1")]},
     "STOP_GATE": {"STOP_GATE": [("74xGxx:74LVC1G97", "SN74LVC1G97DBVR", "4"), _R("4.7k"), _GATE]},
     "STOP_TXD": {"STOP_TXD": [("74xGxx:74LVC1G97", "SN74LVC1G97DBVR", "6"), _R("10k"),
@@ -309,7 +309,7 @@ PULLED_NODES = {
                                    str(chk.PARAMS["cp2105"]["pins_qfn24"]["SUSPEND_ECI"]))]},
     "STATUS_RX": {"STATUS_RX": [
         ("wl-xarcade:HFBR-2412TZ", "HFBR-2412TZ", str(chk.PARAMS["hfbr_2412tz"]["pins"]["data"])),
-        _R("1.5k 1%"), ("74xGxx:74LVC1G17", "SN74LVC1G17DBVR", "2")]},
+        _R("1.5k 1%"), ("74xGxx:74LVC1G17", "SN74LVC1G17DBVT", "2")]},
 }
 assert set(PULLED_NODES) == set(PULLS)
 
@@ -477,13 +477,13 @@ def test_every_power_out_on_the_board_is_one_of_these(nl):
 # The photodiode input (ruling R49): PD_K holds the connector's pin, its ESD321 and the 1 kOhm;
 # PD_INN, the OPA376's IN-, holds the 1 kOhm, Rf and Cf. A part added on the connector side of
 # the resistor, or a second path into IN-, changes one of these lists.
-_OPA_PINS = {k: str(v) for k, v in chk.PARAMS["opa376"]["pins_dbv"].items()}
+_OPA_PINS = {k: str(v) for k, v in chk.PARAMS["opa376"]["pins_dck"].items()}
 _ESD321_PINS = {k: str(v) for k, v in chk.PARAMS["esd321"]["pins_dya"].items()}
 PD_NETS = {
     "PD_K": [("Connector_Generic:Conn_01x03", "PHOTODIODE (to NC3FD-LX-BAG)", "2"),
              ("Device:D_TVS", "ESD321DYAR", _ESD321_PINS["IO"]), _R("1k")],
     "PD_INN": [_R("1k"), _R("200k"), ("Device:C", "22pF C0G 1%", "*"),
-               ("Amplifier_Operational:OPA376xxDBV", "OPA376AIDBVR", _OPA_PINS["INN"])],
+               ("Amplifier_Operational:OPA376xxDCK", "OPA376AIDCKR", _OPA_PINS["INN"])],
 }
 
 
@@ -500,10 +500,10 @@ _B54 = {k: str(v) for k, v in chk.PARAMS["bat54s"]["pins_sot23_bat54"].items()}
 _CAMJ = ("Connector_Generic:Conn_01x02", "CAMERA EXPOSURE IN (LED only)")
 CAMERA_NETS = {
     "CAM_IN_P": [(*_CAMJ, "1"), _R("1k 1% 1W"), ("Device:D_TVS", "CDSOD323-T24LC", "1")],
-    "CAM_IN_N": [(*_CAMJ, "2"), _R("4.7k"), ("Diode:BAT54W", "BAT54-7-F", _B54["A"]),
+    "CAM_IN_N": [(*_CAMJ, "2"), _R("4.7k"), ("Diode:BAT54W", "NSVBAT54LT1G", _B54["A"]),
                  ("Device:D_TVS", "CDSOD323-T24LC", "2"),             # R46, across the pair
                  ("Isolator:TLP291", "TLP291(GB-TP,SE", _TLP_PINS["CATHODE"])],
-    "CAM_LED_A": [_R("1k 1% 1W"), _R("4.7k"), ("Diode:BAT54W", "BAT54-7-F", _B54["K"]),
+    "CAM_LED_A": [_R("1k 1% 1W"), _R("4.7k"), ("Diode:BAT54W", "NSVBAT54LT1G", _B54["K"]),
                   ("Isolator:TLP291", "TLP291(GB-TP,SE", _TLP_PINS["ANODE"])],
 }
 

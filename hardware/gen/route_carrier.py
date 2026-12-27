@@ -40,10 +40,9 @@ footprints. Nothing in hardware/carrier/routed/ or routes/ is edited by hand. Th
    (hardware/gen/pcbr_finish.py, in its own Python) into routes/pcbr.json, stamped with the
    Freerouting route file it finishes; `build` leaves out the Freerouting items it took up,
    lays its copper, and draws back the dead ends that leaves (trim_stubs).
-   When only connectors' footprints change, in place, `carry` keeps both files and records it in
-   freerouting.json; `build` then redraws the runs listed in JACK_REDRAWS (ruling R76: the SMA
-   jacks). A new `route` needs neither: empty the list if its copper no longer holds those runs
-   (the fibre revision's route, Task 7, did).
+   When the photodiode's corner alone is laid anew by hand (R143: U8 in another package), `carry` keeps the search's
+   copper and records it in freerouting.json; RELAID and PD_CORNER hold the corner's. `build` can also redraw runs beside
+   a jack (JACK_REDRAWS, ruling R76), which is empty. A new `route` needs none of it.
 4. The planes and pours (s5): In1.Cu GND over the whole board; In2.Cu +3V3, with a +12V pour
    over the 12 V entry; GND on F.Cu and B.Cu in the free areas; a rule area with no pour on
    any layer over the camera's LED side.
@@ -631,6 +630,38 @@ def off_origin(board, ref, dx, dy) -> tuple[float, float]:
     return mm(p.x) + dx, mm(p.y) + dy
 
 
+# U8's corner (R143), as (net, layer, points from U8's origin, mm) and vias. PD_INN, the -IN node, runs straight down from
+# pin 3 past Rf to Cf, with one branch to the 1 kOhm: F.Cu, no via, and no other net's routing within 1 mm. PD_TIA runs
+# straight down beside it, and round pin 5 to TP5. +IN and the GND pin leave to the left, away from the node. PD_BIAS
+# goes under the plane to R38 and to the way it already had to J9.
+PD_CORNER = [
+    ("PD_INN", "F.Cu", [(-0.8375, 0.65), (-0.825, 2.25), (-0.775, 3.9)]),
+    ("PD_INN", "F.Cu", [(-0.825, 2.25), (-2.51, 2.25)]),
+    ("PD_TIA", "F.Cu", [(0.8375, 0.65), (0.825, 2.25), (0.775, 3.9)]),
+    ("PD_TIA", "F.Cu", [(0.8375, 0.65), (1.75, 0.65), (2.64, -0.24), (2.64, -1.11), (1.9, -1.85), (-0.96, -1.85),
+                        (-1.887, -2.777), (-1.887, -3.2)]),
+    ("PD_BIAS", "F.Cu", [(-0.8375, -0.65), (-1.56, -0.65), (-2.01, -1.1), (-2.31, -1.1)]),
+    ("PD_BIAS", "B.Cu", [(-2.31, -1.1), (-3.0231, -0.3869), (-3.0231, 5.15), (1.4125, 5.15)]),
+    ("PD_BIAS", "F.Cu", [(1.4125, 5.15), (5.4125, 5.15), (5.745, 5.525)]),
+    ("+3V3", "F.Cu", [(0.8375, -0.65), (1.89, -0.65)]),
+    ("GND", "F.Cu", [(-0.8375, 0.0), (-2.21, -0.3)])]
+PD_CORNER_VIAS = [("PD_BIAS", (-2.31, -1.1)), ("PD_BIAS", (1.4125, 5.15)), ("+3V3", (1.89, -0.65)), ("GND", (-2.21, -0.3))]
+
+
+def pd_corner(board) -> Copper:
+    """PD_CORNER's copper, on the board: its first and last points lie in the pads they are for, or DRC finds the net open."""
+    def tag(net):       # gnd_via's, so that fanout sees that U8's two plane pins have their vias
+        return "gndvia-U8" if net == "GND" else "pd-corner"
+    c = Copper()
+    for net, layer, pts in PD_CORNER:
+        c.polyline(net, layer, [off_origin(board, "U8", *p) for p in pts], 0.3 if net in ("+3V3", "GND") else SIG_W,
+                   tag=tag(net))
+    for net, at in PD_CORNER_VIAS:
+        c.via(net, off_origin(board, "U8", *at), tag=tag(net))
+    c.add_to(board)
+    return c
+
+
 def special(board) -> tuple[Copper, list[tuple[str, str, str]], list]:
     """Route the special nets onto `board`. Returns the copper, the pins to take out of
     their nets in the DSN, and extra router keepouts [(SHAPE_POLY_SET, layers)]."""
@@ -690,25 +721,8 @@ def special(board) -> tuple[Copper, list[tuple[str, str, str]], list]:
     add(grid_route(board, cop, "ADC_CLK", ("pad", "X1", "3"), ("pad", "U13", "17"), w=SIG_W,
                    tag="adc-clk", margin=2.0, pitch=0.025))
 
-    # --- PD_INN (R49, K9): the -IN node, short, F.Cu ----------------------------------------
-    for ref, num in (("R40", "2"), ("R39", "2"), ("C10", "2")):
-        add(grid_route(board, cop, "PD_INN", ("pad", "U8", "4"), ("pad", ref, num), w=SIG_W,
-                       tag="pd-inn", margin=2.0, pitch=0.025))
-    # U8's +3V3 pin sits between PD_INN and the TIA output: its via first, up and to the right
-    # (out of PD_INN's 1 mm), or PD_TIA's route walls it in
-    add(gnd_via(board, cop, "U8", "5", net="+3V3", toward=off_origin(board, "U8", 2.4, -2.1)))
-    # and its GND pin's via to the left, inside the loop PD_TIA makes round to C10: the F.Cu
-    # guard pour there is otherwise an island with no via to In1
-    add(gnd_via(board, cop, "U8", "2", toward=off_origin(board, "U8", -2.4, 0.0)))
-    # U8's PD_BIAS pin (+IN) sits between the GND pin and the node, inside the loop PD_TIA
-    # makes: it leaves first, through a via, to R38 (Freerouting found it walled in)
-    add(grid_route(board, cop, "PD_BIAS", ("pad", "U8", "3"), ("pad", "R38", "1"), w=SIG_W,
-                   layers=("F.Cu", "B.Cu"), tag="pd-bias", margin=3.0, pitch=0.05, via_cost=1.0))
-    # the TIA's output to the feedback pair's other ends, 1 mm clear of the node's routing
-    # (F.Cu, or B.Cu under In1)
-    for ref, num in (("C10", "1"), ("R39", "1")):
-        add(grid_route(board, cop, "PD_TIA", ("pad", "U8", "1"), ("pad", ref, num), w=SIG_W,
-                       layers=("F.Cu", "B.Cu"), tag="pd-tia", margin=3.0, pitch=0.05))
+    # --- the photodiode amplifier's corner (R49, K9; R143): by hand, from U8's origin -----------
+    add(pd_corner(board))
 
     # --- the comparator's hysteresis (revision 2): R42 across U9's output and + input, by the shortest way (it was 72 mm
     #     away on the first board) -------------------------------------------------------------
@@ -1654,68 +1668,59 @@ def rename(was: Path, was_special: Path, old: str, new: str) -> None:
     print(f"renamed {old} to {new}, same copper: {', '.join(checks)} all hold")
 
 
-def without_footprints(text: str, refs) -> str:
-    """`text` less the named footprints, and less every (uuid ...): gen numbers those in
-    sequence (kicad_pcb.seed_uuids), so a footprint with one line more shifts all that follow."""
-    out, pos, gone = [], 0, []
+def without_order_codes(text: str) -> str:
+    """`text` less every uuid (gen numbers those in sequence) and less what each footprint's Value, MPN, Manufacturer, sheet
+    path and BOM Comments say: another order code for the same footprint moves no copper."""
+    text = re.sub(r'(?m)^(\t\t\(property "(?:Value|MPN|Manufacturer|BOM Comments)" )"(?:[^"\\\n]|\\.)*"', r'\1""', text)
+    return re.sub(r'\((uuid|path) "[^"]*"\)', r'(\1 "")', text)
+
+
+def footprints(text: str) -> dict[str, str]:
+    """Each footprint's block by its reference, and the rest of the board under ""."""
+    out, pos, rest = {}, 0, []
     for m in re.finditer(r'(?m)^\t\(footprint "', text):
         block = kicad_pcb._find_balanced(text, m.start() + 1)
-        ref = re.search(r'\(property "Reference" "([^"]+)"', block).group(1)
-        if ref in refs:
-            gone.append(ref)
-            out.append(text[pos:m.start()])
-            pos = m.start() + 1 + len(block)
-    assert sorted(gone) == sorted(refs), gone
-    return re.sub(r'\(uuid "[^"]*"\)', "", "".join(out) + text[pos:])
+        out[re.search(r'\(property "Reference" "([^"]+)"', block).group(1)] = block
+        rest.append(text[pos:m.start()])
+        pos = m.start() + 1 + len(block)
+    return {**out, "": "".join(rest) + text[pos:]}
 
 
-def carry(was: Path, was_special: Path, refs: list[str], why: str) -> None:
-    """Keep the general route when only the named connectors' footprints change, at the same
-    places. `was` and `was_special` are the placement and special.json it was routed on. Refused
-    unless freerouting.json's stamp is theirs; the placements are the same but for those
-    footprints, each at the same position and rotation and with the same set of pad numbers and
-    nets (pins() compares no pad's size, shape or place within its footprint: those may differ,
-    and what they do to the copper is DRC's to find); the rules are today's; and the special copper is the same but for those connectors' own clamp stubs and
-    clamp GND vias. freerouting.json then says it was carried, from what and why. Nothing here
-    says the board is good: DRC and the judge do, on what `build` makes of it."""
+CORNER_REFS, CORNER_NETS, CORNER_TAGS = ("U8", "R39", "R40", "C10"), ("PD_INN", "PD_K", "PD_BIAS", "PD_TIA"), \
+    ("pd-inn", "pd-bias", "pd-tia", "fanout-U8.5", "gndvia-U8", "pd-corner")
+
+
+def carry(was: Path, was_special: Path, why: str) -> None:
+    """Keep the general route when a corner of the board is laid anew by hand (R143: U8's, in another package). `was` and
+    `was_special` are the placement and special.json the route was searched on. Refused unless freerouting.json's stamp is
+    theirs; every other footprint is the same, at the same place, on the same nets, in all but its order code; and the special
+    copper is the same but for the corner's own. freerouting.json then says it was carried, from what and why; its own
+    copper isn't touched: what the corner no longer needs is RELAID_DROP's. The committed session was searched for the old
+    corner, so `route --ses` refuses it. Nothing here says the board is good: DRC and the judge do, on what `build` makes of it."""
     old, (text, rules) = was.read_text(), placement()
     sp0, sp = json.loads(was_special.read_text()), json.loads(SPECIAL_FILE.read_text())
-    fr, pd = json.loads(ROUTE_FILE.read_text()), json.loads(PCBR_FILE.read_text())
+    fr = json.loads(ROUTE_FILE.read_text())
+    a, b = (footprints(without_order_codes(routing_text(t))) for t in (old, text))
+    moved = sorted(r for r in set(a) | set(b) if a.get(r) != b.get(r))
+    corner = lambda i: i["tag"].split("@")[0] in CORNER_TAGS and i["net"] in (*CORNER_NETS, "+3V3", "GND")      # noqa: E731
 
     def body(d):
         return {k: d[k] for k in ("tracks", "vias", "removed")}
 
-    def pins(t):
-        b = load(t, BUILD / "carry.kicad_pcb")
-        return {r: (tuple(fp_of(b, r).GetPosition()), fp_of(b, r).GetOrientationDegrees(),
-                    sorted({(p.GetNumber(), p.GetNetname()) for p in fp_of(b, r).Pads()}))
-                for r in refs}
-    tags = {f"{kind}-{clamp}" for conn, _, clamp, *_ in CLAMPS if conn in refs
-            for kind in ("clamp", "gndvia")}
-
     def others(d):
-        return [[i for i in d[k] if i["tag"] not in tags] for k in ("tracks", "vias")] + [d["removed"]]
+        return [[i for i in d[k] if not corner(i)] for k in ("tracks", "vias")] + [d["removed"]]
     checks = {
         "freerouting.json's stamp": fr["stamp"] == stamp(old, rules, body(sp0)),
-        "special.json's stamp": sp["stamp"] == {
-            PLACEMENT_KEY: placement_sha(text), "rules_sha256": sha256(rules),
-            "code_sha256": special_code_sha()},
-        "pcbr.json's stamp": pd["stamp"]["freerouting_sha256"] == sha256(ROUTE_FILE.read_text())
-        and pd["stamp"]["body_sha256"] == pcbr_body_sha(pd),
-        "the rest of the placement": without_footprints(routing_text(old), refs)
-        == without_footprints(routing_text(text), refs),
-        "the named footprints' positions, rotations, pad numbers and their nets": pins(old) == pins(text),
+        "special.json's stamp": sp["stamp"] == {PLACEMENT_KEY: placement_sha(text), "rules_sha256": sha256(rules),
+                                                "code_sha256": special_code_sha()},
+        f"the footprints that differ ({', '.join(moved)})": moved == sorted(CORNER_REFS),
         "the rest of the special copper": others(sp0) == others(sp)}
     if not all(checks.values()):
         raise SystemExit(f"not carried; these differ: {[k for k, v in checks.items() if not v]}")
-    fr.setdefault("carried", []).append(
-        {"from": fr["stamp"], "footprints": sorted(refs), "special_tags": sorted(tags), "why": why})
+    fr.setdefault("carried", []).append({"from": fr["stamp"], "footprints": moved, "why": why})
     fr["stamp"] = stamp(text, rules, body(sp))
     ROUTE_FILE.write_text(json.dumps(fr, indent=1, sort_keys=True) + "\n")
-    pd["stamp"]["freerouting_sha256"] = sha256(ROUTE_FILE.read_text())
-    PCBR_FILE.write_text(json.dumps(pd, indent=1, sort_keys=True) + "\n")
-    print(f"carried; the same in both: {', '.join(checks)}. Not compared: the named footprints' "
-          "pad sizes, shapes and places within the footprint (run build, DRC and the judge)")
+    print(f"carried; the same in both: {', '.join(checks)}")
 
 
 def special_code_sha() -> str:
@@ -2665,7 +2670,12 @@ def move_special(text: str, cop: Copper):
 RELAID_NETS = ("DOSE_5V",)
 RELAID_DROP = [("+5V", (129.1375, 88.05), (129.3252, 88.2377)), ("+5V", (129.3252, 88.2377), (129.3252, 89.0771)),
                ("+5V", (129.3252, 89.0771), (132.4728, 92.2247)), ("+5V", (129.3252, 89.0771)),
-               ("WITNESS_IN", (99.6418, 149.8269), (100.5093, 148.9594)), ("WITNESS_IN", (100.5093, 148.9594))]
+               ("WITNESS_IN", (99.6418, 149.8269), (100.5093, 148.9594)), ("WITNESS_IN", (100.5093, 148.9594)),
+               # the photodiode's corner (R143): what the search laid to the SOT-23-5's parts; PD_CORNER and the last lines of RELAID stand for it
+               ("PD_K", (156.572, 182.7), (156.572, 185.2071)), ("PD_K", (156.572, 185.2071), (154.4891, 187.29)),
+               ("PD_BIAS", (154.8384, 182.3154), (153.2369, 183.9169)),
+               ("PD_TIA", (152.373, 174.525), (152.373, 178.5635)), ("PD_TIA", (152.373, 178.5635), (153.2082, 179.3987)),
+               ("PD_TIA", (153.8548, 179.3241), (154.373, 178.8059)), ("PD_TIA", (154.373, 178.8059), (154.373, 176.8))]
 RELAID = [      # net, width, layer, points; a "via" between two runs is where they meet
     ("DOSE_5V", 0.2, "F.Cu", [(129.1375, 89.95), (126.55, 92.1), (126.05, 92.65), (125.95, 93.0), (125.85, 95.15), (125.85, 95.4),
                               (126.1, 95.65), (126.8625, 96.0)]),
@@ -2682,6 +2692,8 @@ RELAID = [      # net, width, layer, points; a "via" between two runs is where t
     ("WITNESS_IN", 0.2, "F.Cu", [(99.6418, 149.8269), (100.55, 149.25)]), ("WITNESS_IN", 0.2, "B.Cu", [(100.55, 149.25), (100.5093, 148.9594)]),
     ("+5V", 0.5, "F.Cu", [(129.1375, 88.05), (130.15, 88.05), (131.2, 89.1)]),
     ("+5V", 0.5, "B.Cu", [(131.2, 89.1), (132.4728, 90.3728), (132.4728, 92.2247)]),
+    ("PD_K", 0.2, "F.Cu", [(153.75, 183.9), (153.75, 186.5509), (154.4891, 187.29)]),
+    ("PD_TIA", 0.2, "F.Cu", [(152.373, 174.525), (152.373, 174.8), (154.373, 176.8)]),
 ]
 RELAID_VIAS = [("DOSE_5V", (123.45, 99.325)), ("DOSE_5V", (128.25, 100.575)), ("DOSE_5V", (127.95, 129.9)), ("DOSE_5V", (121.0, 139.1)),
                ("DOSE_5V", (109.85, 149.3)), ("DOSE_5V", (102.8, 148.65)), ("+5V", (131.2, 89.1)), ("WITNESS_IN", (100.55, 149.25)),
@@ -3214,12 +3226,10 @@ def main(argv=None) -> int:
     rp = sub.add_parser("restamp", help="today's placement stamp for route files with an "
                         "older kind, if nothing a router reads has changed")
     rp.add_argument("--was", type=Path, required=True, help="the placement they were made for")
-    cp = sub.add_parser("carry", help="keep the general route when only connectors' footprints "
-                        "change, in place (see carry)")
+    cp = sub.add_parser("carry", help="keep the general route when the photodiode's corner alone is laid anew (see carry)")
     cp.add_argument("--was", type=Path, required=True, help="the placement it was routed on")
     cp.add_argument("--was-special", type=Path, required=True, help="the special.json it was on")
     cp.add_argument("--why", required=True)
-    cp.add_argument("refs", nargs="+", metavar="REF")
     np = sub.add_parser("rename", help="keep the general route when only the footprint library's "
                         "name changes (see rename)")
     np.add_argument("--was", type=Path, required=True, help="the placement it was routed on")
@@ -3245,7 +3255,7 @@ def main(argv=None) -> int:
         restamp(a.was)
         return 0
     if a.cmd == "carry":
-        carry(a.was, a.was_special, a.refs, a.why)
+        carry(a.was, a.was_special, a.why)
         return 0
     if a.cmd == "rename":
         rename(a.was, a.was_special, a.old, a.new)

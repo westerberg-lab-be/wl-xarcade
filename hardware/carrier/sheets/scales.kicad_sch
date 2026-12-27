@@ -1339,15 +1339,15 @@
 			(at 203.2 50.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "C0603C105K3RACTU"
 			(at 203.2 50.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "KEMET"
 			(at 203.2 50.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 25 V"
+		(property "BOM Comments" "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC"
 			(at 203.2 50.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1406,15 +1406,15 @@
 			(at 215.9 50.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "C0603C105K3RACTU"
 			(at 215.9 50.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "KEMET"
 			(at 215.9 50.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 25 V"
+		(property "BOM Comments" "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC"
 			(at 215.9 50.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1763,15 +1763,15 @@
 			(at 254.0 63.5 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "C0603C105K3RACTU"
 			(at 254.0 63.5 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "KEMET"
 			(at 254.0 63.5 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 25 V"
+		(property "BOM Comments" "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC"
 			(at 254.0 63.5 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1885,7 +1885,7 @@
 			(at 35.05200000000001 127.0 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Value" "CDSOD323-T08LC"
+		(property "Value" "CDSOD323-T08C"
 			(at 35.05200000000001 129.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
@@ -1897,7 +1897,7 @@
 			(at 33.02 127.0 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "CDSOD323-T08LC"
+		(property "MPN" "CDSOD323-T08C"
 			(at 33.02 127.0 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1905,7 +1905,7 @@
 			(at 33.02 127.0 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "bidirectional"
+		(property "BOM Comments" "bidirectional: the C at the end. Allowed: CDSOD323-T08LC. Never the T08 or T08L, which conduct one way"
 			(at 33.02 127.0 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1964,15 +1964,15 @@
 			(at 45.72 101.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "RT0603BRD07100RL"
+		(property "MPN" "TNPW0603100RBEEA"
 			(at 45.72 101.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Vishay Dale"
 			(at 45.72 101.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603 thin film, 0.1 %"
+		(property "BOM Comments" "0603 thin film, 0.1 %, 25 ppm/K. Allowed: YAGEO RT0603BRD07100RL, Panasonic ERA-3AEB101V"
 			(at 45.72 101.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2031,15 +2031,15 @@
 			(at 58.42 101.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "RT0603BRD0782K5L"
+		(property "MPN" "TNPW060382K5BEEA"
 			(at 58.42 101.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Vishay Dale"
 			(at 58.42 101.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603 thin film, 0.1 %"
+		(property "BOM Comments" "0603 thin film, 0.1 %, 25 ppm/K. Allowed: YAGEO RT0603BRD0782K5L, Panasonic ERA-3AEB8252V"
 			(at 58.42 101.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2299,15 +2299,15 @@
 			(at 109.22 101.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "GRM1885C1H103JA01D"
+		(property "MPN" "CC0603JRNPO9BN103"
 			(at 109.22 101.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "YAGEO"
 			(at 109.22 101.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603 C0G, 50 V"
+		(property "BOM Comments" "0603 C0G, 50 V, 5 %. Never X7R. Allowed: Murata GRM1885C1H103JA01D, TDK C1608C0G1H103J080AA"
 			(at 109.22 101.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2366,7 +2366,7 @@
 		(effects (font (size 1.27 1.27)))
 		(uuid "517b2e84-fe81-4ea3-8558-c2de555c2d29")
 	)
-	(text "ch1 BNC: CDSOD323-T08LC bidirectional TVS to the shell (VWM 8 V): +-8 kV contact keeps the pins within +-0.24 V."
+	(text "ch1 BNC: CDSOD323-T08C bidirectional TVS to the shell (VWM 8 V): +-8 kV contact keeps the pins within +-0.24 V."
 		(at 355.6 55.879999999999995 0)
 		(effects (font (size 1.27 1.27)))
 		(uuid "4529e368-d235-4b89-af73-70e39d0d2c7f")

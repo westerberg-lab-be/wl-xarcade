@@ -376,6 +376,21 @@ def test_the_stop_lights_gate_is_the_1g97_and_no_other(bom_parts):
     """R132: the 1G57, 1G58, 1G97 and 1G98 share a package and pins, and the 1G98 is this gate inverted: it
     would light the stop light at rest. The words stand on the line PCBWay reads."""
     order = _by_ref([r for r in _rows(ORDER_BOM) if r["Reference"] != "--"], "Reference", "Value")
-    assert order["U21"]["Order Code"] == "SN74LVC1G97DBVR" and order["U23"]["Order Code"] == "SN74LVC1G17DBVR"
+    assert order["U21"]["Order Code"] == "SN74LVC1G97DBVR" and order["U23"]["Order Code"] == "SN74LVC1G17DBVT"
     (line,) = [r for r in _rows(PCBWAY_BOM) if r["Designator"] == "U21"]
     assert "1G98" in line["Description"] and "lit at rest" in line["Description"]
+
+
+# Order codes with no stock, or next to none, at DigiKey on 2026-12-27 (rulings R142, R143)
+GONE = {"CL32B106KBJNNNE", "CL10B105KA8NNNC", "CL10B104KB8NNNC", "GRM1885C1H103JA01D", "CDSOD323-T08LC", "BAT54S-7-F", "BAT54-7-F",
+        "RC0603FR-0733RL", "RC0603FR-07100RL", "RC0603FR-07100KL", "RT0603BRD07100RL", "RT0603BRD0782K5L", "OPA376AIDBVR",
+        "TLV3201AIDBVR", "SN74LVC1G17DBVR"}
+
+
+def test_no_line_asks_for_a_part_that_nobody_has():
+    """The board was to be buyable on the day it was finished. A replaced code may stand in a line's note, as an allowed
+    alternative, and U8's line must refuse the old package, whose pins stand in another order."""
+    for path, col in ((RAW_BOM, "MPN"), (PCBWAY_BOM, "MPN"), (ORDER_BOM, "Order Code")):
+        assert not GONE & {r[col] for r in _rows(path)}, path.name
+    (u8,) = [r for r in _rows(PCBWAY_BOM) if r["Designator"] == "U8"]
+    assert u8["MPN"] == "OPA376AIDCKR" and "Never the SOT-23-5" in u8["Description"]

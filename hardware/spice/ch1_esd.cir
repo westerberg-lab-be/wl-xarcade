@@ -9,9 +9,9 @@
 * centre pin. The standard's first ~1 ns peak (the gun's own stray capacitance) is not
 * modelled: it carries far less charge than the 150 pF main discharge simulated here.
 *
-* THE TVS: Bourns CDSOD323-T08LC, bidirectional (REV. 04/25/23, note 1). Modelled as a
-* symmetric clamp of slope `rd` through VC max 13.4 V at 1 A (vc_max_v_1a); rd = (18.3 V
-* typical at 15 A - 13.4 V) / 14 A = 0.35 Ohm (vc_typ_v_15a). Below the clamp it conducts
+* THE TVS: Bourns CDSOD323-T08C, bidirectional (TxxC data sheet). Modelled as a
+* symmetric clamp of slope `rd` through VC max 13.4 V at 1 A (vc_max_v_1a); rd = (18.5 V
+* typical at 17 A - 13.4 V) / 16 A = 0.32 Ohm (vc_typ_v_17a), beside `cj`, 3 pF. Below the clamp it conducts
 * nothing (ID <= 2 uA at 8 V is neglected). `tvs=0` removes it: the negative control.
 *
 * THE ADC PINS: SBAS853A Figure 8-1 -- each input has one diode to AVDD; it clamps positive
@@ -25,7 +25,8 @@
 .param vesd=8000
 .param tvs=1
 .param vcl=13.4
-.param rd=0.35
+.param rd=0.31875
+.param cj=3e-12
 .param avdd=3.3
 .param rser=100
 .param rtop=82500
@@ -43,7 +44,7 @@ RGUN GUN BNC 330
 
 * -- the TVS at the BNC, to the shell ------------------------------------------------------
 BTVS BNC 0 I = {tvs}*(max(V(BNC)-({vcl}-{rd}),0) + min(V(BNC)+({vcl}-{rd}),0))/{rd}
-CTVS BNC 0 1p
+CTVS BNC 0 {cj}
 
 * -- the divider and the antialiasing filter -----------------------------------------------
 RSER BNC MASSR {rser}

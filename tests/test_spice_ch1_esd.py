@@ -3,7 +3,7 @@
 An IEC 61000-4-2 contact discharge (150 pF, 330 Ohm, +-8 kV) into the BNC centre, through the
 scales sheet's ch1 front end. Every value is read from datasheet-params.toml and passed as a
 .param. The claim tested is the one gen_carrier_scales.py and part-selection s16 make: with the
-CDSOD323-T08LC, both ADC pins stay inside SBAS853A s6.1 (AGND - 1.6 V .. AVDD + 0.3 V) and
+CDSOD323-T08C, both ADC pins stay inside SBAS853A s6.1 (AGND - 1.6 V .. AVDD + 0.3 V) and
 their AVDD diodes carry no current near 10 mA; without it, they do not.
 """
 import re
@@ -19,7 +19,7 @@ import pytest
 REPO = Path(__file__).resolve().parents[1]
 CIR = REPO / "hardware" / "spice" / "ch1_esd.cir"
 P = tomllib.load(open(REPO / "hardware" / "datasheet-params.toml", "rb"))
-D, A, TVS = P["design"], P["ads131m02"], P["cdsod323_t08lc"]
+D, A, TVS = P["design"], P["ads131m02"], P["cdsod323_t08c"]
 NGSPICE = shutil.which("ngspice") or "/opt/homebrew/bin/ngspice"
 
 pytestmark = pytest.mark.skipif(not Path(NGSPICE).exists(), reason="ngspice not installed")
@@ -30,7 +30,7 @@ I_PIN_MAX = A["input_current_abs_max_ma"] * 1e-3
 
 SHEET = dict(
     vcl=TVS["vc_max_v_1a"],
-    rd=(TVS["vc_typ_v_15a"] - TVS["vc_max_v_1a"]) / 14.0,
+    rd=(TVS["vc_typ_v_17a"] - TVS["vc_max_v_1a"]) / 16.0, cj=TVS["cj_typ_pf"] * 1e-12,
     avdd=AVDD_MIN,
     rser=D["ch1_series_ohm"], rtop=D["ch1_divider_top_kohm"] * 1e3,
     rbot=D["ch1_divider_bottom_kohm"] * 1e3, raaf=A["aaf_r_ohm"], caaf=A["aaf_c_nf"] * 1e-9,

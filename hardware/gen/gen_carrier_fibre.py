@@ -153,7 +153,7 @@ assert REG["cin_uf"] == REG["cout_uf"] == D["fib_tx_bulk_uf"] == 10.0          #
 FP_R = "Resistor_SMD:R_0603_1608Metric"
 FP_R2512 = "Resistor_SMD:R_2512_6332Metric"       # RC2512, 1 W (contract s2.1)
 FP_C = "Capacitor_SMD:C_0603_1608Metric"
-FP_C10U = "Capacitor_SMD:C_1210_3225Metric"       # CL32B106KBJNNNE, as power_light's +12V bulk
+FP_C10U = "Capacitor_SMD:C_1210_3225Metric"       # 12105C106KAT4A, as power_light's +12V bulk
 FP_REG = "Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm"   # the symbol's (and KiCad's) default
 FP_SOT23 = "Package_TO_SOT_SMD:SOT-23"
 FP_SOT23_5 = "Package_TO_SOT_SMD:SOT-23-5"
@@ -285,7 +285,7 @@ def build() -> tuple[Sheet, dict]:
                                      "USB_STAT_CC1", "GND", FP_R)
     refs["JUSB_STAT_RD_CC2"] = s.two_pin("Device", "R", "R", R_RD, X_USB + 91.44, Y_USB,
                                          "USB_STAT_CC2", "GND", FP_R)
-    refs["USB_STAT_TVS"] = s.two_pin("Device", "D_TVS", "D", "CDSOD323-T08LC", X_USB - 30.48, Y_USB + 45.72,
+    refs["USB_STAT_TVS"] = s.two_pin("Device", "D_TVS", "D", "CDSOD323-T08C", X_USB - 30.48, Y_USB + 45.72,
                                      "USB_STAT_VBUS", "GND", FP_SOD323)
     refs["USB_STAT_FUSE"] = s.two_pin("Device", "Polyfuse", "F", "MF-MSMF050/24X", X_USB + 15.24,
                                       Y_USB + 45.72, "USB_STAT_VBUS", "+5V_USB", FP_FUSE)
@@ -321,7 +321,7 @@ def build() -> tuple[Sheet, dict]:
                                    "+3V45_USB", "GND", FP_C)
 
     # -- the status buffer, on U19's supply (R124) -------------------------------------------------
-    refs["STAT_BUF"] = gate(s, "74LVC1G17", "SN74LVC1G17DBVR", BUF, 76.2, Y_STAT + 50.8,
+    refs["STAT_BUF"] = gate(s, "74LVC1G17", "SN74LVC1G17DBVT", BUF, 76.2, Y_STAT + 50.8,
                             "STATUS_RX", "STATUS_RXD")
     refs["STAT_BUF_C"] = s.two_pin("Device", "C", "C", C_100N, 111.76, Y_STAT + 50.8,
                                    "+3V45_USB", "GND", FP_C)

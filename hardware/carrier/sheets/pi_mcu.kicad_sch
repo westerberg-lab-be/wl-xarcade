@@ -4547,7 +4547,7 @@
 			(at 101.6 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 101.6 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4555,7 +4555,7 @@
 			(at 101.6 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 101.6 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4614,7 +4614,7 @@
 			(at 116.84 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 116.84 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4622,7 +4622,7 @@
 			(at 116.84 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 116.84 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4681,7 +4681,7 @@
 			(at 132.08 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 132.08 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4689,7 +4689,7 @@
 			(at 132.08 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 132.08 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4748,7 +4748,7 @@
 			(at 147.32 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 147.32 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4756,7 +4756,7 @@
 			(at 147.32 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 147.32 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4815,7 +4815,7 @@
 			(at 162.56 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 162.56 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4823,7 +4823,7 @@
 			(at 162.56 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 162.56 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4882,7 +4882,7 @@
 			(at 177.8 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 177.8 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4890,7 +4890,7 @@
 			(at 177.8 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 177.8 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4949,7 +4949,7 @@
 			(at 193.04 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 193.04 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4957,7 +4957,7 @@
 			(at 193.04 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 193.04 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5016,7 +5016,7 @@
 			(at 208.28 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 208.28 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5024,7 +5024,7 @@
 			(at 208.28 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 208.28 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5083,7 +5083,7 @@
 			(at 223.52 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 223.52 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5091,7 +5091,7 @@
 			(at 223.52 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 223.52 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5150,7 +5150,7 @@
 			(at 238.76 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 238.76 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5158,7 +5158,7 @@
 			(at 238.76 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 238.76 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5217,7 +5217,7 @@
 			(at 254.0 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 254.0 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5225,7 +5225,7 @@
 			(at 254.0 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 254.0 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5284,7 +5284,7 @@
 			(at 269.24 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 269.24 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5292,7 +5292,7 @@
 			(at 269.24 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 269.24 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5351,7 +5351,7 @@
 			(at 284.48 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 284.48 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5359,7 +5359,7 @@
 			(at 284.48 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 284.48 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5418,7 +5418,7 @@
 			(at 299.72 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 299.72 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5426,7 +5426,7 @@
 			(at 299.72 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 299.72 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5485,7 +5485,7 @@
 			(at 314.96 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 314.96 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5493,7 +5493,7 @@
 			(at 314.96 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 314.96 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5552,7 +5552,7 @@
 			(at 330.2 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 330.2 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5560,7 +5560,7 @@
 			(at 330.2 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 330.2 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5619,7 +5619,7 @@
 			(at 345.44 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 345.44 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5627,7 +5627,7 @@
 			(at 345.44 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 345.44 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -6056,7 +6056,7 @@
 			(at 177.292 228.6 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Value" "CDSOD323-T08LC"
+		(property "Value" "CDSOD323-T08C"
 			(at 177.292 231.14 0)
 			(effects (font (size 1.27 1.27)))
 		)
@@ -6068,7 +6068,7 @@
 			(at 175.26 228.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "CDSOD323-T08LC"
+		(property "MPN" "CDSOD323-T08C"
 			(at 175.26 228.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -6076,7 +6076,7 @@
 			(at 175.26 228.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "bidirectional"
+		(property "BOM Comments" "bidirectional: the C at the end. Allowed: CDSOD323-T08LC. Never the T08 or T08L, which conduct one way"
 			(at 175.26 228.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -6682,15 +6682,15 @@
 			(at 193.04 292.1 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 193.04 292.1 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 193.04 292.1 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 193.04 292.1 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -6769,7 +6769,7 @@
 		(effects (font (size 1.27 1.27)))
 		(uuid "8f541433-f169-458b-b07f-33d51c5ae159")
 	)
-	(text "VBUS ESD (R75): CDSOD323-T08LC (D14) VBUS_HOST to GND at the receptacle; VWM 8 V, 13.4 V at 1 A."
+	(text "VBUS ESD (R75): CDSOD323-T08C (D14) VBUS_HOST to GND at the receptacle; VWM 8 V, 13.4 V at 1 A."
 		(at 330.2 76.2 0)
 		(effects (font (size 1.27 1.27)))
 		(uuid "5a9a434c-3bd9-4402-b4d6-78c7c116aacf")

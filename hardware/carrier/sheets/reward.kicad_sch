@@ -1318,15 +1318,15 @@
 			(at 66.04 38.1 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 66.04 38.1 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 66.04 38.1 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 66.04 38.1 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1440,7 +1440,7 @@
 			(at 90.932 127.0 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Value" "SN74LVC1G17DBVR"
+		(property "Value" "SN74LVC1G17DBVT"
 			(at 90.932 129.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
@@ -1452,7 +1452,7 @@
 			(at 88.9 127.0 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "SN74LVC1G17DBVR"
+		(property "MPN" "SN74LVC1G17DBVT"
 			(at 88.9 127.0 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1460,7 +1460,7 @@
 			(at 88.9 127.0 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "TI only: DigiKey also lists a UMW part under this number"
+		(property "BOM Comments" "TI only: others sell copies under this number. Allowed: TI's SN74LVC1G17DBVR, the same on a large reel"
 			(at 88.9 127.0 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1546,15 +1546,15 @@
 			(at 66.04 101.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 66.04 101.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 66.04 101.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 66.04 101.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1601,7 +1601,7 @@
 			(at 141.732 190.5 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Value" "SN74LVC1G17DBVR"
+		(property "Value" "SN74LVC1G17DBVT"
 			(at 141.732 193.04 0)
 			(effects (font (size 1.27 1.27)))
 		)
@@ -1613,7 +1613,7 @@
 			(at 139.7 190.5 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "SN74LVC1G17DBVR"
+		(property "MPN" "SN74LVC1G17DBVT"
 			(at 139.7 190.5 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1621,7 +1621,7 @@
 			(at 139.7 190.5 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "TI only: DigiKey also lists a UMW part under this number"
+		(property "BOM Comments" "TI only: others sell copies under this number. Allowed: TI's SN74LVC1G17DBVR, the same on a large reel"
 			(at 139.7 190.5 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1707,15 +1707,15 @@
 			(at 119.38 215.9 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 119.38 215.9 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 119.38 215.9 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 119.38 215.9 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1841,7 +1841,7 @@
 			(at 40.64 279.4 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0603FR-13100KL"
 			(at 40.64 279.4 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1849,7 +1849,7 @@
 			(at 40.64 279.4 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-07100KL"
 			(at 40.64 279.4 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1896,7 +1896,7 @@
 			(at 78.232 254.0 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Value" "SN74LVC1G17DBVR"
+		(property "Value" "SN74LVC1G17DBVT"
 			(at 78.232 256.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
@@ -1908,7 +1908,7 @@
 			(at 76.2 254.0 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "SN74LVC1G17DBVR"
+		(property "MPN" "SN74LVC1G17DBVT"
 			(at 76.2 254.0 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1916,7 +1916,7 @@
 			(at 76.2 254.0 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "TI only: DigiKey also lists a UMW part under this number"
+		(property "BOM Comments" "TI only: others sell copies under this number. Allowed: TI's SN74LVC1G17DBVR, the same on a large reel"
 			(at 76.2 254.0 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2002,15 +2002,15 @@
 			(at 55.88 228.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 55.88 228.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 55.88 228.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 55.88 228.6 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2069,7 +2069,7 @@
 			(at 106.68 254.0 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "RC0603FR-07100RL"
+		(property "MPN" "RC0603FR-10100RL"
 			(at 106.68 254.0 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2077,7 +2077,7 @@
 			(at 106.68 254.0 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-07100RL"
 			(at 106.68 254.0 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)

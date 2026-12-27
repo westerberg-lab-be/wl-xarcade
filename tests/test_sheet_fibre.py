@@ -44,6 +44,11 @@ CHANGED = {("R32", "1"): "DOSE_5V", ("U1", "I5"): "LICK_MOD_MCU",
            ("U1", "J6"): "unconnected-(U1-GP24-PadJ6)", ("J10", "4"): "LICK_MOD",
            ("U1", "B4"): "MCU_3V3"}       # the RUN pull-up (R128)
 VALUE_NOW = {"R32": "4.7k"}               # R126
+# R142, R143: parts nobody had in stock on 2026-12-27, by their old value; the nets on their pins stay
+PART_NOW = {"CDSOD323-T08LC": "CDSOD323-T08C", "BAT54S-7-F": "BAT54SLT1G", "BAT54-7-F": "NSVBAT54LT1G",
+            "SN74LVC1G17DBVR": "SN74LVC1G17DBVT", "TLV3201AIDBVR": "TLV3201AIDBVT", "OPA376AIDBVR": "OPA376AIDCKR"}
+# but U8's: the SC70-5 has +IN 1, -IN 3, OUT 4 where the SOT-23-5 has OUT 1, +IN 3, -IN 4
+CHANGED |= {("U8", "1"): "PD_BIAS", ("U8", "3"): "PD_INN", ("U8", "4"): "PD_TIA"}
 
 
 def pins(v) -> list[str]:
@@ -95,7 +100,7 @@ def test_every_surviving_part_keeps_its_value_and_pin_nets(nl):
         if ref in RETIRED:
             continue
         assert ref in nl.comps, f"{ref} is gone"
-        assert nl.comps[ref][0] == VALUE_NOW.get(ref, was["value"]), (ref, nl.comps[ref][0], was["value"])
+        assert nl.comps[ref][0] == VALUE_NOW.get(ref, PART_NOW.get(was["value"], was["value"])), (ref, nl.comps[ref][0], was["value"])
         # carrier.net spells "/" in a pin name as "{slash}"; the XML export does not.
         want = {p: CHANGED.get((ref, p), n.replace("{slash}", "/")) for p, n in was["pins"].items()}
         assert pin_nets(nl, ref) == want, ref
@@ -380,7 +385,7 @@ def test_the_status_receiver_goes_through_u23_to_the_standard_port(nl, refs, bui
     assert across(nl, pu) == {"+3V45_USB", "STATUS_RX"}
     assert nl.net_of(rx, str(RX_PINS["data"])) == "STATUS_RX"
     # Not inverted: mark is dark (contract s10.5).
-    assert nl.comps[b] == nl.comps["U6"] == ("SN74LVC1G17DBVR", "74xGxx:74LVC1G17")
+    assert nl.comps[b] == nl.comps["U6"] == ("SN74LVC1G17DBVT", "74xGxx:74LVC1G17")
     assert nl.net_of(b, LVC["A"]) == "STATUS_RX" and nl.net_of(b, LVC["Y"]) == "STATUS_RXD"
     assert nl.net_of(b, LVC["VCC"]) == "+3V45_USB" and nl.net_of(b, LVC["GND"]) == "GND"
     assert on(nl, "STATUS_RX") == {rx, pu, b}

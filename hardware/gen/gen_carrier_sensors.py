@@ -35,7 +35,7 @@ photodiode has its own cable (R44); the lick module keeps the M12. Nothing excee
 THE PHOTODIODE CHAIN (part-selection s8; the dynamics in hardware/spice/pd_comp.cir and
 tests/test_spice_pd.py).
   - BPW34 on the front module (Vishay 81521), at zero bias: anode on PD_BIAS, cathode on PD_K.
-  - TIA: TI OPA376AIDBVR on +3V3 (SBOS406G; opa376.pins_dbv: 1 OUT, 2 V-, 3 +IN, 4 -IN, 5 V+).
+  - TIA: TI OPA376AIDCKR on +3V3 (SBOS406G; SC70-5, opa376.pins_dck: 1 +IN, 2 V-, 3 -IN, 4 OUT, 5 V+; ruling R143).
     -IN = PD_INN, +IN = PD_BIAS, OUT = PD_TIA. PD_K (the connector, its ESD321) reaches -IN
     through 1 kOhm (design.pd_k_series_ohm; ruling R49): with the ESD321 clamping a strike at
     6.8-9 V, it holds the current into -IN to <= 8.7 mA, under the 10 mA absolute maximum
@@ -60,7 +60,7 @@ tests/test_spice_pd.py).
     diode, which holds -IN at about PD_BIAS - 0.35 V (bpw34.vo_mv_1mw), inside the OPA376's
     (V-) - 0.1 V input range (opa376.vcm_below_vminus_v). Grounding the anode instead would
     put -IN at -0.35 V, outside it, where SBOS406G says nothing about phase reversal.
-  - Comparator: TI TLV3201AIDBVR on +3V3 (SBOS561C; tlv3201.pins_dbv), non-inverting with
+  - Comparator: TI TLV3201AIDBVT on +3V3 (SBOS561C; tlv3201.pins_dbv), non-inverting with
     external hysteresis (s8.1.2.2, Figure 8-5): R1 10 kOhm PD_TIA -> IN+ (design.pd_hys_in_kohm),
     R2 220 kOhm OUT -> IN+ (design.pd_hys_fb_kohm). Band at the TIA output
     VCC R1/R2 = 150 mV (Eq. 6), against its 3 mV offset. OUT = PD_COMP -> Pi GPIO20, push-pull,
@@ -76,13 +76,13 @@ tests/test_spice_pd.py).
 
 THE LICK FRONT END (part-selection s9.1, spec s6.3). Adafruit 2168's receiver is an open
 collector: 10 kOhm to +3V3 on the carrier (adafruit_breakbeam.pullup_suggested_kohm) on
-LICK_RAW, 1 kOhm (design.lick_series_ohm; ruling R52, was 100 Ohm) to LICK_IN, BAT54S-7-F (pin 1
+LICK_RAW, 1 kOhm (design.lick_series_ohm; ruling R52, was 100 Ohm) to LICK_IN, BAT54SLT1G (pin 1
 anode to GND, pin 2 cathode to +3V3, pin 3 common on LICK_IN; bat54s.pins_sot23_bat54s),
 SN74LVC1G17 on +3V3 -> LICK -> Pi GPIO24. The 5 V supply never reaches the signal. The 1 kOhm
 into LICK_IN's 27.5 pF (the buffer's CI 4.5 pF typical, the BAT54S's two diodes at 10 pF max
 each, 3 pF of trace ASSUMED) is a 28 ns time constant, against a beam break of milliseconds and
 the 10 kOhm pull-up's own rise into the M12 cable; the buffer's and the clamp's leakage
-(<= 7 uA) drop 7 mV across it. A strike that the T08LC clamps at 13.4 V (1 A) puts at most
+(<= 7 uA) drop 7 mV across it. A strike that the T08C clamps at 13.4 V (1 A) puts at most
 (13.4 - 3.6) V / 1 kOhm = 10 mA into the BAT54S.
 
 THE CAMERA EXPOSURE INPUT (rulings R22, R26; part-selection s9.2). Isolated and driven from
@@ -96,8 +96,8 @@ SO4 (11-3C1, 4.55 x 2.6 mm; Package_SO:SOIC-4_4.55x2.6mm_P1.27mm). Carrier side:
 GND, collector CAM_C pulled to +3V3 by 22 kOhm (design.cam_in_pullup_kohm), SN74LVC1G17
 (the Schmitt buffer s9.2 calls for) -> CAM_FRAME -> Pi GPIO27. An active camera output pulls
 CAM_FRAME LOW. Constant-current drive is not used: s9.2 opened no CCR datasheet.
-  - D_r: Diodes BAT54-7-F, SOT23, pin 1 anode, pin 3 cathode, pin 2 not connected
-    (bat54s.pins_sot23_bat54, DS11005 p.1). KiCad's Diode library has no single-BAT54 SOT-23
+  - D_r: onsemi NSVBAT54LT1G, SOT23, pin 1 anode, pin 3 cathode, pin 2 not connected
+    (bat54s.pins_sot23_bat54, BAT54LT1/D p.1). KiCad's Diode library has no single-BAT54 SOT-23
     symbol; Diode:BAT54W has the same pin numbering (1 A, 2 NC, 3 K) and is drawn here with
     the SOT-23 footprint.
 
@@ -112,10 +112,10 @@ gets a clamp at its connector:
     VTH from levels that already contain the leakage at that temperature, so only its drift
     counts). Its 1.1 pF joins PD_K's ~420 pF, behind the 1 kOhm (pd_loop.cir). On
     PD_BIAS (882 Ohm Thevenin, 1 uF) the same 50 nA is 44 uV.
-  - LICK_RAW (M12 pin 5), LICK_MOD (pin 4) and FM_5V (M12 pin 3): Bourns CDSOD323-T08LC (VWM 8 V,
-    cdsod323_t08lc), the part on the dose BNC. LICK_RAW's was an ESD321 until ruling R51: the
+  - LICK_RAW (M12 pin 5), LICK_MOD (pin 4) and FM_5V (M12 pin 3): Bourns CDSOD323-T08C (VWM 8 V,
+    cdsod323_t08c), the part on the dose BNC. LICK_RAW's was an ESD321 until ruling R51: the
     two share the M12 cable, and a short between them would hold an ESD321 (VBRF 4.5 V min)
-    in breakdown from FM_5V through the polyfuse, up to ~0.7 W in a SOD-523. The T08LC does
+    in breakdown from FM_5V through the polyfuse, up to ~0.7 W in a SOD-523. The T08C does
     not conduct at 5 V. 5 V on LICK_RAW is otherwise tolerated: the 10 kOhm pull-up passes
     0.2 mA back into +3V3; the 1 kOhm (ruling R52) and the BAT54S hold LICK_IN at most 0.40 V
     above +3V3 (bat54s.vf_max_mv_10ma: 2 mA lies between the 1 mA and 10 mA rows, so the 10 mA
@@ -161,7 +161,7 @@ LOCAL_NETS = {"FM_5V", "PD_K", "PD_INN", "PD_BIAS", "PD_TIA", "PD_HYS", "PD_VTH"
 
 D = PARAMS["design"]
 LVC = {k: str(v) for k, v in PARAMS["sn74lvc1g17"]["pins_dbv"].items()}
-OPA = {k: str(v) for k, v in PARAMS["opa376"]["pins_dbv"].items()}
+OPA = {k: str(v) for k, v in PARAMS["opa376"]["pins_dck"].items()}
 CMP = {k: str(v) for k, v in PARAMS["tlv3201"]["pins_dbv"].items()}
 TLP = {k: str(v) for k, v in PARAMS["tlp291"]["pins"].items()}
 B54 = {k: str(v) for k, v in PARAMS["bat54s"]["pins_sot23_bat54"].items()}
@@ -191,7 +191,8 @@ FP_R = "Resistor_SMD:R_0603_1608Metric"
 FP_R2512 = "Resistor_SMD:R_2512_6332Metric"
 FP_C = "Capacitor_SMD:C_0603_1608Metric"
 FP_SOT23_5 = "Package_TO_SOT_SMD:SOT-23-5"     # TI DBV
-FP_SOT23 = "Package_TO_SOT_SMD:SOT-23"         # BAT54S-7-F, BAT54-7-F
+FP_SC70_5 = "Package_TO_SOT_SMD:SOT-353_SC-70-5"      # TI DCK (the OPA376, R143)
+FP_SOT23 = "Package_TO_SOT_SMD:SOT-23"         # BAT54SLT1G, NSVBAT54LT1G
 FP_SO4 = "Package_SO:SOIC-4_4.55x2.6mm_P1.27mm"   # TLP291, Toshiba 11-3C1
 FP_TRIM = "Potentiometer_SMD:Potentiometer_Bourns_3314J_Vertical"
 FP_FRONT = "Connector_Phoenix_MC:PhoenixContact_MC_1,5_8-G-3.81_1x08_P3.81mm_Horizontal"
@@ -199,7 +200,7 @@ FP_PD = "Connector_Phoenix_MC:PhoenixContact_MC_1,5_3-G-3.81_1x03_P3.81mm_Horizo
 FP_PTC = "Fuse:Fuse_1812_4532Metric"           # Bourns MF-MSMF, 1812
 # Task 13 (review K6): 5.08 mm MSTBA, so the 3.81 mm 12 V plug cannot mate it (phoenix-1757019.pdf)
 FP_CAM = "Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal"
-FP_SOD323 = "Diode_SMD:D_SOD-323"              # Bourns CDSOD323-T08LC, -T24LC
+FP_SOD323 = "Diode_SMD:D_SOD-323"              # Bourns CDSOD323-T08C, -T24LC
 FP_TP = "TestPoint:TestPoint_Pad_D1.5mm"
 FP_SOD523 = "Diode_SMD:D_SOD-523"              # TI ESD321DYAR (DYA)
 ESD321 = {k: str(v) for k, v in PARAMS["esd321"]["pins_dya"].items()}
@@ -221,7 +222,7 @@ def esd321(s: Sheet, x: float, y: float, line: str) -> str:
 
 def lvc1g17(s: Sheet, x: float, y: float, a: str, yout: str,
             cap_xy: tuple[float, float]) -> tuple[str, str]:
-    u, pins = s.place("74xGxx", "74LVC1G17", "U", "SN74LVC1G17DBVR", x, y, FP_SOT23_5)
+    u, pins = s.place("74xGxx", "74LVC1G17", "U", "SN74LVC1G17DBVT", x, y, FP_SOT23_5)
     s.wire(u, x, y, pins, {LVC["NC"]: None, LVC["A"]: a, LVC["Y"]: yout,
                            LVC["VCC"]: "+3V3", LVC["GND"]: "GND"})
     return u, bypass(s, *cap_xy, "+3V3")
@@ -247,9 +248,9 @@ def build() -> tuple[Sheet, dict]:
     # ESD at the two connectors (R46).
     refs["PD_K_ESD"] = esd321(s, 60.96, 27.94, "PD_K")
     refs["PD_BIAS_ESD"] = esd321(s, 60.96, 43.18, "PD_BIAS")
-    refs["LICK_TVS"] = s.two_pin("Device", "D_TVS", "D", "CDSOD323-T08LC", 60.96, 63.5,
+    refs["LICK_TVS"] = s.two_pin("Device", "D_TVS", "D", "CDSOD323-T08C", 60.96, 63.5,
                                  "LICK_RAW", "GND", FP_SOD323)                 # R51
-    refs["FM_5V_TVS"] = s.two_pin("Device", "D_TVS", "D", "CDSOD323-T08LC", 60.96, 91.44,
+    refs["FM_5V_TVS"] = s.two_pin("Device", "D_TVS", "D", "CDSOD323-T08C", 60.96, 91.44,
                                   "FM_5V", "GND", FP_SOD323)
     refs["FM_FUSE"] = s.two_pin("Device", "Polyfuse", "F", "MF-MSMF014", 45.72, Y_PD + 38.1,
                                 "+5V", "FM_5V", FP_PTC)
@@ -264,8 +265,8 @@ def build() -> tuple[Sheet, dict]:
 
     # -- the TIA ------------------------------------------------------------------------
     x, y = 114.3, Y_PD
-    u, pins = s.place("Amplifier_Operational", "OPA376xxDBV", "U", "OPA376AIDBVR", x, y,
-                      FP_SOT23_5)
+    u, pins = s.place("Amplifier_Operational", "OPA376xxDCK", "U", "OPA376AIDCKR", x, y,
+                      FP_SC70_5)
     s.wire(u, x, y, pins, {OPA["INN"]: "PD_INN", OPA["INP"]: "PD_BIAS", OPA["OUT"]: "PD_TIA",
                            OPA["VPLUS"]: "+3V3", OPA["VMINUS"]: "GND"})
     refs["TIA"] = u
@@ -287,7 +288,7 @@ def build() -> tuple[Sheet, dict]:
     refs["PD_HYS_FB"] = s.two_pin("Device", "R", "R", ohm(D["pd_hys_fb_kohm"] * 1e3),
                                   165.1, Y_PD - 30.48, "PD_COMP", "PD_HYS", FP_R)
     x, y = 190.5, Y_PD
-    u, pins = s.place("wl-xarcade", "TLV3201", "U", "TLV3201AIDBVR", x, y, FP_SOT23_5)
+    u, pins = s.place("wl-xarcade", "TLV3201", "U", "TLV3201AIDBVT", x, y, FP_SOT23_5)
     s.wire(u, x, y, pins, {CMP["INP"]: "PD_HYS", CMP["INN"]: "PD_VTH", CMP["OUT"]: "PD_COMP",
                            CMP["VCC"]: "+3V3", CMP["GND"]: "GND"})
     refs["CMP"] = u
@@ -311,16 +312,16 @@ def build() -> tuple[Sheet, dict]:
     refs["LICK_SER"] = s.two_pin("Device", "R", "R", ohm(D["lick_series_ohm"]),
                                  76.2, Y_LICK, "LICK_RAW", "LICK_IN", FP_R)
     x, y = 101.6, Y_LICK + 20.32
-    d, pins = s.place("Diode", "BAT54S", "D", "BAT54S-7-F", x, y, FP_SOT23)
+    d, pins = s.place("Diode", "BAT54S", "D", "BAT54SLT1G", x, y, FP_SOT23)
     s.wire(d, x, y, pins, {B54S["A"]: "GND", B54S["K"]: "+3V3", B54S["COM"]: "LICK_IN"})
     refs["LICK_CLAMP"] = d
     refs["LICK_BUF"], refs["BYPASS"]["LICK_BUF"] = lvc1g17(
         s, 139.7, Y_LICK, "LICK_IN", "LICK", (119.38, Y_LICK + 25.4))
 
-    # -- LICK_MOD: dark by itself, clamped at J10 (R129; the T08LC for R51's reason) -----------
+    # -- LICK_MOD: dark by itself, clamped at J10 (R129; the T08C for R51's reason) -----------
     refs["LICK_MOD_PD"] = s.two_pin("Device", "R", "R", ohm(D["lick_mod_pulldown_kohm"] * 1e3),
                                     45.72, Y_LICK - 25.4, "LICK_MOD", "GND", FP_R, ref="R70")
-    refs["LICK_MOD_TVS"] = s.two_pin("Device", "D_TVS", "D", "CDSOD323-T08LC", 30.48, Y_LICK - 25.4,
+    refs["LICK_MOD_TVS"] = s.two_pin("Device", "D_TVS", "D", "CDSOD323-T08C", 30.48, Y_LICK - 25.4,
                                      "LICK_MOD", "GND", FP_SOD323, ref="D15")
 
     # -- the camera exposure input --------------------------------------------------------
@@ -336,7 +337,7 @@ def build() -> tuple[Sheet, dict]:
     refs["CAM_RSH"] = s.two_pin("Device", "R", "R", ohm(D["cam_in_rsh_ohm"]),
                                 76.2, Y_CAM + 12.7, "CAM_LED_A", "CAM_IN_N", FP_R)
     x, y = 96.52, Y_CAM + 12.7
-    d, pins = s.place("Diode", "BAT54W", "D", "BAT54-7-F", x, y, FP_SOT23)
+    d, pins = s.place("Diode", "BAT54W", "D", "NSVBAT54LT1G", x, y, FP_SOT23)
     s.wire(d, x, y, pins, {B54["A"]: "CAM_IN_N", B54["K"]: "CAM_LED_A", B54["NC"]: None})
     refs["CAM_DR"] = d
     x, y = 127.0, Y_CAM
@@ -363,13 +364,13 @@ def build() -> tuple[Sheet, dict]:
         "Threshold: 8.2k + 10k trimmer + 3.3k, wiper on IN-. Set VTH = ((Vdark+Vwhite)/2 + 75 mV) / (1 + 10/220).",
         "Photocurrent at full white ASSUMED 2-50 uA (no screen luminance opened). hardware/spice/pd_comp.cir: one edge each way.",
         "Lick: LICK_RAW 10k to +3V3 -> 1k (R52) -> BAT54S -> SN74LVC1G17 -> LICK (Pi GPIO24). 5 V never on the signal.",
-        "LICK_MOD (R129): MCU GPIO23 through 330R (pi_mcu), 100k down and a T08LC here -> J10 pin 4. Dark until firmware drives it.",
+        "LICK_MOD (R129): MCU GPIO23 through 330R (pi_mcu), 100k down and a T08C here -> J10 pin 4. Dark until firmware drives it.",
         "Camera (R22, R26): isolated, driven from the camera side, 2.9-24 V. 1k 2512 + 4.7k shunt + BAT54 reverse -> TLP291 GB.",
         "Camera, carrier side: phototransistor to GND, 22k to +3V3 -> SN74LVC1G17 -> CAM_FRAME (Pi GPIO27). Active = LOW.",
-        "D_r is a BAT54-7-F (SOT-23: 1 A, 2 NC, 3 K) drawn with KiCad's BAT54W symbol (same numbering).",
+        "D_r is a NSVBAT54LT1G (SOT-23: 1 A, 2 NC, 3 K) drawn with KiCad's BAT54W symbol (same numbering).",
         "Layout (Task 13): LED-side copper (CAM_IN_P, CAM_IN_N, CAM_LED_A) kept clear of GND.",
         "Layout (Task 13, R44): PD_K short and guarded; unshielded PD_K and LICK_RAW runs <= 5 cm, >= 10 mm apart, over GND.",
-        "ESD (R46, R51): ESD321 on PD_K, PD_BIAS (<= 50 nA: <= 10 mV on PD_TIA); T08LC on LICK_RAW, FM_5V; T24LC across CAM_IN_P/N.",
+        "ESD (R46, R51): ESD321 on PD_K, PD_BIAS (<= 50 nA: <= 10 mV on PD_TIA); T08C on LICK_RAW, FM_5V; T24LC across CAM_IN_P/N.",
         "Camera: the T24LC takes differential strikes; common mode fires spark gaps SG1/SG2 at J11 (R50, PCB copper only).",
     ], X_NOTE, Y_NOTE)
     return s, refs

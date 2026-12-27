@@ -188,7 +188,7 @@ def build() -> tuple[Sheet, dict]:
 
     # -- RWD_CMD: the tap after the buffer -------------------------------------------
     refs["RWD_BUF"], refs["BYPASS"]["RWD_BUF"] = logic(
-        s, "74LVC1G17", "SN74LVC1G17DBVR", 88.9, Y_RWD, LVC,
+        s, "74LVC1G17", "SN74LVC1G17DBVT", 88.9, Y_RWD, LVC,
         {"NC": None, "A": "DOSE_5V", "Y": "RWD_CMD", "VCC": "+3V3", "GND": "GND"},
         (66.04, Y_RWD - 25.4))
 
@@ -201,7 +201,7 @@ def build() -> tuple[Sheet, dict]:
     s.retire("D4")                  # was the BAT54S
     s.retire("R34")                 # was the 10k 0.1 % pull-up (R71)
     refs["WITNESS_BUF"], refs["BYPASS"]["WITNESS_BUF"] = logic(
-        s, "74LVC1G17", "SN74LVC1G17DBVR", 139.7, Y_WIT, LVC,
+        s, "74LVC1G17", "SN74LVC1G17DBVT", 139.7, Y_WIT, LVC,
         {"NC": None, "A": "WITNESS_IN", "Y": "WITNESS", "VCC": "+3V3", "GND": "GND"},
         (119.38, Y_WIT + 25.4))
 
@@ -212,7 +212,7 @@ def build() -> tuple[Sheet, dict]:
     refs["BARCODE_PD"] = s.two_pin("Device", "R", "R", R_BAR_PD, 40.64, Y_BAR + 25.4,
                                    "BARCODE", "GND", FP_R)
     refs["BARCODE_BUF"], refs["BYPASS"]["BARCODE_BUF"] = logic(
-        s, "74LVC1G17", "SN74LVC1G17DBVR", 76.2, Y_BAR, LVC,
+        s, "74LVC1G17", "SN74LVC1G17DBVT", 76.2, Y_BAR, LVC,
         {"NC": None, "A": "BARCODE", "Y": "BARCODE_DRV", "VCC": "+3V3", "GND": "GND"},
         (55.88, Y_BAR - 25.4))
     refs["BARCODE_SER"] = s.two_pin("Device", "R", "R", R_BAR_SER, 106.68, Y_BAR,

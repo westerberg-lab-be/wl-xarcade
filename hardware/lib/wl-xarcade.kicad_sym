@@ -1041,7 +1041,7 @@
 				)
 			)
 		)
-		(property "Value" "TLV3201AIDBVR"
+		(property "Value" "TLV3201AIDBVT"
 			(at -7.62 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)

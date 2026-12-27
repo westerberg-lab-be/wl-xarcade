@@ -221,18 +221,61 @@ def _footprint_blocks(text: str) -> dict:
     return out
 
 
-def test_the_route_was_searched_on_this_board_and_carries_nothing():
-    """The fibre revision's route (Task 7) was searched on today's placement, with the SMA jacks
-    in place: freerouting.json records no `carry` (ruling R76 carried the route searched on the
-    BNC board; R77 retired two of those jacks and R84 moved the bottom row), and build redraws no
-    run beside a jack."""
+def test_the_route_is_the_searchs_but_for_the_photodiodes_corner():
+    """Freerouting's copper was searched on this placement, but for U8 and the three parts at its -IN, which ruling R143 laid
+    anew by hand when U8 became the SC70-5: freerouting.json records that one `carry` and no other, and build redraws no run
+    beside a jack (R76's redraws went with the BNC board)."""
     import ast
     doc = json.loads((CARRIER / "routes" / "freerouting.json").read_text())
-    assert "carried" not in doc
+    (c,) = doc["carried"]
+    assert c["footprints"] == ["C10", "R39", "R40", "U8"] and "R143" in c["why"]
     src = (GEN / "route_carrier.py").read_text()
     (node,) = [n for n in ast.parse(src).body if isinstance(n, ast.AnnAssign)
                and getattr(n.target, "id", "") == "JACK_REDRAWS"]
     assert ast.literal_eval(node.value) == []
+
+
+def test_carry_sees_a_moved_part_or_net_and_not_another_order_code(tmp_path):
+    """`carry` compares two placements footprint by footprint. Planted: another MPN and another value (nothing moves: no
+    difference); a part 0.1 mm aside, a pad on another net, a longer board (each named)."""
+    text = PLACED.read_text()
+    d8, d9 = _footprint_blocks(text)["D8"], _footprint_blocks(text)["D9"]
+    at = re.search(r"\n\t\t\(at (\S+)", d8).group(1)
+    plants = {
+        "codes": text.replace('"CDSOD323-T08C"', '"CDSOD323-T08LC"'),
+        "moved": text.replace(d8, d8.replace(f"(at {at}", f"(at {float(at) + 0.1:g}", 1)),
+        "net": text.replace(d9, re.sub(r'\(net [^)]*\)', '(net "+5V")', d9, count=1)),
+        "outline": text.replace("(end 165.0 205.5)", "(end 165.1 205.5)")}
+    for name, t in plants.items():
+        assert t != text, name
+        (tmp_path / f"{name}.txt").write_text(t)
+    r = subprocess.run([KICAD_PY, "-c", """
+import json, sys
+from pathlib import Path
+sys.path.insert(0, sys.argv[1])
+import route_carrier as r
+def of(p): return r.footprints(r.without_order_codes(r.routing_text(Path(p).read_text())))
+a = of(sys.argv[2])
+print("OUT" + json.dumps({Path(p).stem: sorted(k for k in a if a[k] != of(p)[k]) for p in sys.argv[3:]}))
+""", str(GEN), str(PLACED), *(str(tmp_path / f"{n}.txt") for n in plants)], check=True, capture_output=True, text=True)
+    out = json.loads(r.stdout[r.stdout.index("OUT") + 3:].splitlines()[0])
+    assert out == {"codes": [], "moved": ["D8"], "net": ["D9"], "outline": [""]}
+
+
+def test_the_photodiode_corner_is_short(facts):
+    """R143: Rf, Cf and the 1 kOhm at U8's -IN (pin 3), which has 5 mm of track in all; the amplifier's output crosses nothing."""
+    def pad(ref, num):
+        block = _footprint_blocks(PCB.read_text())[ref]
+        x, y, *rot = map(float, re.search(r"\n\t\t\(at ([^)]*)\)", block).group(1).split())
+        px, py = map(float, re.search(rf'\(pad "{num}" [^\n]*\n\t\t\t\(at (\S+) ([^\s)]+)', block).groups())
+        a = math.radians(rot[0] if rot else 0)
+        return x + px * math.cos(a) + py * math.sin(a), y - px * math.sin(a) + py * math.cos(a)
+    inn = pad("U8", "3")
+    for ref, most in (("R39", 1.7), ("R40", 2.4), ("C10", 3.3)):
+        assert math.dist(inn, pad(ref, "2")) <= most, ref
+    assert facts["pd_inn"]["length"] <= 5.0
+    doc = json.loads((CARRIER / "routes" / "special.json").read_text())
+    assert [v for v in doc["vias"] if v["net"] in ("PD_TIA", "PD_INN")] == []
 
 
 def test_the_stamp_leaves_out_what_the_bom_notes_say_and_nothing_else():

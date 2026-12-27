@@ -347,11 +347,11 @@
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CC0603KRX7R9BB104")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 50 V")
+					(name "BOM Comments") "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
@@ -368,15 +368,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CC0603KRX7R9BB104")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "YAGEO")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 50 V")
+				(value "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 			)
 			(property
 				(name "Sheetname")
@@ -415,15 +415,15 @@
 		)
 		(comp
 			(ref "D14")
-			(value "CDSOD323-T08LC")
+			(value "CDSOD323-T08C")
 			(footprint "Diode_SMD:D_SOD-323")
 			(fields
 				(field
-					(name "MPN") "CDSOD323-T08LC")
+					(name "MPN") "CDSOD323-T08C")
 				(field
 					(name "Manufacturer") "Bourns Inc.")
 				(field
-					(name "BOM Comments") "bidirectional")
+					(name "BOM Comments") "bidirectional: the C at the end. Allowed: CDSOD323-T08LC. Never the T08 or T08L, which conduct one way")
 				(field
 					(name "Footprint") "Diode_SMD:D_SOD-323")
 				(field
@@ -440,7 +440,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CDSOD323-T08LC")
+				(value "CDSOD323-T08C")
 			)
 			(property
 				(name "Manufacturer")
@@ -448,7 +448,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "bidirectional")
+				(value "bidirectional: the C at the end. Allowed: CDSOD323-T08LC. Never the T08 or T08L, which conduct one way")
 			)
 			(property
 				(name "Sheetname")
@@ -870,11 +870,11 @@
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0733RL")
+					(name "MPN") "RC0603FR-1033RL")
 				(field
 					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 1 %")
+					(name "BOM Comments") "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -891,7 +891,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0733RL")
+				(value "RC0603FR-1033RL")
 			)
 			(property
 				(name "Manufacturer")
@@ -899,7 +899,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 1 %")
+				(value "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 			)
 			(property
 				(name "Sheetname")
@@ -942,11 +942,11 @@
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0733RL")
+					(name "MPN") "RC0603FR-1033RL")
 				(field
 					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 1 %")
+					(name "BOM Comments") "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -963,7 +963,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0733RL")
+				(value "RC0603FR-1033RL")
 			)
 			(property
 				(name "Manufacturer")
@@ -971,7 +971,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 1 %")
+				(value "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 			)
 			(property
 				(name "Sheetname")
@@ -1014,11 +1014,11 @@
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0733RL")
+					(name "MPN") "RC0603FR-1033RL")
 				(field
 					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 1 %")
+					(name "BOM Comments") "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -1035,7 +1035,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0733RL")
+				(value "RC0603FR-1033RL")
 			)
 			(property
 				(name "Manufacturer")
@@ -1043,7 +1043,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 1 %")
+				(value "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 			)
 			(property
 				(name "Sheetname")
@@ -1086,11 +1086,11 @@
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0733RL")
+					(name "MPN") "RC0603FR-1033RL")
 				(field
 					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 1 %")
+					(name "BOM Comments") "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -1107,7 +1107,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0733RL")
+				(value "RC0603FR-1033RL")
 			)
 			(property
 				(name "Manufacturer")
@@ -1115,7 +1115,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 1 %")
+				(value "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 			)
 			(property
 				(name "Sheetname")
@@ -1158,11 +1158,11 @@
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0733RL")
+					(name "MPN") "RC0603FR-1033RL")
 				(field
 					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 1 %")
+					(name "BOM Comments") "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -1179,7 +1179,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0733RL")
+				(value "RC0603FR-1033RL")
 			)
 			(property
 				(name "Manufacturer")
@@ -1187,7 +1187,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 1 %")
+				(value "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 			)
 			(property
 				(name "Sheetname")
@@ -1230,11 +1230,11 @@
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0733RL")
+					(name "MPN") "RC0603FR-1033RL")
 				(field
 					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 1 %")
+					(name "BOM Comments") "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -1251,7 +1251,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0733RL")
+				(value "RC0603FR-1033RL")
 			)
 			(property
 				(name "Manufacturer")
@@ -1259,7 +1259,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 1 %")
+				(value "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 			)
 			(property
 				(name "Sheetname")
@@ -1302,11 +1302,11 @@
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0733RL")
+					(name "MPN") "RC0603FR-1033RL")
 				(field
 					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 1 %")
+					(name "BOM Comments") "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -1323,7 +1323,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0733RL")
+				(value "RC0603FR-1033RL")
 			)
 			(property
 				(name "Manufacturer")
@@ -1331,7 +1331,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 1 %")
+				(value "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 			)
 			(property
 				(name "Sheetname")
@@ -1374,11 +1374,11 @@
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0733RL")
+					(name "MPN") "RC0603FR-1033RL")
 				(field
 					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 1 %")
+					(name "BOM Comments") "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -1395,7 +1395,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0733RL")
+				(value "RC0603FR-1033RL")
 			)
 			(property
 				(name "Manufacturer")
@@ -1403,7 +1403,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 1 %")
+				(value "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 			)
 			(property
 				(name "Sheetname")
@@ -1446,11 +1446,11 @@
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0733RL")
+					(name "MPN") "RC0603FR-1033RL")
 				(field
 					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 1 %")
+					(name "BOM Comments") "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -1467,7 +1467,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0733RL")
+				(value "RC0603FR-1033RL")
 			)
 			(property
 				(name "Manufacturer")
@@ -1475,7 +1475,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 1 %")
+				(value "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 			)
 			(property
 				(name "Sheetname")
@@ -1518,11 +1518,11 @@
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0733RL")
+					(name "MPN") "RC0603FR-1033RL")
 				(field
 					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 1 %")
+					(name "BOM Comments") "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -1539,7 +1539,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0733RL")
+				(value "RC0603FR-1033RL")
 			)
 			(property
 				(name "Manufacturer")
@@ -1547,7 +1547,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 1 %")
+				(value "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 			)
 			(property
 				(name "Sheetname")
@@ -1590,11 +1590,11 @@
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0733RL")
+					(name "MPN") "RC0603FR-1033RL")
 				(field
 					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 1 %")
+					(name "BOM Comments") "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -1611,7 +1611,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0733RL")
+				(value "RC0603FR-1033RL")
 			)
 			(property
 				(name "Manufacturer")
@@ -1619,7 +1619,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 1 %")
+				(value "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 			)
 			(property
 				(name "Sheetname")
@@ -1662,11 +1662,11 @@
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0733RL")
+					(name "MPN") "RC0603FR-1033RL")
 				(field
 					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 1 %")
+					(name "BOM Comments") "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -1683,7 +1683,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0733RL")
+				(value "RC0603FR-1033RL")
 			)
 			(property
 				(name "Manufacturer")
@@ -1691,7 +1691,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 1 %")
+				(value "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 			)
 			(property
 				(name "Sheetname")
@@ -1734,11 +1734,11 @@
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0733RL")
+					(name "MPN") "RC0603FR-1033RL")
 				(field
 					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 1 %")
+					(name "BOM Comments") "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -1755,7 +1755,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0733RL")
+				(value "RC0603FR-1033RL")
 			)
 			(property
 				(name "Manufacturer")
@@ -1763,7 +1763,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 1 %")
+				(value "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 			)
 			(property
 				(name "Sheetname")
@@ -1806,11 +1806,11 @@
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0733RL")
+					(name "MPN") "RC0603FR-1033RL")
 				(field
 					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 1 %")
+					(name "BOM Comments") "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -1827,7 +1827,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0733RL")
+				(value "RC0603FR-1033RL")
 			)
 			(property
 				(name "Manufacturer")
@@ -1835,7 +1835,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 1 %")
+				(value "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 			)
 			(property
 				(name "Sheetname")
@@ -1878,11 +1878,11 @@
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0733RL")
+					(name "MPN") "RC0603FR-1033RL")
 				(field
 					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 1 %")
+					(name "BOM Comments") "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -1899,7 +1899,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0733RL")
+				(value "RC0603FR-1033RL")
 			)
 			(property
 				(name "Manufacturer")
@@ -1907,7 +1907,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 1 %")
+				(value "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 			)
 			(property
 				(name "Sheetname")
@@ -1950,11 +1950,11 @@
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0733RL")
+					(name "MPN") "RC0603FR-1033RL")
 				(field
 					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 1 %")
+					(name "BOM Comments") "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -1971,7 +1971,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0733RL")
+				(value "RC0603FR-1033RL")
 			)
 			(property
 				(name "Manufacturer")
@@ -1979,7 +1979,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 1 %")
+				(value "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 			)
 			(property
 				(name "Sheetname")
@@ -2022,11 +2022,11 @@
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0733RL")
+					(name "MPN") "RC0603FR-1033RL")
 				(field
 					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 1 %")
+					(name "BOM Comments") "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -2043,7 +2043,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0733RL")
+				(value "RC0603FR-1033RL")
 			)
 			(property
 				(name "Manufacturer")
@@ -2051,7 +2051,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 1 %")
+				(value "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL")
 			)
 			(property
 				(name "Sheetname")
@@ -3072,11 +3072,11 @@
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CC0603KRX7R9BB104")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 50 V")
+					(name "BOM Comments") "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
@@ -3093,15 +3093,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CC0603KRX7R9BB104")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "YAGEO")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 50 V")
+				(value "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 			)
 			(property
 				(name "Sheetname")
@@ -3144,11 +3144,11 @@
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CC0603KRX7R9BB104")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 50 V")
+					(name "BOM Comments") "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
@@ -3165,15 +3165,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CC0603KRX7R9BB104")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "YAGEO")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 50 V")
+				(value "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 			)
 			(property
 				(name "Sheetname")
@@ -3216,11 +3216,11 @@
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CC0603KRX7R9BB104")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 50 V")
+					(name "BOM Comments") "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
@@ -3237,15 +3237,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CC0603KRX7R9BB104")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "YAGEO")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 50 V")
+				(value "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 			)
 			(property
 				(name "Sheetname")
@@ -3288,11 +3288,11 @@
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CC0603KRX7R9BB104")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 50 V")
+					(name "BOM Comments") "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
@@ -3309,15 +3309,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CC0603KRX7R9BB104")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "YAGEO")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 50 V")
+				(value "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 			)
 			(property
 				(name "Sheetname")
@@ -3720,11 +3720,11 @@
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0603FR-13100KL")
 				(field
 					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 1 %")
+					(name "BOM Comments") "0603, 1 %. Allowed: the same on another reel, RC0603FR-07100KL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -3741,7 +3741,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0603FR-13100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -3749,7 +3749,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 1 %")
+				(value "0603, 1 %. Allowed: the same on another reel, RC0603FR-07100KL")
 			)
 			(property
 				(name "Sheetname")
@@ -3792,11 +3792,11 @@
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100RL")
+					(name "MPN") "RC0603FR-10100RL")
 				(field
 					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 1 %")
+					(name "BOM Comments") "0603, 1 %. Allowed: the same on another reel, RC0603FR-07100RL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -3813,7 +3813,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100RL")
+				(value "RC0603FR-10100RL")
 			)
 			(property
 				(name "Manufacturer")
@@ -3821,7 +3821,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 1 %")
+				(value "0603, 1 %. Allowed: the same on another reel, RC0603FR-07100RL")
 			)
 			(property
 				(name "Sheetname")
@@ -4014,15 +4014,15 @@
 		)
 		(comp
 			(ref "U5")
-			(value "SN74LVC1G17DBVR")
+			(value "SN74LVC1G17DBVT")
 			(footprint "Package_TO_SOT_SMD:SOT-23-5")
 			(fields
 				(field
-					(name "MPN") "SN74LVC1G17DBVR")
+					(name "MPN") "SN74LVC1G17DBVT")
 				(field
 					(name "Manufacturer") "Texas Instruments")
 				(field
-					(name "BOM Comments") "TI only: DigiKey also lists a UMW part under this number")
+					(name "BOM Comments") "TI only: others sell copies under this number. Allowed: TI's SN74LVC1G17DBVR, the same on a large reel")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
 				(field
@@ -4039,7 +4039,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "SN74LVC1G17DBVR")
+				(value "SN74LVC1G17DBVT")
 			)
 			(property
 				(name "Manufacturer")
@@ -4047,7 +4047,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "TI only: DigiKey also lists a UMW part under this number")
+				(value "TI only: others sell copies under this number. Allowed: TI's SN74LVC1G17DBVR, the same on a large reel")
 			)
 			(property
 				(name "Sheetname")
@@ -4095,15 +4095,15 @@
 		)
 		(comp
 			(ref "U6")
-			(value "SN74LVC1G17DBVR")
+			(value "SN74LVC1G17DBVT")
 			(footprint "Package_TO_SOT_SMD:SOT-23-5")
 			(fields
 				(field
-					(name "MPN") "SN74LVC1G17DBVR")
+					(name "MPN") "SN74LVC1G17DBVT")
 				(field
 					(name "Manufacturer") "Texas Instruments")
 				(field
-					(name "BOM Comments") "TI only: DigiKey also lists a UMW part under this number")
+					(name "BOM Comments") "TI only: others sell copies under this number. Allowed: TI's SN74LVC1G17DBVR, the same on a large reel")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
 				(field
@@ -4120,7 +4120,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "SN74LVC1G17DBVR")
+				(value "SN74LVC1G17DBVT")
 			)
 			(property
 				(name "Manufacturer")
@@ -4128,7 +4128,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "TI only: DigiKey also lists a UMW part under this number")
+				(value "TI only: others sell copies under this number. Allowed: TI's SN74LVC1G17DBVR, the same on a large reel")
 			)
 			(property
 				(name "Sheetname")
@@ -4176,15 +4176,15 @@
 		)
 		(comp
 			(ref "U7")
-			(value "SN74LVC1G17DBVR")
+			(value "SN74LVC1G17DBVT")
 			(footprint "Package_TO_SOT_SMD:SOT-23-5")
 			(fields
 				(field
-					(name "MPN") "SN74LVC1G17DBVR")
+					(name "MPN") "SN74LVC1G17DBVT")
 				(field
 					(name "Manufacturer") "Texas Instruments")
 				(field
-					(name "BOM Comments") "TI only: DigiKey also lists a UMW part under this number")
+					(name "BOM Comments") "TI only: others sell copies under this number. Allowed: TI's SN74LVC1G17DBVR, the same on a large reel")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
 				(field
@@ -4201,7 +4201,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "SN74LVC1G17DBVR")
+				(value "SN74LVC1G17DBVT")
 			)
 			(property
 				(name "Manufacturer")
@@ -4209,7 +4209,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "TI only: DigiKey also lists a UMW part under this number")
+				(value "TI only: others sell copies under this number. Allowed: TI's SN74LVC1G17DBVR, the same on a large reel")
 			)
 			(property
 				(name "Sheetname")
@@ -4261,11 +4261,11 @@
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "CL10B105KA8NNNC")
+					(name "MPN") "C0603C105K3RACTU")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "KEMET")
 				(field
-					(name "BOM Comments") "0603, 25 V")
+					(name "BOM Comments") "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
@@ -4282,15 +4282,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B105KA8NNNC")
+				(value "C0603C105K3RACTU")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "KEMET")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 25 V")
+				(value "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC")
 			)
 			(property
 				(name "Sheetname")
@@ -4312,7 +4312,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "1016bde0-fbb2-4e3d-9d91-5d4f95bc52b0")
+			(tstamps "08d85045-5d74-4652-83ea-fc5d7885a61c")
 			(units
 				(unit
 					(name "A")
@@ -4333,11 +4333,11 @@
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CC0603KRX7R9BB104")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 50 V")
+					(name "BOM Comments") "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
@@ -4354,15 +4354,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CC0603KRX7R9BB104")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "YAGEO")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 50 V")
+				(value "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 			)
 			(property
 				(name "Sheetname")
@@ -4384,7 +4384,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "aeeb38c4-cb0b-47d3-8761-81bcdb82b470")
+			(tstamps "5c18dc7f-4432-4977-bd08-9ef039ce42e2")
 			(units
 				(unit
 					(name "A")
@@ -4456,7 +4456,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "943ea7ed-bb10-44e1-9688-63520eaa8984")
+			(tstamps "828b11cb-97dd-40e2-8342-e91726d22c5d")
 			(units
 				(unit
 					(name "A")
@@ -4477,11 +4477,11 @@
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CC0603KRX7R9BB104")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 50 V")
+					(name "BOM Comments") "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
@@ -4498,15 +4498,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CC0603KRX7R9BB104")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "YAGEO")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 50 V")
+				(value "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 			)
 			(property
 				(name "Sheetname")
@@ -4528,7 +4528,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "14f97bf5-61b6-400c-9d6f-6cccbc762522")
+			(tstamps "8da1176b-905b-4293-b083-c53196762ec3")
 			(units
 				(unit
 					(name "A")
@@ -4549,11 +4549,11 @@
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CC0603KRX7R9BB104")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 50 V")
+					(name "BOM Comments") "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
@@ -4570,15 +4570,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CC0603KRX7R9BB104")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "YAGEO")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 50 V")
+				(value "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 			)
 			(property
 				(name "Sheetname")
@@ -4600,7 +4600,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "ea3c279d-364e-492c-b4df-e9e71093b3b5")
+			(tstamps "7127be34-ec95-45a8-bb53-44c2d8bb8d49")
 			(units
 				(unit
 					(name "A")
@@ -4621,11 +4621,11 @@
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CC0603KRX7R9BB104")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 50 V")
+					(name "BOM Comments") "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
@@ -4642,15 +4642,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CC0603KRX7R9BB104")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "YAGEO")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 50 V")
+				(value "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 			)
 			(property
 				(name "Sheetname")
@@ -4672,7 +4672,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "a536ee32-d6e7-41d1-a852-0034e4aa9b94")
+			(tstamps "46a5d6e1-81ac-43d5-916a-83f07f47bccc")
 			(units
 				(unit
 					(name "A")
@@ -4693,11 +4693,11 @@
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CC0603KRX7R9BB104")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 50 V")
+					(name "BOM Comments") "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
@@ -4714,15 +4714,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CC0603KRX7R9BB104")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "YAGEO")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 50 V")
+				(value "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 			)
 			(property
 				(name "Sheetname")
@@ -4744,7 +4744,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "f2e69c39-7f2a-441c-9630-41a6d61b711b")
+			(tstamps "25d1313d-7ce6-4168-826f-3e206ed9175f")
 			(units
 				(unit
 					(name "A")
@@ -4816,7 +4816,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "032733e8-0854-4775-b5a9-1efecce00ad9")
+			(tstamps "e04a9e25-835d-4958-a770-71adad6a1efc")
 			(units
 				(unit
 					(name "A")
@@ -4888,7 +4888,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "412625d1-8f19-4332-bf3f-06a33d2b3d68")
+			(tstamps "766a1f67-c674-4962-a1f2-657559ffc0f2")
 			(units
 				(unit
 					(name "A")
@@ -4905,15 +4905,15 @@
 		)
 		(comp
 			(ref "D8")
-			(value "CDSOD323-T08LC")
+			(value "CDSOD323-T08C")
 			(footprint "Diode_SMD:D_SOD-323")
 			(fields
 				(field
-					(name "MPN") "CDSOD323-T08LC")
+					(name "MPN") "CDSOD323-T08C")
 				(field
 					(name "Manufacturer") "Bourns Inc.")
 				(field
-					(name "BOM Comments") "bidirectional")
+					(name "BOM Comments") "bidirectional: the C at the end. Allowed: CDSOD323-T08LC. Never the T08 or T08L, which conduct one way")
 				(field
 					(name "Footprint") "Diode_SMD:D_SOD-323")
 				(field
@@ -4930,7 +4930,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CDSOD323-T08LC")
+				(value "CDSOD323-T08C")
 			)
 			(property
 				(name "Manufacturer")
@@ -4938,7 +4938,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "bidirectional")
+				(value "bidirectional: the C at the end. Allowed: CDSOD323-T08LC. Never the T08 or T08L, which conduct one way")
 			)
 			(property
 				(name "Sheetname")
@@ -4960,7 +4960,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "35ee1226-f28d-4dc0-8c05-ce5a8a93e63f")
+			(tstamps "5dcabef1-14b6-440e-8d62-c2aa71a4f7b0")
 			(units
 				(unit
 					(name "A")
@@ -4977,15 +4977,15 @@
 		)
 		(comp
 			(ref "D9")
-			(value "CDSOD323-T08LC")
+			(value "CDSOD323-T08C")
 			(footprint "Diode_SMD:D_SOD-323")
 			(fields
 				(field
-					(name "MPN") "CDSOD323-T08LC")
+					(name "MPN") "CDSOD323-T08C")
 				(field
 					(name "Manufacturer") "Bourns Inc.")
 				(field
-					(name "BOM Comments") "bidirectional")
+					(name "BOM Comments") "bidirectional: the C at the end. Allowed: CDSOD323-T08LC. Never the T08 or T08L, which conduct one way")
 				(field
 					(name "Footprint") "Diode_SMD:D_SOD-323")
 				(field
@@ -5002,7 +5002,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CDSOD323-T08LC")
+				(value "CDSOD323-T08C")
 			)
 			(property
 				(name "Manufacturer")
@@ -5010,7 +5010,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "bidirectional")
+				(value "bidirectional: the C at the end. Allowed: CDSOD323-T08LC. Never the T08 or T08L, which conduct one way")
 			)
 			(property
 				(name "Sheetname")
@@ -5032,7 +5032,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "7ec94cd3-9439-4378-8192-1871a0dd6b03")
+			(tstamps "b59d3e71-9580-4b41-b975-3ffe2765f9ab")
 			(units
 				(unit
 					(name "A")
@@ -5049,16 +5049,15 @@
 		)
 		(comp
 			(ref "D10")
-			(value "BAT54S-7-F")
+			(value "BAT54SLT1G")
 			(footprint "Package_TO_SOT_SMD:SOT-23")
 			(fields
 				(field
-					(name "MPN") "BAT54S-7-F")
+					(name "MPN") "BAT54SLT1G")
 				(field
-					(name "Manufacturer") "Diodes Incorporated")
+					(name "Manufacturer") "onsemi")
 				(field
-					(name "BOM Comments")
-				)
+					(name "BOM Comments") "the series pair: 1 anode, 2 cathode, 3 common. Allowed: Diodes BAT54S-7-F. Never the BAT54A or BAT54C")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
 				(field
@@ -5075,15 +5074,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "BAT54S-7-F")
+				(value "BAT54SLT1G")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Diodes Incorporated")
+				(value "onsemi")
 			)
 			(property
 				(name "BOM Comments")
-				(value "")
+				(value "the series pair: 1 anode, 2 cathode, 3 common. Allowed: Diodes BAT54S-7-F. Never the BAT54A or BAT54C")
 			)
 			(property
 				(name "Sheetname")
@@ -5105,7 +5104,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "e435fd82-264e-4c5f-8acf-b6e7ef93a176")
+			(tstamps "8788a291-f1cc-4752-b8df-c6d9442b3c4c")
 			(units
 				(unit
 					(name "A")
@@ -5180,7 +5179,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "6a438e68-9351-4f8a-80da-fa75d65c6be7")
+			(tstamps "641d6f29-633d-4fa1-a6fe-9cc28901b142")
 			(units
 				(unit
 					(name "A")
@@ -5197,15 +5196,15 @@
 		)
 		(comp
 			(ref "D12")
-			(value "BAT54-7-F")
+			(value "NSVBAT54LT1G")
 			(footprint "Package_TO_SOT_SMD:SOT-23")
 			(fields
 				(field
-					(name "MPN") "BAT54-7-F")
+					(name "MPN") "NSVBAT54LT1G")
 				(field
-					(name "Manufacturer") "Diodes Incorporated")
+					(name "Manufacturer") "onsemi")
 				(field
-					(name "BOM Comments") "single BAT54 in SOT-23 (symbol is a stand-in, review K5)")
+					(name "BOM Comments") "single BAT54 in SOT-23: 1 anode, 3 cathode (symbol is a stand-in, review K5). Allowed: onsemi BAT54LT1G, Diodes BAT54-7-F")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
 				(field
@@ -5222,15 +5221,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "BAT54-7-F")
+				(value "NSVBAT54LT1G")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Diodes Incorporated")
+				(value "onsemi")
 			)
 			(property
 				(name "BOM Comments")
-				(value "single BAT54 in SOT-23 (symbol is a stand-in, review K5)")
+				(value "single BAT54 in SOT-23: 1 anode, 3 cathode (symbol is a stand-in, review K5). Allowed: onsemi BAT54LT1G, Diodes BAT54-7-F")
 			)
 			(property
 				(name "Sheetname")
@@ -5252,7 +5251,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "4a1821d5-5618-4aeb-a1d4-66e904468232")
+			(tstamps "182d6669-a1d5-49ce-944a-366f786c81ad")
 			(units
 				(unit
 					(name "A")
@@ -5272,15 +5271,15 @@
 		)
 		(comp
 			(ref "D15")
-			(value "CDSOD323-T08LC")
+			(value "CDSOD323-T08C")
 			(footprint "Diode_SMD:D_SOD-323")
 			(fields
 				(field
-					(name "MPN") "CDSOD323-T08LC")
+					(name "MPN") "CDSOD323-T08C")
 				(field
 					(name "Manufacturer") "Bourns Inc.")
 				(field
-					(name "BOM Comments") "bidirectional")
+					(name "BOM Comments") "bidirectional: the C at the end. Allowed: CDSOD323-T08LC. Never the T08 or T08L, which conduct one way")
 				(field
 					(name "Footprint") "Diode_SMD:D_SOD-323")
 				(field
@@ -5297,7 +5296,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CDSOD323-T08LC")
+				(value "CDSOD323-T08C")
 			)
 			(property
 				(name "Manufacturer")
@@ -5305,7 +5304,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "bidirectional")
+				(value "bidirectional: the C at the end. Allowed: CDSOD323-T08LC. Never the T08 or T08L, which conduct one way")
 			)
 			(property
 				(name "Sheetname")
@@ -5327,7 +5326,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "368ae675-da24-4450-b028-727ef52b29a6")
+			(tstamps "1a4cdb09-3c8c-4943-bff3-f151aeadf6db")
 			(units
 				(unit
 					(name "A")
@@ -5399,7 +5398,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "42fcb84b-1b6e-448a-8813-0cda85f74e61")
+			(tstamps "6781458c-adf8-4276-8233-5c88b6657dae")
 			(units
 				(unit
 					(name "A")
@@ -5471,7 +5470,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "3ae091e9-9a87-4d9b-ad46-cd5125ba03bc")
+			(tstamps "fdf9c156-b74b-4454-93e7-ade69170634c")
 			(units
 				(unit
 					(name "A")
@@ -5546,7 +5545,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "7ae7b826-ae8e-40ac-91f2-18bbfe7faa0b")
+			(tstamps "b53fdf78-c623-402a-a122-909d8abeac08")
 			(units
 				(unit
 					(name "A")
@@ -5636,7 +5635,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "94d06697-ec23-4375-97fc-5bc8c8138e2c")
+			(tstamps "9414c1c4-a7d2-4985-b3bc-95114324dda9")
 			(units
 				(unit
 					(name "A")
@@ -5708,7 +5707,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "0cb8100c-8fcc-42af-9a6d-0673112e3981")
+			(tstamps "776601d8-a7b0-4b33-b775-2f1e7082dd38")
 			(units
 				(unit
 					(name "A")
@@ -5780,7 +5779,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "5d3ba8c1-7fdc-4180-b6bb-fbf077ee50b6")
+			(tstamps "abebafba-ec12-46eb-a621-3be9ff9a4dca")
 			(units
 				(unit
 					(name "A")
@@ -5852,7 +5851,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "a0f0b778-88cb-4cde-8463-762fe7a8aa00")
+			(tstamps "f331b1f7-6b24-427c-b214-cd93869386a4")
 			(units
 				(unit
 					(name "A")
@@ -5924,7 +5923,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "6c914e06-c48d-4ee7-b0ac-ff26e864d873")
+			(tstamps "95ea32d3-1d5a-457e-b16f-9cfad48631a8")
 			(units
 				(unit
 					(name "A")
@@ -5996,7 +5995,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "8c55ebf9-3837-4bfc-8733-a3295b7e19ab")
+			(tstamps "df759b34-8b87-4833-b46e-63c27856a87d")
 			(units
 				(unit
 					(name "A")
@@ -6068,7 +6067,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "2de77a42-f259-4c35-b8e0-f20f804fa00a")
+			(tstamps "9a91ac8f-51a2-46dd-813e-aa834166a980")
 			(units
 				(unit
 					(name "A")
@@ -6140,7 +6139,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "a7a67445-1d18-422f-a199-57bbbd46103e")
+			(tstamps "11ab6a6c-e326-4d7d-8381-9b543e255bbe")
 			(units
 				(unit
 					(name "A")
@@ -6212,7 +6211,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "54aeca46-e0e8-4aef-ac4c-8870363b0f9d")
+			(tstamps "91ccef18-0e79-45b0-8f6a-7e5e9b374d9f")
 			(units
 				(unit
 					(name "A")
@@ -6284,7 +6283,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "07187ffa-acf1-4102-859f-7b4680438b24")
+			(tstamps "15189c43-d2cf-43b4-b43a-7ebf3e875cc9")
 			(units
 				(unit
 					(name "A")
@@ -6356,7 +6355,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "452e283b-03fd-453b-b7af-eb7700a11728")
+			(tstamps "67709c2a-f398-4049-9cb9-c9975be27ae0")
 			(units
 				(unit
 					(name "A")
@@ -6428,7 +6427,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "97886171-6d10-4b5d-9109-1ee1797d68ff")
+			(tstamps "b908d433-c33b-4c22-8f2c-4f5b0a3fab62")
 			(units
 				(unit
 					(name "A")
@@ -6500,7 +6499,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "43f7a0c7-055b-43ff-ad2c-fb49e68e6379")
+			(tstamps "7fcdaa97-6f7a-400d-bbe7-56079d0f2fa2")
 			(units
 				(unit
 					(name "A")
@@ -6572,7 +6571,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "bcaae297-44c6-4c36-9476-37b8a6038202")
+			(tstamps "6809d918-582f-4e95-b34e-d39885622957")
 			(units
 				(unit
 					(name "A")
@@ -6593,11 +6592,11 @@
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0603FR-13100KL")
 				(field
 					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 1 %")
+					(name "BOM Comments") "0603, 1 %. Allowed: the same on another reel, RC0603FR-07100KL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -6614,7 +6613,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0603FR-13100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -6622,7 +6621,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 1 %")
+				(value "0603, 1 %. Allowed: the same on another reel, RC0603FR-07100KL")
 			)
 			(property
 				(name "Sheetname")
@@ -6644,7 +6643,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "a79d0484-1e37-44dd-a191-fe25f6d7ae6d")
+			(tstamps "f22acf17-8ff7-4643-825b-297205c02792")
 			(units
 				(unit
 					(name "A")
@@ -6716,7 +6715,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "9710c3a5-6e12-4f4b-ba42-7012366ac9ad")
+			(tstamps "4c3ebac7-7eb9-4fe7-be54-92e834c1d807")
 			(units
 				(unit
 					(name "A")
@@ -6796,7 +6795,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "da2d3f14-d421-4aa2-8be9-8dfcfafbd587")
+			(tstamps "498a1f85-5f49-4965-baff-a4dea2097fe2")
 			(units
 				(unit
 					(name "A")
@@ -6810,18 +6809,17 @@
 		)
 		(comp
 			(ref "U8")
-			(value "OPA376AIDBVR")
-			(footprint "Package_TO_SOT_SMD:SOT-23-5")
+			(value "OPA376AIDCKR")
+			(footprint "Package_TO_SOT_SMD:SOT-353_SC-70-5")
 			(fields
 				(field
-					(name "MPN") "OPA376AIDBVR")
+					(name "MPN") "OPA376AIDCKR")
 				(field
 					(name "Manufacturer") "Texas Instruments")
 				(field
-					(name "BOM Comments")
-				)
+					(name "BOM Comments") "SC70-5 (DCK), ruling R143. Never the SOT-23-5 (OPA376AIDBV): another footprint and another pin order")
 				(field
-					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-353_SC-70-5")
 				(field
 					(name "Datasheet")
 				)
@@ -6831,12 +6829,12 @@
 			)
 			(libsource
 				(lib "Amplifier_Operational")
-				(part "OPA376xxDBV")
-				(description "Single Low-Noise, Low Quiescent Current, Precision Operational Amplifier e-trim Series, SOT-23-5")
+				(part "OPA376xxDCK")
+				(description "Single Low-Noise, Low Quiescent Current, Precision Operational Amplifier e-trim Series, SC-70-5")
 			)
 			(property
 				(name "MPN")
-				(value "OPA376AIDBVR")
+				(value "OPA376AIDCKR")
 			)
 			(property
 				(name "Manufacturer")
@@ -6844,7 +6842,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "")
+				(value "SC70-5 (DCK), ruling R143. Never the SOT-23-5 (OPA376AIDBV): another footprint and another pin order")
 			)
 			(property
 				(name "Sheetname")
@@ -6860,22 +6858,22 @@
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "SOT?23*")
+				(value "SOT?23* *SC*70*")
 			)
 			(sheetpath
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "0a354e4f-b26d-4c75-8325-78240f6b7f6b")
+			(tstamps "17bd3191-fc20-4108-b71b-0e3bd9534e89")
 			(units
 				(unit
 					(name "A")
 					(pins
 						(pin
-							(num "3")
+							(num "1")
 						)
 						(pin
-							(num "4")
+							(num "3")
 						)
 						(pin
 							(num "5")
@@ -6884,7 +6882,7 @@
 							(num "2")
 						)
 						(pin
-							(num "1")
+							(num "4")
 						)
 					)
 				)
@@ -6892,16 +6890,15 @@
 		)
 		(comp
 			(ref "U9")
-			(value "TLV3201AIDBVR")
+			(value "TLV3201AIDBVT")
 			(footprint "Package_TO_SOT_SMD:SOT-23-5")
 			(fields
 				(field
-					(name "MPN") "TLV3201AIDBVR")
+					(name "MPN") "TLV3201AIDBVT")
 				(field
 					(name "Manufacturer") "Texas Instruments")
 				(field
-					(name "BOM Comments")
-				)
+					(name "BOM Comments") "Allowed: TI's TLV3201AIDBVR, the same on a large reel")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
 				(field
@@ -6918,7 +6915,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TLV3201AIDBVR")
+				(value "TLV3201AIDBVT")
 			)
 			(property
 				(name "Manufacturer")
@@ -6926,7 +6923,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "")
+				(value "Allowed: TI's TLV3201AIDBVR, the same on a large reel")
 			)
 			(property
 				(name "Sheetname")
@@ -6944,7 +6941,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "883ae015-c83c-4c17-ab09-5371526fee61")
+			(tstamps "4631eb57-7833-44f0-b3bf-72e3509b54cf")
 			(units
 				(unit
 					(name "A")
@@ -6970,15 +6967,15 @@
 		)
 		(comp
 			(ref "U10")
-			(value "SN74LVC1G17DBVR")
+			(value "SN74LVC1G17DBVT")
 			(footprint "Package_TO_SOT_SMD:SOT-23-5")
 			(fields
 				(field
-					(name "MPN") "SN74LVC1G17DBVR")
+					(name "MPN") "SN74LVC1G17DBVT")
 				(field
 					(name "Manufacturer") "Texas Instruments")
 				(field
-					(name "BOM Comments") "TI only: DigiKey also lists a UMW part under this number")
+					(name "BOM Comments") "TI only: others sell copies under this number. Allowed: TI's SN74LVC1G17DBVR, the same on a large reel")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
 				(field
@@ -6995,7 +6992,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "SN74LVC1G17DBVR")
+				(value "SN74LVC1G17DBVT")
 			)
 			(property
 				(name "Manufacturer")
@@ -7003,7 +7000,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "TI only: DigiKey also lists a UMW part under this number")
+				(value "TI only: others sell copies under this number. Allowed: TI's SN74LVC1G17DBVR, the same on a large reel")
 			)
 			(property
 				(name "Sheetname")
@@ -7025,7 +7022,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "30bd1a5f-815c-494d-bec2-5eb635ab522e")
+			(tstamps "ac6d4080-9864-4c3b-84ce-4d7662d75dc6")
 			(units
 				(unit
 					(name "A")
@@ -7106,7 +7103,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "610aef72-5f16-44fb-a671-0bb83eb2308a")
+			(tstamps "416166ca-f678-42c5-a036-20f05ac128b0")
 			(units
 				(unit
 					(name "A")
@@ -7129,15 +7126,15 @@
 		)
 		(comp
 			(ref "U12")
-			(value "SN74LVC1G17DBVR")
+			(value "SN74LVC1G17DBVT")
 			(footprint "Package_TO_SOT_SMD:SOT-23-5")
 			(fields
 				(field
-					(name "MPN") "SN74LVC1G17DBVR")
+					(name "MPN") "SN74LVC1G17DBVT")
 				(field
 					(name "Manufacturer") "Texas Instruments")
 				(field
-					(name "BOM Comments") "TI only: DigiKey also lists a UMW part under this number")
+					(name "BOM Comments") "TI only: others sell copies under this number. Allowed: TI's SN74LVC1G17DBVR, the same on a large reel")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
 				(field
@@ -7154,7 +7151,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "SN74LVC1G17DBVR")
+				(value "SN74LVC1G17DBVT")
 			)
 			(property
 				(name "Manufacturer")
@@ -7162,7 +7159,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "TI only: DigiKey also lists a UMW part under this number")
+				(value "TI only: others sell copies under this number. Allowed: TI's SN74LVC1G17DBVR, the same on a large reel")
 			)
 			(property
 				(name "Sheetname")
@@ -7184,7 +7181,7 @@
 				(names "/sensors/")
 				(tstamps "/43a333d1-6b03-46db-8fa2-855fcdb022d0/")
 			)
-			(tstamps "42ed9c8d-6114-48f1-955c-0491896c5917")
+			(tstamps "7c426f64-b652-4137-b1ab-e3accbb8b9ba")
 			(units
 				(unit
 					(name "A")
@@ -7214,11 +7211,11 @@
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "CL10B105KA8NNNC")
+					(name "MPN") "C0603C105K3RACTU")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "KEMET")
 				(field
-					(name "BOM Comments") "0603, 25 V")
+					(name "BOM Comments") "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
@@ -7235,15 +7232,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B105KA8NNNC")
+				(value "C0603C105K3RACTU")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "KEMET")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 25 V")
+				(value "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC")
 			)
 			(property
 				(name "Sheetname")
@@ -7286,11 +7283,11 @@
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "CL10B105KA8NNNC")
+					(name "MPN") "C0603C105K3RACTU")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "KEMET")
 				(field
-					(name "BOM Comments") "0603, 25 V")
+					(name "BOM Comments") "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
@@ -7307,15 +7304,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B105KA8NNNC")
+				(value "C0603C105K3RACTU")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "KEMET")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 25 V")
+				(value "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC")
 			)
 			(property
 				(name "Sheetname")
@@ -7430,11 +7427,11 @@
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "CL10B105KA8NNNC")
+					(name "MPN") "C0603C105K3RACTU")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "KEMET")
 				(field
-					(name "BOM Comments") "0603, 25 V")
+					(name "BOM Comments") "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
@@ -7451,15 +7448,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B105KA8NNNC")
+				(value "C0603C105K3RACTU")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "KEMET")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 25 V")
+				(value "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC")
 			)
 			(property
 				(name "Sheetname")
@@ -7502,11 +7499,11 @@
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "GRM1885C1H103JA01D")
+					(name "MPN") "CC0603JRNPO9BN103")
 				(field
-					(name "Manufacturer") "Murata Electronics")
+					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603 C0G, 50 V")
+					(name "BOM Comments") "0603 C0G, 50 V, 5 %. Never X7R. Allowed: Murata GRM1885C1H103JA01D, TDK C1608C0G1H103J080AA")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
@@ -7523,15 +7520,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "GRM1885C1H103JA01D")
+				(value "CC0603JRNPO9BN103")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Murata Electronics")
+				(value "YAGEO")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603 C0G, 50 V")
+				(value "0603 C0G, 50 V, 5 %. Never X7R. Allowed: Murata GRM1885C1H103JA01D, TDK C1608C0G1H103J080AA")
 			)
 			(property
 				(name "Sheetname")
@@ -7570,15 +7567,15 @@
 		)
 		(comp
 			(ref "D13")
-			(value "CDSOD323-T08LC")
+			(value "CDSOD323-T08C")
 			(footprint "Diode_SMD:D_SOD-323")
 			(fields
 				(field
-					(name "MPN") "CDSOD323-T08LC")
+					(name "MPN") "CDSOD323-T08C")
 				(field
 					(name "Manufacturer") "Bourns Inc.")
 				(field
-					(name "BOM Comments") "bidirectional")
+					(name "BOM Comments") "bidirectional: the C at the end. Allowed: CDSOD323-T08LC. Never the T08 or T08L, which conduct one way")
 				(field
 					(name "Footprint") "Diode_SMD:D_SOD-323")
 				(field
@@ -7595,7 +7592,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CDSOD323-T08LC")
+				(value "CDSOD323-T08C")
 			)
 			(property
 				(name "Manufacturer")
@@ -7603,7 +7600,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "bidirectional")
+				(value "bidirectional: the C at the end. Allowed: CDSOD323-T08LC. Never the T08 or T08L, which conduct one way")
 			)
 			(property
 				(name "Sheetname")
@@ -7862,11 +7859,11 @@
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "RT0603BRD07100RL")
+					(name "MPN") "TNPW0603100RBEEA")
 				(field
-					(name "Manufacturer") "YAGEO")
+					(name "Manufacturer") "Vishay Dale")
 				(field
-					(name "BOM Comments") "0603 thin film, 0.1 %")
+					(name "BOM Comments") "0603 thin film, 0.1 %, 25 ppm/K. Allowed: YAGEO RT0603BRD07100RL, Panasonic ERA-3AEB101V")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -7883,15 +7880,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD07100RL")
+				(value "TNPW0603100RBEEA")
 			)
 			(property
 				(name "Manufacturer")
-				(value "YAGEO")
+				(value "Vishay Dale")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603 thin film, 0.1 %")
+				(value "0603 thin film, 0.1 %, 25 ppm/K. Allowed: YAGEO RT0603BRD07100RL, Panasonic ERA-3AEB101V")
 			)
 			(property
 				(name "Sheetname")
@@ -7934,11 +7931,11 @@
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "RT0603BRD0782K5L")
+					(name "MPN") "TNPW060382K5BEEA")
 				(field
-					(name "Manufacturer") "YAGEO")
+					(name "Manufacturer") "Vishay Dale")
 				(field
-					(name "BOM Comments") "0603 thin film, 0.1 %")
+					(name "BOM Comments") "0603 thin film, 0.1 %, 25 ppm/K. Allowed: YAGEO RT0603BRD0782K5L, Panasonic ERA-3AEB8252V")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -7955,15 +7952,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD0782K5L")
+				(value "TNPW060382K5BEEA")
 			)
 			(property
 				(name "Manufacturer")
-				(value "YAGEO")
+				(value "Vishay Dale")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603 thin film, 0.1 %")
+				(value "0603 thin film, 0.1 %, 25 ppm/K. Allowed: YAGEO RT0603BRD0782K5L, Panasonic ERA-3AEB8252V")
 			)
 			(property
 				(name "Sheetname")
@@ -8419,11 +8416,11 @@
 			(footprint "Capacitor_SMD:C_1210_3225Metric")
 			(fields
 				(field
-					(name "MPN") "CL32B106KBJNNNE")
+					(name "MPN") "12105C106KAT4A")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "KYOCERA AVX")
 				(field
-					(name "BOM Comments") "1210, 50 V X7R. Murata GRM32ER71H106KA12L is discontinued")
+					(name "BOM Comments") "1210, 50 V X7R, 10 %. Allowed: Samsung CL32B106KBJNNNE, TDK C3225X7R1H106K250AC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_1210_3225Metric")
 				(field
@@ -8440,15 +8437,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL32B106KBJNNNE")
+				(value "12105C106KAT4A")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "KYOCERA AVX")
 			)
 			(property
 				(name "BOM Comments")
-				(value "1210, 50 V X7R. Murata GRM32ER71H106KA12L is discontinued")
+				(value "1210, 50 V X7R, 10 %. Allowed: Samsung CL32B106KBJNNNE, TDK C3225X7R1H106K250AC")
 			)
 			(property
 				(name "Sheetname")
@@ -8491,11 +8488,11 @@
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "CL10B105KA8NNNC")
+					(name "MPN") "C0603C105K3RACTU")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "KEMET")
 				(field
-					(name "BOM Comments") "0603, 25 V")
+					(name "BOM Comments") "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
@@ -8512,15 +8509,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B105KA8NNNC")
+				(value "C0603C105K3RACTU")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "KEMET")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 25 V")
+				(value "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC")
 			)
 			(property
 				(name "Sheetname")
@@ -8563,11 +8560,11 @@
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "CL10B105KA8NNNC")
+					(name "MPN") "C0603C105K3RACTU")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "KEMET")
 				(field
-					(name "BOM Comments") "0603, 25 V")
+					(name "BOM Comments") "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
@@ -8584,15 +8581,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B105KA8NNNC")
+				(value "C0603C105K3RACTU")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "KEMET")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 25 V")
+				(value "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC")
 			)
 			(property
 				(name "Sheetname")
@@ -8935,8 +8932,7 @@
 				(field
 					(name "Manufacturer") "Alpha & Omega Semiconductor")
 				(field
-					(name "BOM Comments")
-				)
+					(name "BOM Comments") "Alpha & Omega only: others sell copies under this number")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
 				(field
@@ -8961,7 +8957,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "")
+				(value "Alpha & Omega only: others sell copies under this number")
 			)
 			(property
 				(name "Sheetname")
@@ -9007,8 +9003,7 @@
 				(field
 					(name "Manufacturer") "Alpha & Omega Semiconductor")
 				(field
-					(name "BOM Comments")
-				)
+					(name "BOM Comments") "Alpha & Omega only: others sell copies under this number")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
 				(field
@@ -9033,7 +9028,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "")
+				(value "Alpha & Omega only: others sell copies under this number")
 			)
 			(property
 				(name "Sheetname")
@@ -9079,8 +9074,7 @@
 				(field
 					(name "Manufacturer") "Alpha & Omega Semiconductor")
 				(field
-					(name "BOM Comments")
-				)
+					(name "BOM Comments") "Alpha & Omega only: others sell copies under this number")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
 				(field
@@ -9105,7 +9099,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "")
+				(value "Alpha & Omega only: others sell copies under this number")
 			)
 			(property
 				(name "Sheetname")
@@ -9147,11 +9141,11 @@
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100RL")
+					(name "MPN") "RC0603FR-10100RL")
 				(field
 					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 1 %")
+					(name "BOM Comments") "0603, 1 %. Allowed: the same on another reel, RC0603FR-07100RL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -9168,7 +9162,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100RL")
+				(value "RC0603FR-10100RL")
 			)
 			(property
 				(name "Manufacturer")
@@ -9176,7 +9170,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 1 %")
+				(value "0603, 1 %. Allowed: the same on another reel, RC0603FR-07100RL")
 			)
 			(property
 				(name "Sheetname")
@@ -9291,11 +9285,11 @@
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100RL")
+					(name "MPN") "RC0603FR-10100RL")
 				(field
 					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 1 %")
+					(name "BOM Comments") "0603, 1 %. Allowed: the same on another reel, RC0603FR-07100RL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -9312,7 +9306,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100RL")
+				(value "RC0603FR-10100RL")
 			)
 			(property
 				(name "Manufacturer")
@@ -9320,7 +9314,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 1 %")
+				(value "0603, 1 %. Allowed: the same on another reel, RC0603FR-07100RL")
 			)
 			(property
 				(name "Sheetname")
@@ -9435,11 +9429,11 @@
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100RL")
+					(name "MPN") "RC0603FR-10100RL")
 				(field
 					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 1 %")
+					(name "BOM Comments") "0603, 1 %. Allowed: the same on another reel, RC0603FR-07100RL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -9456,7 +9450,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100RL")
+				(value "RC0603FR-10100RL")
 			)
 			(property
 				(name "Manufacturer")
@@ -9464,7 +9458,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 1 %")
+				(value "0603, 1 %. Allowed: the same on another reel, RC0603FR-07100RL")
 			)
 			(property
 				(name "Sheetname")
@@ -9661,11 +9655,11 @@
 			(footprint "Capacitor_SMD:C_1210_3225Metric")
 			(fields
 				(field
-					(name "MPN") "CL32B106KBJNNNE")
+					(name "MPN") "12105C106KAT4A")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "KYOCERA AVX")
 				(field
-					(name "BOM Comments") "1210, 50 V X7R. Murata GRM32ER71H106KA12L is discontinued")
+					(name "BOM Comments") "1210, 50 V X7R, 10 %. Allowed: Samsung CL32B106KBJNNNE, TDK C3225X7R1H106K250AC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_1210_3225Metric")
 				(field
@@ -9682,15 +9676,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL32B106KBJNNNE")
+				(value "12105C106KAT4A")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "KYOCERA AVX")
 			)
 			(property
 				(name "BOM Comments")
-				(value "1210, 50 V X7R. Murata GRM32ER71H106KA12L is discontinued")
+				(value "1210, 50 V X7R, 10 %. Allowed: Samsung CL32B106KBJNNNE, TDK C3225X7R1H106K250AC")
 			)
 			(property
 				(name "Sheetname")
@@ -9733,11 +9727,11 @@
 			(footprint "Capacitor_SMD:C_1210_3225Metric")
 			(fields
 				(field
-					(name "MPN") "CL32B106KBJNNNE")
+					(name "MPN") "12105C106KAT4A")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "KYOCERA AVX")
 				(field
-					(name "BOM Comments") "1210, 50 V X7R. Murata GRM32ER71H106KA12L is discontinued")
+					(name "BOM Comments") "1210, 50 V X7R, 10 %. Allowed: Samsung CL32B106KBJNNNE, TDK C3225X7R1H106K250AC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_1210_3225Metric")
 				(field
@@ -9754,15 +9748,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL32B106KBJNNNE")
+				(value "12105C106KAT4A")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "KYOCERA AVX")
 			)
 			(property
 				(name "BOM Comments")
-				(value "1210, 50 V X7R. Murata GRM32ER71H106KA12L is discontinued")
+				(value "1210, 50 V X7R, 10 %. Allowed: Samsung CL32B106KBJNNNE, TDK C3225X7R1H106K250AC")
 			)
 			(property
 				(name "Sheetname")
@@ -9805,11 +9799,11 @@
 			(footprint "Capacitor_SMD:C_1210_3225Metric")
 			(fields
 				(field
-					(name "MPN") "CL32B106KBJNNNE")
+					(name "MPN") "12105C106KAT4A")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "KYOCERA AVX")
 				(field
-					(name "BOM Comments") "1210, 50 V X7R. Murata GRM32ER71H106KA12L is discontinued")
+					(name "BOM Comments") "1210, 50 V X7R, 10 %. Allowed: Samsung CL32B106KBJNNNE, TDK C3225X7R1H106K250AC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_1210_3225Metric")
 				(field
@@ -9826,15 +9820,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL32B106KBJNNNE")
+				(value "12105C106KAT4A")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "KYOCERA AVX")
 			)
 			(property
 				(name "BOM Comments")
-				(value "1210, 50 V X7R. Murata GRM32ER71H106KA12L is discontinued")
+				(value "1210, 50 V X7R, 10 %. Allowed: Samsung CL32B106KBJNNNE, TDK C3225X7R1H106K250AC")
 			)
 			(property
 				(name "Sheetname")
@@ -9877,11 +9871,11 @@
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CC0603KRX7R9BB104")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 50 V")
+					(name "BOM Comments") "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
@@ -9898,15 +9892,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CC0603KRX7R9BB104")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "YAGEO")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 50 V")
+				(value "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 			)
 			(property
 				(name "Sheetname")
@@ -9949,11 +9943,11 @@
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CC0603KRX7R9BB104")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 50 V")
+					(name "BOM Comments") "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
@@ -9970,15 +9964,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CC0603KRX7R9BB104")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "YAGEO")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 50 V")
+				(value "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 			)
 			(property
 				(name "Sheetname")
@@ -10021,11 +10015,11 @@
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CC0603KRX7R9BB104")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 50 V")
+					(name "BOM Comments") "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
@@ -10042,15 +10036,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CC0603KRX7R9BB104")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "YAGEO")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 50 V")
+				(value "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 			)
 			(property
 				(name "Sheetname")
@@ -10093,11 +10087,11 @@
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CC0603KRX7R9BB104")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 50 V")
+					(name "BOM Comments") "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
@@ -10114,15 +10108,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CC0603KRX7R9BB104")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "YAGEO")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 50 V")
+				(value "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 			)
 			(property
 				(name "Sheetname")
@@ -10165,11 +10159,11 @@
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "CL10B105KA8NNNC")
+					(name "MPN") "C0603C105K3RACTU")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "KEMET")
 				(field
-					(name "BOM Comments") "0603, 25 V")
+					(name "BOM Comments") "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
@@ -10186,15 +10180,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B105KA8NNNC")
+				(value "C0603C105K3RACTU")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "KEMET")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 25 V")
+				(value "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC")
 			)
 			(property
 				(name "Sheetname")
@@ -10237,11 +10231,11 @@
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "CL10B105KA8NNNC")
+					(name "MPN") "C0603C105K3RACTU")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "KEMET")
 				(field
-					(name "BOM Comments") "0603, 25 V")
+					(name "BOM Comments") "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
@@ -10258,15 +10252,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B105KA8NNNC")
+				(value "C0603C105K3RACTU")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "KEMET")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 25 V")
+				(value "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC")
 			)
 			(property
 				(name "Sheetname")
@@ -10309,11 +10303,11 @@
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "CL10B105KA8NNNC")
+					(name "MPN") "C0603C105K3RACTU")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "KEMET")
 				(field
-					(name "BOM Comments") "0603, 25 V")
+					(name "BOM Comments") "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
@@ -10330,15 +10324,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B105KA8NNNC")
+				(value "C0603C105K3RACTU")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "KEMET")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 25 V")
+				(value "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC")
 			)
 			(property
 				(name "Sheetname")
@@ -10453,11 +10447,11 @@
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CC0603KRX7R9BB104")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 50 V")
+					(name "BOM Comments") "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
@@ -10474,15 +10468,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CC0603KRX7R9BB104")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "YAGEO")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 50 V")
+				(value "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 			)
 			(property
 				(name "Sheetname")
@@ -10525,11 +10519,11 @@
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CC0603KRX7R9BB104")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 50 V")
+					(name "BOM Comments") "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
@@ -10546,15 +10540,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CC0603KRX7R9BB104")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "YAGEO")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 50 V")
+				(value "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 			)
 			(property
 				(name "Sheetname")
@@ -10597,11 +10591,11 @@
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CC0603KRX7R9BB104")
 				(field
-					(name "Manufacturer") "Samsung Electro-Mechanics")
+					(name "Manufacturer") "YAGEO")
 				(field
-					(name "BOM Comments") "0603, 50 V")
+					(name "BOM Comments") "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
@@ -10618,15 +10612,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CC0603KRX7R9BB104")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung Electro-Mechanics")
+				(value "YAGEO")
 			)
 			(property
 				(name "BOM Comments")
-				(value "0603, 50 V")
+				(value "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC")
 			)
 			(property
 				(name "Sheetname")
@@ -10665,15 +10659,15 @@
 		)
 		(comp
 			(ref "D16")
-			(value "CDSOD323-T08LC")
+			(value "CDSOD323-T08C")
 			(footprint "Diode_SMD:D_SOD-323")
 			(fields
 				(field
-					(name "MPN") "CDSOD323-T08LC")
+					(name "MPN") "CDSOD323-T08C")
 				(field
 					(name "Manufacturer") "Bourns Inc.")
 				(field
-					(name "BOM Comments") "bidirectional")
+					(name "BOM Comments") "bidirectional: the C at the end. Allowed: CDSOD323-T08LC. Never the T08 or T08L, which conduct one way")
 				(field
 					(name "Footprint") "Diode_SMD:D_SOD-323")
 				(field
@@ -10690,7 +10684,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CDSOD323-T08LC")
+				(value "CDSOD323-T08C")
 			)
 			(property
 				(name "Manufacturer")
@@ -10698,7 +10692,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "bidirectional")
+				(value "bidirectional: the C at the end. Allowed: CDSOD323-T08LC. Never the T08 or T08L, which conduct one way")
 			)
 			(property
 				(name "Sheetname")
@@ -10936,8 +10930,7 @@
 				(field
 					(name "Manufacturer") "Alpha & Omega Semiconductor")
 				(field
-					(name "BOM Comments")
-				)
+					(name "BOM Comments") "Alpha & Omega only: others sell copies under this number")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
 				(field
@@ -10962,7 +10955,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "")
+				(value "Alpha & Omega only: others sell copies under this number")
 			)
 			(property
 				(name "Sheetname")
@@ -11008,8 +11001,7 @@
 				(field
 					(name "Manufacturer") "Alpha & Omega Semiconductor")
 				(field
-					(name "BOM Comments")
-				)
+					(name "BOM Comments") "Alpha & Omega only: others sell copies under this number")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
 				(field
@@ -11034,7 +11026,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "")
+				(value "Alpha & Omega only: others sell copies under this number")
 			)
 			(property
 				(name "Sheetname")
@@ -12894,15 +12886,15 @@
 		)
 		(comp
 			(ref "U23")
-			(value "SN74LVC1G17DBVR")
+			(value "SN74LVC1G17DBVT")
 			(footprint "Package_TO_SOT_SMD:SOT-23-5")
 			(fields
 				(field
-					(name "MPN") "SN74LVC1G17DBVR")
+					(name "MPN") "SN74LVC1G17DBVT")
 				(field
 					(name "Manufacturer") "Texas Instruments")
 				(field
-					(name "BOM Comments") "TI only: DigiKey also lists a UMW part under this number")
+					(name "BOM Comments") "TI only: others sell copies under this number. Allowed: TI's SN74LVC1G17DBVR, the same on a large reel")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
 				(field
@@ -12919,7 +12911,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "SN74LVC1G17DBVR")
+				(value "SN74LVC1G17DBVT")
 			)
 			(property
 				(name "Manufacturer")
@@ -12927,7 +12919,7 @@
 			)
 			(property
 				(name "BOM Comments")
-				(value "TI only: DigiKey also lists a UMW part under this number")
+				(value "TI only: others sell copies under this number. Allowed: TI's SN74LVC1G17DBVR, the same on a large reel")
 			)
 			(property
 				(name "Sheetname")
@@ -13137,29 +13129,31 @@
 		)
 		(libpart
 			(lib "Amplifier_Operational")
-			(part "OPA376xxDBV")
-			(description "Single Low-Noise, Low Quiescent Current, Precision Operational Amplifier e-trim Series, SOT-23-5")
+			(part "OPA376xxDCK")
+			(description "Single Low-Noise, Low Quiescent Current, Precision Operational Amplifier e-trim Series, SC-70-5")
 			(docs "http://www.ti.com/lit/ds/symlink/opa376.pdf")
 			(footprints
 				(fp "SOT?23*")
+				(fp "*SC*70*")
 			)
 			(fields
 				(field
 					(name "Reference") "U")
 				(field
-					(name "Value") "OPA376xxDBV")
+					(name "Value") "OPA376xxDCK")
 				(field
-					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
+					(name "Footprint")
+				)
 				(field
 					(name "Datasheet") "http://www.ti.com/lit/ds/symlink/opa376.pdf")
 				(field
-					(name "Description") "Single Low-Noise, Low Quiescent Current, Precision Operational Amplifier e-trim Series, SOT-23-5")
+					(name "Description") "Single Low-Noise, Low Quiescent Current, Precision Operational Amplifier e-trim Series, SC-70-5")
 			)
 			(pins
 				(pin
 					(num "1")
-					(name "")
-					(type "output")
+					(name "+")
+					(type "input")
 				)
 				(pin
 					(num "2")
@@ -13168,13 +13162,13 @@
 				)
 				(pin
 					(num "3")
-					(name "+")
+					(name "-")
 					(type "input")
 				)
 				(pin
 					(num "4")
-					(name "-")
-					(type "input")
+					(name "")
+					(type "output")
 				)
 				(pin
 					(num "5")
@@ -15054,7 +15048,7 @@
 				(field
 					(name "Reference") "U")
 				(field
-					(name "Value") "TLV3201AIDBVR")
+					(name "Value") "TLV3201AIDBVT")
 				(field
 					(name "Footprint")
 				)
@@ -17844,8 +17838,8 @@
 			)
 			(node
 				(ref "U8")
-				(pin "3")
-				(pinfunction "+_3")
+				(pin "1")
+				(pinfunction "+_1")
 				(pintype "input")
 			)
 		)
@@ -17913,8 +17907,8 @@
 			)
 			(node
 				(ref "U8")
-				(pin "4")
-				(pinfunction "-_4")
+				(pin "3")
+				(pinfunction "-_3")
 				(pintype "input")
 			)
 		)
@@ -17967,7 +17961,7 @@
 			)
 			(node
 				(ref "U8")
-				(pin "1")
+				(pin "4")
 				(pintype "output")
 			)
 		)

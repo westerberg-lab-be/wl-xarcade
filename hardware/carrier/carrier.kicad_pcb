@@ -281,19 +281,19 @@
 			(uuid "195be7c3-e018-5252-8d1d-8ea4b25631dd")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL32B106KBJNNNE"
+		(property "MPN" "12105C106KAT4A"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "KYOCERA AVX"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "1210, 50 V X7R. Murata GRM32ER71H106KA12L is discontinued"
+		(property "BOM Comments" "1210, 50 V X7R, 10 %. Allowed: Samsung CL32B106KBJNNNE, TDK C3225X7R1H106K250AC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -420,19 +420,19 @@
 			(uuid "259f60e6-5caf-5a1d-9838-edd02b3acca0")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "C0603C105K3RACTU"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "KEMET"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 25 V"
+		(property "BOM Comments" "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -559,19 +559,19 @@
 			(uuid "69a49a9d-bbbc-5c30-8610-04695ed264af")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "C0603C105K3RACTU"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "KEMET"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 25 V"
+		(property "BOM Comments" "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -698,19 +698,19 @@
 			(uuid "8bb0fc3c-4749-5ed8-8a58-4acd51428c08")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -837,19 +837,19 @@
 			(uuid "557cee21-77fd-5ba8-9b71-10fae8ddda59")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -976,19 +976,19 @@
 			(uuid "1bc31dbb-8e63-5864-8585-df96c5a31899")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1115,19 +1115,19 @@
 			(uuid "38227cc7-fa80-582a-84e2-cf2b2b603cd3")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1254,25 +1254,25 @@
 			(uuid "35697918-fe86-5711-b93d-5a3e640a9517")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "C0603C105K3RACTU"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "KEMET"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 25 V"
+		(property "BOM Comments" "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/1016bde0-fbb2-4e3d-9d91-5d4f95bc52b0")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/08d85045-5d74-4652-83ea-fc5d7885a61c")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -1393,25 +1393,25 @@
 			(uuid "aee577bd-1b46-572b-af56-b8f7456f4e46")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/aeeb38c4-cb0b-47d3-8761-81bcdb82b470")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/5c18dc7f-4432-4977-bd08-9ef039ce42e2")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -1504,29 +1504,29 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "01b647e8-8eec-5b01-8485-951d91e09ebe")
-		(at 154.897 183.45 90)
+		(at 156.26 183.9 180)
 		(property "Reference" "C10"
-			(at 2.280000000000001 0.0 0)
+			(at 0.0 1.5300000000000011 0)
 			(layer "F.Fab")
 			(uuid "2fc23fb0-c4b3-5f15-876c-57d5988a4db1")
 			(effects (font (size 0.8 0.8) (thickness 0.15)))
 		)
 		(property "Value" "22pF C0G 1%"
-			(at 0 0 90)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d7535f11-07e3-5588-b500-bc22c3dfc167")
 			(effects (font (size 0.9 0.9) (thickness 0.15)))
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c3c58bab-8b4f-5fd0-8984-7acb3c3ab884")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
 		(property "Description" ""
-			(at 0 0 90)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "043bb51f-d6fa-5af8-a45b-dfc8811b6b25")
@@ -1550,7 +1550,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/943ea7ed-bb10-44e1-9688-63520eaa8984")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/828b11cb-97dd-40e2-8342-e91726d22c5d")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -1601,7 +1601,7 @@
 		(uuid "571ca728-afdb-5d4d-a0b8-ed4595300b58")
 	)
 (fp_text user "${REFERENCE}"
-		(at 0 0 90)
+		(at 0 0 180)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -1612,7 +1612,7 @@
 		(uuid "72b24d12-f974-560c-9ff7-4de609655d90")
 	)
 (pad "1" smd roundrect
-		(at -0.775 0 90)
+		(at -0.775 0 180)
 		(size 0.9 0.95)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
@@ -1620,7 +1620,7 @@
 		(uuid "1b7083a8-8050-52bf-9628-818d5da783dd")
 	)
 (pad "2" smd roundrect
-		(at 0.775 0 90)
+		(at 0.775 0 180)
 		(size 0.9 0.95)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
@@ -1671,25 +1671,25 @@
 			(uuid "3eae52eb-0b2e-52e1-9380-03e03cffab89")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/14f97bf5-61b6-400c-9d6f-6cccbc762522")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/8da1176b-905b-4293-b083-c53196762ec3")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -1810,25 +1810,25 @@
 			(uuid "6f5df8c4-c9da-5b43-883e-a3939961eb98")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/ea3c279d-364e-492c-b4df-e9e71093b3b5")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/7127be34-ec95-45a8-bb53-44c2d8bb8d49")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -1949,25 +1949,25 @@
 			(uuid "5bbc0cb7-d90b-52d4-b8d2-a973b0e39b4a")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/a536ee32-d6e7-41d1-a852-0034e4aa9b94")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/46a5d6e1-81ac-43d5-916a-83f07f47bccc")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -2088,25 +2088,25 @@
 			(uuid "083acca6-8187-5db6-a3e8-720072ab8c7d")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/f2e69c39-7f2a-441c-9630-41a6d61b711b")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/25d1313d-7ce6-4168-826f-3e206ed9175f")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -2227,19 +2227,19 @@
 			(uuid "16a12346-2271-5b88-91fa-e507d6d6390f")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "C0603C105K3RACTU"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "KEMET"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 25 V"
+		(property "BOM Comments" "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2366,19 +2366,19 @@
 			(uuid "b2a2b8e8-3c61-5212-aafe-6a1ed1a67064")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "C0603C105K3RACTU"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "KEMET"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 25 V"
+		(property "BOM Comments" "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2644,19 +2644,19 @@
 			(uuid "c0c01090-98d8-55f3-b7f5-13d33ff0a2c3")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "C0603C105K3RACTU"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "KEMET"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 25 V"
+		(property "BOM Comments" "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2783,19 +2783,19 @@
 			(uuid "491be438-d5f6-5af6-89bf-fa4d2d4b98bd")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "GRM1885C1H103JA01D"
+		(property "MPN" "CC0603JRNPO9BN103"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603 C0G, 50 V"
+		(property "BOM Comments" "0603 C0G, 50 V, 5 %. Never X7R. Allowed: Murata GRM1885C1H103JA01D, TDK C1608C0G1H103J080AA"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2922,19 +2922,19 @@
 			(uuid "eb36851e-d41a-5599-9e87-995a28c8d74f")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL32B106KBJNNNE"
+		(property "MPN" "12105C106KAT4A"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "KYOCERA AVX"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "1210, 50 V X7R. Murata GRM32ER71H106KA12L is discontinued"
+		(property "BOM Comments" "1210, 50 V X7R, 10 %. Allowed: Samsung CL32B106KBJNNNE, TDK C3225X7R1H106K250AC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3061,19 +3061,19 @@
 			(uuid "92edfde3-23c0-5575-be27-f75557415480")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL32B106KBJNNNE"
+		(property "MPN" "12105C106KAT4A"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "KYOCERA AVX"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "1210, 50 V X7R. Murata GRM32ER71H106KA12L is discontinued"
+		(property "BOM Comments" "1210, 50 V X7R, 10 %. Allowed: Samsung CL32B106KBJNNNE, TDK C3225X7R1H106K250AC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3200,19 +3200,19 @@
 			(uuid "2a00aca7-d834-5eff-ab5b-ab83cb15ab91")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL32B106KBJNNNE"
+		(property "MPN" "12105C106KAT4A"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "KYOCERA AVX"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "1210, 50 V X7R. Murata GRM32ER71H106KA12L is discontinued"
+		(property "BOM Comments" "1210, 50 V X7R, 10 %. Allowed: Samsung CL32B106KBJNNNE, TDK C3225X7R1H106K250AC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3339,19 +3339,19 @@
 			(uuid "5a58fa39-3735-51fa-8bb6-87fc22d2a44f")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3478,19 +3478,19 @@
 			(uuid "ce2c4081-57d8-5e93-875f-821a92512d51")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3617,19 +3617,19 @@
 			(uuid "a8f9ce14-0e48-5249-928b-407af46d0845")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3756,19 +3756,19 @@
 			(uuid "5e8c5402-93f3-5502-87f5-900de7bb1019")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3895,19 +3895,19 @@
 			(uuid "4747ba7e-823c-5f2f-8678-31a55fc1cb3d")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4034,19 +4034,19 @@
 			(uuid "5eac2218-bb2b-5d2b-a52e-1e11e2687ea0")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "C0603C105K3RACTU"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "KEMET"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 25 V"
+		(property "BOM Comments" "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4173,19 +4173,19 @@
 			(uuid "b2faf55a-b3b7-5806-8624-a80f62822a8c")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "C0603C105K3RACTU"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "KEMET"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 25 V"
+		(property "BOM Comments" "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4312,19 +4312,19 @@
 			(uuid "f4f87791-9267-5e9c-9676-1e1fdb9098b9")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "C0603C105K3RACTU"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "KEMET"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 25 V"
+		(property "BOM Comments" "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4590,19 +4590,19 @@
 			(uuid "60814ace-1153-5620-aa03-c03450b909c7")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4729,19 +4729,19 @@
 			(uuid "38e495f7-20c3-5284-a276-17b2970a1ccc")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4868,19 +4868,19 @@
 			(uuid "458206b7-d81b-5158-b686-5ce272620285")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5599,7 +5599,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/032733e8-0854-4775-b5a9-1efecce00ad9")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/e04a9e25-835d-4958-a770-71adad6a1efc")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -5886,7 +5886,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/412625d1-8f19-4332-bf3f-06a33d2b3d68")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/766a1f67-c674-4962-a1f2-657559ffc0f2")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -6134,7 +6134,7 @@
 			(uuid "362426b2-dd60-5a03-a9c2-82a5260ebcab")
 			(effects (font (size 0.8 0.8) (thickness 0.15)))
 		)
-		(property "Value" "CDSOD323-T08LC"
+		(property "Value" "CDSOD323-T08C"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6155,7 +6155,7 @@
 			(uuid "3a8dcc55-1111-54d1-947e-caf4d7667591")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CDSOD323-T08LC"
+		(property "MPN" "CDSOD323-T08C"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6167,13 +6167,13 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "bidirectional"
+		(property "BOM Comments" "bidirectional: the C at the end. Allowed: CDSOD323-T08LC. Never the T08 or T08L, which conduct one way"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/35ee1226-f28d-4dc0-8c05-ce5a8a93e63f")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/5dcabef1-14b6-440e-8d62-c2aa71a4f7b0")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -6421,7 +6421,7 @@
 			(uuid "e1726a01-2bba-595d-a77a-bb4ff4d15c7d")
 			(effects (font (size 0.8 0.8) (thickness 0.15)))
 		)
-		(property "Value" "CDSOD323-T08LC"
+		(property "Value" "CDSOD323-T08C"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6442,7 +6442,7 @@
 			(uuid "5d1a213a-016a-51ea-8d63-0b1045db7e11")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CDSOD323-T08LC"
+		(property "MPN" "CDSOD323-T08C"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6454,13 +6454,13 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "bidirectional"
+		(property "BOM Comments" "bidirectional: the C at the end. Allowed: CDSOD323-T08LC. Never the T08 or T08L, which conduct one way"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/7ec94cd3-9439-4378-8192-1871a0dd6b03")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/b59d3e71-9580-4b41-b975-3ffe2765f9ab")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -6708,7 +6708,7 @@
 			(uuid "1183a1ac-46da-5287-90b3-a52992fd3815")
 			(effects (font (size 0.8 0.8) (thickness 0.15)))
 		)
-		(property "Value" "BAT54S-7-F"
+		(property "Value" "BAT54SLT1G"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6729,25 +6729,25 @@
 			(uuid "74b3f759-da33-5edc-9ea5-149d252e57b1")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "BAT54S-7-F"
+		(property "MPN" "BAT54SLT1G"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Diodes Incorporated"
+		(property "Manufacturer" "onsemi"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" ""
+		(property "BOM Comments" "the series pair: 1 anode, 2 cathode, 3 common. Allowed: Diodes BAT54S-7-F. Never the BAT54A or BAT54C"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/e435fd82-264e-4c5f-8acf-b6e7ef93a176")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/8788a291-f1cc-4752-b8df-c6d9442b3c4c")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -7112,7 +7112,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/6a438e68-9351-4f8a-80da-fa75d65c6be7")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/641d6f29-633d-4fa1-a6fe-9cc28901b142")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -7360,7 +7360,7 @@
 			(uuid "2229d800-7728-56ac-9c97-ac817d110cec")
 			(effects (font (size 0.8 0.8) (thickness 0.15)))
 		)
-		(property "Value" "BAT54-7-F"
+		(property "Value" "NSVBAT54LT1G"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7381,25 +7381,25 @@
 			(uuid "40a84313-410c-5dea-874d-6f9bdbf902b1")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "BAT54-7-F"
+		(property "MPN" "NSVBAT54LT1G"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "Diodes Incorporated"
+		(property "Manufacturer" "onsemi"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "single BAT54 in SOT-23 (symbol is a stand-in, review K5)"
+		(property "BOM Comments" "single BAT54 in SOT-23: 1 anode, 3 cathode (symbol is a stand-in, review K5). Allowed: onsemi BAT54LT1G, Diodes BAT54-7-F"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/4a1821d5-5618-4aeb-a1d4-66e904468232")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/182d6669-a1d5-49ce-944a-366f786c81ad")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -7725,7 +7725,7 @@
 			(uuid "c15e32af-7a10-52e3-9a81-0c60b8a1b66d")
 			(effects (font (size 0.8 0.8) (thickness 0.15)))
 		)
-		(property "Value" "CDSOD323-T08LC"
+		(property "Value" "CDSOD323-T08C"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7746,7 +7746,7 @@
 			(uuid "34d4e4a3-72b3-5015-b334-4559ca0f76c4")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CDSOD323-T08LC"
+		(property "MPN" "CDSOD323-T08C"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7758,7 +7758,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "bidirectional"
+		(property "BOM Comments" "bidirectional: the C at the end. Allowed: CDSOD323-T08LC. Never the T08 or T08L, which conduct one way"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8012,7 +8012,7 @@
 			(uuid "87f7b676-530b-524b-8994-08e6ecfd38e7")
 			(effects (font (size 0.8 0.8) (thickness 0.15)))
 		)
-		(property "Value" "CDSOD323-T08LC"
+		(property "Value" "CDSOD323-T08C"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8033,7 +8033,7 @@
 			(uuid "fb207bc4-fbd3-583a-af29-6b83a382bfde")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CDSOD323-T08LC"
+		(property "MPN" "CDSOD323-T08C"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8045,7 +8045,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "bidirectional"
+		(property "BOM Comments" "bidirectional: the C at the end. Allowed: CDSOD323-T08LC. Never the T08 or T08L, which conduct one way"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8299,7 +8299,7 @@
 			(uuid "440c29f0-a945-54ee-92c0-720d1d66ea76")
 			(effects (font (size 0.8 0.8) (thickness 0.15)))
 		)
-		(property "Value" "CDSOD323-T08LC"
+		(property "Value" "CDSOD323-T08C"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8320,7 +8320,7 @@
 			(uuid "36f98cdc-14f9-5e8a-90ba-312b9c0c9ae7")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CDSOD323-T08LC"
+		(property "MPN" "CDSOD323-T08C"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8332,13 +8332,13 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "bidirectional"
+		(property "BOM Comments" "bidirectional: the C at the end. Allowed: CDSOD323-T08LC. Never the T08 or T08L, which conduct one way"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/368ae675-da24-4450-b028-727ef52b29a6")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/1a4cdb09-3c8c-4943-bff3-f151aeadf6db")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -8586,7 +8586,7 @@
 			(uuid "19fe55b5-4bc8-568a-8a0b-d3df99909788")
 			(effects (font (size 0.8 0.8) (thickness 0.15)))
 		)
-		(property "Value" "CDSOD323-T08LC"
+		(property "Value" "CDSOD323-T08C"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -8607,7 +8607,7 @@
 			(uuid "8c363f5d-6f1d-5ea8-9323-a6338ba9df96")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "CDSOD323-T08LC"
+		(property "MPN" "CDSOD323-T08C"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8619,7 +8619,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "bidirectional"
+		(property "BOM Comments" "bidirectional: the C at the end. Allowed: CDSOD323-T08LC. Never the T08 or T08L, which conduct one way"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9051,7 +9051,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/42fcb84b-1b6e-448a-8813-0cda85f74e61")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/6781458c-adf8-4276-8233-5c88b6657dae")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -12807,7 +12807,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/3ae091e9-9a87-4d9b-ad46-cd5125ba03bc")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/fdf9c156-b74b-4454-93e7-ade69170634c")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -13068,7 +13068,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/7ae7b826-ae8e-40ac-91f2-18bbfe7faa0b")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/b53fdf78-c623-402a-a122-909d8abeac08")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -13424,7 +13424,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/94d06697-ec23-4375-97fc-5bc8c8138e2c")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/9414c1c4-a7d2-4985-b3bc-95114324dda9")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -14325,7 +14325,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" ""
+		(property "BOM Comments" "Alpha & Omega only: others sell copies under this number"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14690,7 +14690,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" ""
+		(property "BOM Comments" "Alpha & Omega only: others sell copies under this number"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15055,7 +15055,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" ""
+		(property "BOM Comments" "Alpha & Omega only: others sell copies under this number"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15420,7 +15420,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" ""
+		(property "BOM Comments" "Alpha & Omega only: others sell copies under this number"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15785,7 +15785,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" ""
+		(property "BOM Comments" "Alpha & Omega only: others sell copies under this number"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16138,7 +16138,7 @@
 			(uuid "84fc3deb-b5d5-5bb7-9e0d-b7f4515e9bbf")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16150,7 +16150,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16277,7 +16277,7 @@
 			(uuid "504e009e-155c-5994-a1eb-0d09bfc9b40d")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16289,7 +16289,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16416,7 +16416,7 @@
 			(uuid "0a4f091b-75fb-5d40-99ef-699f128578dd")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16428,7 +16428,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16555,7 +16555,7 @@
 			(uuid "3a2e4d9d-0e12-5d1e-9455-76fcc96faf36")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16567,7 +16567,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16694,7 +16694,7 @@
 			(uuid "12a1024a-2f84-5fdd-8a86-cb570c36bdc3")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16706,7 +16706,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16833,7 +16833,7 @@
 			(uuid "9677abab-bb1e-5620-9ec3-b91ca752da20")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16845,7 +16845,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16972,7 +16972,7 @@
 			(uuid "49a1a11d-376f-58fd-9395-870004803654")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16984,7 +16984,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17111,7 +17111,7 @@
 			(uuid "c05a76c0-f42c-5e9c-89b7-f88c677b106f")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17123,7 +17123,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17250,7 +17250,7 @@
 			(uuid "c6c95ca9-e5c7-5c5b-8bf6-2f2105769244")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17262,7 +17262,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17389,7 +17389,7 @@
 			(uuid "5be3dc0e-c29b-5460-9b34-59c7f1288d79")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17401,7 +17401,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17528,7 +17528,7 @@
 			(uuid "2b13ea68-256a-51f3-9ea6-f55b9bbba122")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17540,7 +17540,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17667,7 +17667,7 @@
 			(uuid "fcd0db5a-2d39-5da7-97af-35fc524f92a0")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17679,7 +17679,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17806,7 +17806,7 @@
 			(uuid "b5cacd51-4dda-5383-a233-718be926d08d")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17818,7 +17818,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17945,7 +17945,7 @@
 			(uuid "201a33d1-cdff-579b-9976-b3f9c3bacfe3")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17957,7 +17957,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18084,7 +18084,7 @@
 			(uuid "545e847e-e3bd-5560-95d2-c8a753da7e7f")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18096,7 +18096,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18223,7 +18223,7 @@
 			(uuid "f88f1d3f-e659-518f-ba4a-8b86f29498e9")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18235,7 +18235,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18362,7 +18362,7 @@
 			(uuid "8238b42a-002d-5976-834f-e27f9967f7d5")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0603FR-1033RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18374,7 +18374,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-0733RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19196,7 +19196,7 @@
 			(uuid "5a1b1fc1-edfe-5a37-8ff8-95adeb48b7cd")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "RC0603FR-07100RL"
+		(property "MPN" "RC0603FR-10100RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19208,7 +19208,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-07100RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19474,7 +19474,7 @@
 			(uuid "cfd217a0-0079-54b4-b9a9-a39e17e20a53")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "RC0603FR-07100RL"
+		(property "MPN" "RC0603FR-10100RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19486,7 +19486,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-07100RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19752,7 +19752,7 @@
 			(uuid "213fec2c-89bd-596a-bca1-8f63a035581f")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "RC0603FR-07100RL"
+		(property "MPN" "RC0603FR-10100RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19764,7 +19764,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-07100RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20447,7 +20447,7 @@
 			(uuid "5166ea88-41b7-5d6b-a132-6c14db489101")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0603FR-13100KL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20459,7 +20459,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-07100KL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20586,7 +20586,7 @@
 			(uuid "76528a06-a510-5615-9572-3d42c38aa752")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "RC0603FR-07100RL"
+		(property "MPN" "RC0603FR-10100RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20598,7 +20598,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-07100RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20743,7 +20743,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/0cb8100c-8fcc-42af-9a6d-0673112e3981")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/776601d8-a7b0-4b33-b775-2f1e7082dd38")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -20882,7 +20882,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/5d3ba8c1-7fdc-4180-b6bb-fbf077ee50b6")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/abebafba-ec12-46eb-a621-3be9ff9a4dca")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -20975,29 +20975,29 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "12502765-c1f4-5793-88a7-769421b383fc")
-		(at 159.397 180.2 90)
+		(at 156.26 182.25 180)
 		(property "Reference" "R39"
-			(at 2.280000000000001 0.0 0)
+			(at 0.0 1.5300000000000011 0)
 			(layer "F.Fab")
 			(uuid "f2982448-5668-5a9f-a063-6f4fbb90dc2b")
 			(effects (font (size 0.8 0.8) (thickness 0.15)))
 		)
 		(property "Value" "200k"
-			(at 0 0 90)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bb376af0-b145-54f3-8fe3-b7a8ad077540")
 			(effects (font (size 0.9 0.9) (thickness 0.15)))
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "408ff55c-b2b3-5703-967d-1658fbdb56eb")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
 		(property "Description" ""
-			(at 0 0 90)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "aefd5d0e-3fe7-53fd-b5ea-b253ddbc5390")
@@ -21021,7 +21021,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/a0f0b778-88cb-4cde-8463-762fe7a8aa00")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/f331b1f7-6b24-427c-b214-cd93869386a4")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -21072,7 +21072,7 @@
 		(uuid "b30f2079-a80e-55ea-b9e4-f3149bcec203")
 	)
 (fp_text user "${REFERENCE}"
-		(at 0 0 90)
+		(at 0 0 180)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -21083,7 +21083,7 @@
 		(uuid "48945dce-4f8c-528a-9433-b52b7ecb3c72")
 	)
 (pad "1" smd roundrect
-		(at -0.825 0 90)
+		(at -0.825 0 180)
 		(size 0.8 0.95)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
@@ -21091,7 +21091,7 @@
 		(uuid "038b03e5-3c5c-5b51-af2d-36bb0d838c70")
 	)
 (pad "2" smd roundrect
-		(at 0.825 0 90)
+		(at 0.825 0 180)
 		(size 0.8 0.95)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
@@ -21114,29 +21114,29 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "c443f77c-b7bc-5390-9298-b223909791cd")
-		(at 157.397 182.7)
+		(at 153.75 183.075 90)
 		(property "Reference" "R40"
-			(at 0.0 -1.5300000000000011 0)
+			(at 2.280000000000001 0.0 0)
 			(layer "F.Fab")
 			(uuid "0cd99df8-2281-5846-accf-40b7827e757c")
 			(effects (font (size 0.8 0.8) (thickness 0.15)))
 		)
 		(property "Value" "1k"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "51f46d95-6061-524b-ae24-44eeec7b2397")
 			(effects (font (size 0.9 0.9) (thickness 0.15)))
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e524089b-0ce9-5c92-a653-e94fb9b7c272")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2e27ade0-b4d3-5e86-9e70-1e5ec68156a5")
@@ -21160,7 +21160,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/6c914e06-c48d-4ee7-b0ac-ff26e864d873")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/95ea32d3-1d5a-457e-b16f-9cfad48631a8")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -21211,7 +21211,7 @@
 		(uuid "20eca9dd-acbb-5d2e-93bf-b87070a9364f")
 	)
 (fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 0 0 90)
 		(layer "F.Fab")
 		(effects
 			(font
@@ -21222,7 +21222,7 @@
 		(uuid "2931df23-a765-5e9e-bcf1-1ffd6928f465")
 	)
 (pad "1" smd roundrect
-		(at -0.825 0)
+		(at -0.825 0 90)
 		(size 0.8 0.95)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
@@ -21230,7 +21230,7 @@
 		(uuid "0b9eb488-9922-5c61-9544-14f67a68ad51")
 	)
 (pad "2" smd roundrect
-		(at 0.825 0)
+		(at 0.825 0 90)
 		(size 0.8 0.95)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
@@ -21299,7 +21299,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/8c55ebf9-3837-4bfc-8733-a3295b7e19ab")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/df759b34-8b87-4833-b46e-63c27856a87d")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -21438,7 +21438,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/2de77a42-f259-4c35-b8e0-f20f804fa00a")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/9a91ac8f-51a2-46dd-813e-aa834166a980")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -21577,7 +21577,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/a7a67445-1d18-422f-a199-57bbbd46103e")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/11ab6a6c-e326-4d7d-8381-9b543e255bbe")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -21716,7 +21716,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/54aeca46-e0e8-4aef-ac4c-8870363b0f9d")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/91ccef18-0e79-45b0-8f6a-7e5e9b374d9f")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -21855,7 +21855,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/07187ffa-acf1-4102-859f-7b4680438b24")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/15189c43-d2cf-43b4-b43a-7ebf3e875cc9")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -21994,7 +21994,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/452e283b-03fd-453b-b7af-eb7700a11728")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/67709c2a-f398-4049-9cb9-c9975be27ae0")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -22133,7 +22133,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/97886171-6d10-4b5d-9109-1ee1797d68ff")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/b908d433-c33b-4c22-8f2c-4f5b0a3fab62")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -22272,7 +22272,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/43f7a0c7-055b-43ff-ad2c-fb49e68e6379")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/7fcdaa97-6f7a-400d-bbe7-56079d0f2fa2")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -22411,7 +22411,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/bcaae297-44c6-4c36-9476-37b8a6038202")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/6809d918-582f-4e95-b34e-d39885622957")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -22810,19 +22810,19 @@
 			(uuid "cb0e8e8d-3d73-5e38-8a8d-4b20dbd85144")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "RT0603BRD07100RL"
+		(property "MPN" "TNPW0603100RBEEA"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Vishay Dale"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603 thin film, 0.1 %"
+		(property "BOM Comments" "0603 thin film, 0.1 %, 25 ppm/K. Allowed: YAGEO RT0603BRD07100RL, Panasonic ERA-3AEB101V"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -22949,19 +22949,19 @@
 			(uuid "6bf004f0-9c0f-5105-a8dd-e88a1c618148")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "RT0603BRD0782K5L"
+		(property "MPN" "TNPW060382K5BEEA"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Vishay Dale"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603 thin film, 0.1 %"
+		(property "BOM Comments" "0603 thin film, 0.1 %, 25 ppm/K. Allowed: YAGEO RT0603BRD0782K5L, Panasonic ERA-3AEB8252V"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -24617,7 +24617,7 @@
 			(uuid "7c85557a-5a83-55ae-a686-efc521292406")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0603FR-13100KL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -24629,13 +24629,13 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-07100KL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/a79d0484-1e37-44dd-a191-fe25f6d7ae6d")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/f22acf17-8ff7-4643-825b-297205c02792")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -25608,7 +25608,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/9710c3a5-6e12-4f4b-ba42-7012366ac9ad")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/4c3ebac7-7eb9-4fe7-be54-92e834c1d807")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -27016,7 +27016,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/da2d3f14-d421-4aa2-8be9-8dfcfafbd587")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/498a1f85-5f49-4965-baff-a4dea2097fe2")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -28856,7 +28856,7 @@
 			(uuid "6e95e3ed-fdac-5de5-91d3-ca4adbbe1b54")
 			(effects (font (size 0.8 0.8) (thickness 0.15)))
 		)
-		(property "Value" "SN74LVC1G17DBVR"
+		(property "Value" "SN74LVC1G17DBVT"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -28877,7 +28877,7 @@
 			(uuid "50d3009d-aecc-55bf-9436-9fdde71a249d")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "SN74LVC1G17DBVR"
+		(property "MPN" "SN74LVC1G17DBVT"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -28889,7 +28889,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "TI only: DigiKey also lists a UMW part under this number"
+		(property "BOM Comments" "TI only: others sell copies under this number. Allowed: TI's SN74LVC1G17DBVR, the same on a large reel"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -29237,7 +29237,7 @@
 			(uuid "24a4e0fb-80f9-5b9f-b30f-3aabb02bdc66")
 			(effects (font (size 0.8 0.8) (thickness 0.15)))
 		)
-		(property "Value" "SN74LVC1G17DBVR"
+		(property "Value" "SN74LVC1G17DBVT"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -29258,7 +29258,7 @@
 			(uuid "5c457805-0e42-52f2-8fb0-d349cd6ea4f0")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "SN74LVC1G17DBVR"
+		(property "MPN" "SN74LVC1G17DBVT"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -29270,7 +29270,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "TI only: DigiKey also lists a UMW part under this number"
+		(property "BOM Comments" "TI only: others sell copies under this number. Allowed: TI's SN74LVC1G17DBVR, the same on a large reel"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -29618,7 +29618,7 @@
 			(uuid "6fbe1bc1-f3af-5c9d-b722-3465e17c813a")
 			(effects (font (size 0.8 0.8) (thickness 0.15)))
 		)
-		(property "Value" "SN74LVC1G17DBVR"
+		(property "Value" "SN74LVC1G17DBVT"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -29639,7 +29639,7 @@
 			(uuid "b87e9862-c01e-5166-b761-ae454b7f07cf")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "SN74LVC1G17DBVR"
+		(property "MPN" "SN74LVC1G17DBVT"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -29651,7 +29651,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "TI only: DigiKey also lists a UMW part under this number"
+		(property "BOM Comments" "TI only: others sell copies under this number. Allowed: TI's SN74LVC1G17DBVR, the same on a large reel"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -29989,17 +29989,17 @@
 		)
 	)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-23-5"
+	(footprint "Package_TO_SOT_SMD:SOT-353_SC-70-5"
 		(layer "F.Cu")
 		(uuid "6428f2d1-f91c-5689-850d-2bbb601b8376")
 		(at 156.26 180.0)
 		(property "Reference" "U8"
-			(at 0.0 -2.5 0)
+			(at 0.0 -1.9000000000000057 0)
 			(layer "F.Fab")
 			(uuid "62da765b-daba-5b58-bc95-014d493c42cf")
 			(effects (font (size 0.8 0.8) (thickness 0.15)))
 		)
-		(property "Value" "OPA376AIDBVR"
+		(property "Value" "OPA376AIDCKR"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -30020,7 +30020,7 @@
 			(uuid "4ffbe146-3aa8-51b7-9051-630983a549ed")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "OPA376AIDBVR"
+		(property "MPN" "OPA376AIDCKR"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -30032,23 +30032,23 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" ""
+		(property "BOM Comments" "SC70-5 (DCK), ruling R143. Never the SOT-23-5 (OPA376AIDBV): another footprint and another pin order"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/0a354e4f-b26d-4c75-8325-78240f6b7f6b")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/17bd3191-fc20-4108-b71b-0e3bd9534e89")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
-(descr "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
-(tags "SOT TO_SOT_SMD")
+(descr "SOT, 5 Pin (https://home.jeita.or.jp/tsc/std-pdf/ED-7500A.pdf#page=171, JEDEC MO-203, variant AA, https://www.jedec.org/document_search?search_api_views_fulltext=MO-203)")
+(tags "SOT TO_SOT_SMD SC-88A SOT-353 SC-70-5")
 (attr smd)
 (duplicate_pad_numbers_are_jumpers no)
 (fp_line
-		(start -0.91 -1.56)
-		(end 0.91 -1.56)
+		(start -0.735 -1.11)
+		(end 0.735 -1.11)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -30057,8 +30057,8 @@
 		(uuid "a96374f8-1d69-5868-8862-ccf5272bc68d")
 	)
 (fp_line
-		(start -0.91 -1.51)
-		(end -0.91 -1.56)
+		(start -0.735 -1.085)
+		(end -0.735 -1.11)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -30067,8 +30067,8 @@
 		(uuid "52b33ed0-f133-5010-a8ff-684c7f0450d0")
 	)
 (fp_line
-		(start -0.91 1.56)
-		(end -0.91 1.51)
+		(start -0.735 1.11)
+		(end -0.735 1.085)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -30077,8 +30077,8 @@
 		(uuid "b79916cb-9395-53e6-bc4b-03c5e8cf48ca")
 	)
 (fp_line
-		(start 0.91 -1.56)
-		(end 0.91 -1.51)
+		(start 0.735 -1.11)
+		(end 0.735 -1.085)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -30087,8 +30087,8 @@
 		(uuid "240a4758-5f9e-5530-8c9a-35c32a91bcfd")
 	)
 (fp_line
-		(start 0.91 -0.39)
-		(end 0.91 0.39)
+		(start 0.735 -0.215)
+		(end 0.735 0.215)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -30097,8 +30097,8 @@
 		(uuid "d4634224-4cdf-5af9-9d4c-d515d53a4546")
 	)
 (fp_line
-		(start 0.91 1.51)
-		(end 0.91 1.56)
+		(start 0.735 1.085)
+		(end 0.735 1.11)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -30107,8 +30107,8 @@
 		(uuid "44175c7c-c717-5fac-9f17-6126c1a12f7c")
 	)
 (fp_line
-		(start 0.91 1.56)
-		(end -0.91 1.56)
+		(start 0.735 1.11)
+		(end -0.735 1.11)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -30118,9 +30118,9 @@
 	)
 (fp_poly
 		(pts
-			(xy -1.45 -1.51)
-			(xy -1.69 -1.84)
-			(xy -1.21 -1.84)
+			(xy -1.18 -1.09)
+			(xy -1.32 -1.28)
+			(xy -1.04 -1.28)
 		)
 		(stroke
 			(width 0.15)
@@ -30131,8 +30131,8 @@
 		(uuid "b971ab49-e78c-57b9-8bcf-1aeaaecb4161")
 	)
 (fp_line
-		(start -2.05 -1.5)
-		(end -1.05 -1.5)
+		(start -1.45 -0.93)
+		(end -0.73 -0.93)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -30141,8 +30141,8 @@
 		(uuid "5f972c35-4fb0-5dec-9c1b-0a68d122d8e1")
 	)
 (fp_line
-		(start -2.05 1.5)
-		(end -2.05 -1.5)
+		(start -1.45 0.93)
+		(end -1.45 -0.93)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -30151,8 +30151,8 @@
 		(uuid "6f70c349-2b01-530e-af5a-088ae369d0db")
 	)
 (fp_line
-		(start -1.05 -1.7)
-		(end 1.05 -1.7)
+		(start -0.73 -1.1)
+		(end 0.73 -1.1)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -30161,8 +30161,8 @@
 		(uuid "4ba1b646-9810-52f8-84f3-8058ef93f0d6")
 	)
 (fp_line
-		(start -1.05 -1.5)
-		(end -1.05 -1.7)
+		(start -0.73 -0.93)
+		(end -0.73 -1.1)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -30171,8 +30171,8 @@
 		(uuid "e7a2a0be-958e-513e-b1df-94d3be667805")
 	)
 (fp_line
-		(start -1.05 1.5)
-		(end -2.05 1.5)
+		(start -0.73 0.93)
+		(end -1.45 0.93)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -30181,8 +30181,8 @@
 		(uuid "21759f87-1857-5a1d-9e50-0c49c3ef7b8f")
 	)
 (fp_line
-		(start -1.05 1.7)
-		(end -1.05 1.5)
+		(start -0.73 1.1)
+		(end -0.73 0.93)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -30191,8 +30191,8 @@
 		(uuid "972c9ef0-bd7e-5f28-a170-ee58c244a661")
 	)
 (fp_line
-		(start 1.05 -1.7)
-		(end 1.05 -1.5)
+		(start 0.73 -1.1)
+		(end 0.73 -0.93)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -30201,8 +30201,8 @@
 		(uuid "0206c59d-6154-5d78-8f9d-2d3375cb4081")
 	)
 (fp_line
-		(start 1.05 -1.5)
-		(end 2.05 -1.5)
+		(start 0.73 -0.93)
+		(end 1.45 -0.93)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -30211,8 +30211,8 @@
 		(uuid "1bfedd52-d466-5fa2-a6a7-d35da6dd2e39")
 	)
 (fp_line
-		(start 1.05 -0.39)
-		(end 1.05 0.39)
+		(start 0.73 -0.37)
+		(end 0.73 0.37)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -30221,8 +30221,8 @@
 		(uuid "2fd7092d-0b01-5e7d-9574-b4c0dfeab6a7")
 	)
 (fp_line
-		(start 1.05 0.39)
-		(end 2.05 0.39)
+		(start 0.73 0.37)
+		(end 1.45 0.37)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -30231,8 +30231,8 @@
 		(uuid "64719426-e823-5590-aa28-a2cb37e0dbae")
 	)
 (fp_line
-		(start 1.05 1.5)
-		(end 1.05 1.7)
+		(start 0.73 0.93)
+		(end 0.73 1.1)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -30241,8 +30241,8 @@
 		(uuid "500ece22-e9b6-5373-b718-e1d16afec8c6")
 	)
 (fp_line
-		(start 1.05 1.7)
-		(end -1.05 1.7)
+		(start 0.73 1.1)
+		(end -0.73 1.1)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -30251,8 +30251,8 @@
 		(uuid "50d7afe6-9386-5d05-8808-f74e33271bfa")
 	)
 (fp_line
-		(start 2.05 -1.5)
-		(end 2.05 -0.39)
+		(start 1.45 -0.93)
+		(end 1.45 -0.37)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -30261,8 +30261,8 @@
 		(uuid "348834b7-c9b7-590f-8fb4-7fe7fb0b9d63")
 	)
 (fp_line
-		(start 2.05 -0.39)
-		(end 1.05 -0.39)
+		(start 1.45 -0.37)
+		(end 0.73 -0.37)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -30271,8 +30271,8 @@
 		(uuid "fb65ecb5-eea0-50ea-bbf1-5f800a89e571")
 	)
 (fp_line
-		(start 2.05 0.39)
-		(end 2.05 1.5)
+		(start 1.45 0.37)
+		(end 1.45 0.93)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -30281,8 +30281,8 @@
 		(uuid "764ada59-475b-5f3f-97d2-887f21a2529c")
 	)
 (fp_line
-		(start 2.05 1.5)
-		(end 1.05 1.5)
+		(start 1.45 0.93)
+		(end 0.73 0.93)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -30292,11 +30292,11 @@
 	)
 (fp_poly
 		(pts
-			(xy -0.4 -1.45)
-			(xy 0.8 -1.45)
-			(xy 0.8 1.45)
-			(xy -0.8 1.45)
-			(xy -0.8 -1.05)
+			(xy -0.3125 -1)
+			(xy 0.625 -1)
+			(xy 0.625 1)
+			(xy -0.625 1)
+			(xy -0.625 -0.6875)
 		)
 		(stroke
 			(width 0.1)
@@ -30311,54 +30311,54 @@
 		(layer "F.Fab")
 		(effects
 			(font
-				(size 0.72 0.72)
-				(thickness 0.11)
+				(size 0.5 0.5)
+				(thickness 0.08)
 			)
 		)
 		(uuid "258b5f32-5f33-5b7b-9d9c-58d3442ba442")
 	)
 (pad "1" smd roundrect
-		(at -1.1375 -0.95)
-		(size 1.325 0.6)
+		(at -0.8375 -0.65)
+		(size 1.025 0.35)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
-		(net 6 "PD_TIA")
+		(net 5 "PD_BIAS")
 		(uuid "d74069d9-debf-58eb-9b59-c0c2cca60541")
 	)
 (pad "2" smd roundrect
-		(at -1.1375 0)
-		(size 1.325 0.6)
+		(at -0.8375 0)
+		(size 1.025 0.35)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 		(net 2 "GND")
 		(uuid "3e6caa95-26f5-5f45-a309-774bbd7a5e10")
 	)
 (pad "3" smd roundrect
-		(at -1.1375 0.95)
-		(size 1.325 0.6)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.25)
-		(net 5 "PD_BIAS")
-		(uuid "8ffb505e-4adb-5bfb-a223-2b85d2152014")
-	)
-(pad "4" smd roundrect
-		(at 1.1375 0.95)
-		(size 1.325 0.6)
+		(at -0.8375 0.65)
+		(size 1.025 0.35)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 		(net 7 "PD_INN")
+		(uuid "8ffb505e-4adb-5bfb-a223-2b85d2152014")
+	)
+(pad "4" smd roundrect
+		(at 0.8375 0.65)
+		(size 1.025 0.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(net 6 "PD_TIA")
 		(uuid "428b3fcc-917a-5dde-91cc-278271e1878f")
 	)
 (pad "5" smd roundrect
-		(at 1.1375 -0.95)
-		(size 1.325 0.6)
+		(at 0.8375 -0.65)
+		(size 1.025 0.35)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 		(net 4 "+3V3")
 		(uuid "63d969e0-14d3-50a4-a07a-ef3113bbddb7")
 	)
 (embedded_fonts no)
-(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-353_SC-70-5.step"
 		(offset
 			(xyz 0 0 0)
 		)
@@ -30380,7 +30380,7 @@
 			(uuid "0709e6d6-c017-5901-bd15-7666631dd096")
 			(effects (font (size 0.8 0.8) (thickness 0.15)))
 		)
-		(property "Value" "TLV3201AIDBVR"
+		(property "Value" "TLV3201AIDBVT"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -30401,7 +30401,7 @@
 			(uuid "d156d04b-07f9-51cb-a4b2-a30072f9baed")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "TLV3201AIDBVR"
+		(property "MPN" "TLV3201AIDBVT"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -30413,13 +30413,13 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" ""
+		(property "BOM Comments" "Allowed: TI's TLV3201AIDBVR, the same on a large reel"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/883ae015-c83c-4c17-ab09-5371526fee61")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/4631eb57-7833-44f0-b3bf-72e3509b54cf")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -30761,7 +30761,7 @@
 			(uuid "2bcdf4d6-7872-57f5-8df8-9a76e384e9d5")
 			(effects (font (size 0.8 0.8) (thickness 0.15)))
 		)
-		(property "Value" "SN74LVC1G17DBVR"
+		(property "Value" "SN74LVC1G17DBVT"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -30782,7 +30782,7 @@
 			(uuid "cf0485b1-92bf-58cb-8d4d-392cceffdbe8")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "SN74LVC1G17DBVR"
+		(property "MPN" "SN74LVC1G17DBVT"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -30794,13 +30794,13 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "TI only: DigiKey also lists a UMW part under this number"
+		(property "BOM Comments" "TI only: others sell copies under this number. Allowed: TI's SN74LVC1G17DBVR, the same on a large reel"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/30bd1a5f-815c-494d-bec2-5eb635ab522e")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/ac6d4080-9864-4c3b-84ce-4d7662d75dc6")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -31181,7 +31181,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/610aef72-5f16-44fb-a671-0bb83eb2308a")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/416166ca-f678-42c5-a036-20f05ac128b0")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -31465,7 +31465,7 @@
 			(uuid "6cdf8275-ed05-5410-9932-54ef38d80c06")
 			(effects (font (size 0.8 0.8) (thickness 0.15)))
 		)
-		(property "Value" "SN74LVC1G17DBVR"
+		(property "Value" "SN74LVC1G17DBVT"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -31486,7 +31486,7 @@
 			(uuid "821bb38d-e29b-5c21-a576-836d862039ee")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "SN74LVC1G17DBVR"
+		(property "MPN" "SN74LVC1G17DBVT"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -31498,13 +31498,13 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "TI only: DigiKey also lists a UMW part under this number"
+		(property "BOM Comments" "TI only: others sell copies under this number. Allowed: TI's SN74LVC1G17DBVR, the same on a large reel"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/42ed9c8d-6114-48f1-955c-0491896c5917")
+		(path "/43a333d1-6b03-46db-8fa2-855fcdb022d0/7c426f64-b652-4137-b1ab-e3accbb8b9ba")
 		(sheetname "/sensors/")
 		(sheetfile "sheets/sensors.kicad_sch")
 (layer "F.Cu")
@@ -34643,7 +34643,7 @@
 			(uuid "2a2b3441-f255-5191-9ab5-4e09c0e8032c")
 			(effects (font (size 0.8 0.8) (thickness 0.15)))
 		)
-		(property "Value" "SN74LVC1G17DBVR"
+		(property "Value" "SN74LVC1G17DBVT"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -34664,7 +34664,7 @@
 			(uuid "22619f64-d456-54fa-94ca-1f6f25af699d")
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "MPN" "SN74LVC1G17DBVR"
+		(property "MPN" "SN74LVC1G17DBVT"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -34676,7 +34676,7 @@
 			(hide yes)
 			(effects (font (size 1 1) (thickness 0.15)))
 		)
-		(property "BOM Comments" "TI only: DigiKey also lists a UMW part under this number"
+		(property "BOM Comments" "TI only: others sell copies under this number. Allowed: TI's SN74LVC1G17DBVR, the same on a large reel"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -35556,592 +35556,580 @@
 		(uuid "5598c957-31a0-54ce-8754-4029ba1077b0")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
-	(gr_text "C10"
-		(at 152.697 183.45 0)
-		(layer "F.SilkS")
-		(uuid "6f59dbb4-bb82-5dbb-8e5d-68ed8f859918")
-		(effects (font (size 0.8 0.8) (thickness 0.150)))
-	)
 	(gr_text "C12"
 		(at 156.647 172.2 0)
 		(layer "F.SilkS")
-		(uuid "8f4d370d-e8e4-5374-84c4-4657eab3b71f")
+		(uuid "6f59dbb4-bb82-5dbb-8e5d-68ed8f859918")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "C13"
 		(at 123.898 182.7 0)
 		(layer "F.SilkS")
-		(uuid "ff0a9d0f-bbfe-56e6-9d4b-cf0d1b1083d3")
+		(uuid "8f4d370d-e8e4-5374-84c4-4657eab3b71f")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "C14"
 		(at 145.397 163.7 0)
 		(layer "F.SilkS")
-		(uuid "4386a9c1-d51a-58e4-b8f5-685997ee4613")
+		(uuid "ff0a9d0f-bbfe-56e6-9d4b-cf0d1b1083d3")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "C15"
 		(at 111.938 85.475 0)
 		(layer "F.SilkS")
-		(uuid "c021d07a-f930-54a1-8d74-874ddee62fa7")
+		(uuid "4386a9c1-d51a-58e4-b8f5-685997ee4613")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "C16"
 		(at 112.412 84.175 0)
 		(layer "F.SilkS")
-		(uuid "f22e8e81-c5e0-5b1a-b9e4-e8de4188ac1e")
+		(uuid "c021d07a-f930-54a1-8d74-874ddee62fa7")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "C17"
 		(at 121.812 95.575 90)
 		(layer "F.SilkS")
-		(uuid "bff6af4e-3ac1-58bd-88f6-de2884c0f7e7")
+		(uuid "f22e8e81-c5e0-5b1a-b9e4-e8de4188ac1e")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "C18"
 		(at 125.162 92.475 90)
 		(layer "F.SilkS")
-		(uuid "24c64f13-5f74-5ea1-a387-17bfab6a5f64")
+		(uuid "bff6af4e-3ac1-58bd-88f6-de2884c0f7e7")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "C2"
 		(at 93.862 127.7 0)
 		(layer "F.SilkS")
-		(uuid "1d256a62-e4d6-5557-b912-e25fa1a7d0c2")
+		(uuid "24c64f13-5f74-5ea1-a387-17bfab6a5f64")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "C27"
 		(at 103.9 163.0 0)
 		(layer "F.SilkS")
-		(uuid "51666720-e2ec-51af-aa5a-86e917bc7296")
+		(uuid "1d256a62-e4d6-5557-b912-e25fa1a7d0c2")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "C28"
 		(at 113.1 166.2 0)
 		(layer "F.SilkS")
-		(uuid "a3e1e00e-e663-5e32-b646-8d0cbec8f976")
+		(uuid "51666720-e2ec-51af-aa5a-86e917bc7296")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "C29"
 		(at 102.312 158.05 0)
 		(layer "F.SilkS")
-		(uuid "6f10e3e1-1736-5eac-83f8-7cd4f5b94b00")
+		(uuid "a3e1e00e-e663-5e32-b646-8d0cbec8f976")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "C3"
 		(at 97.138 127.7 0)
 		(layer "F.SilkS")
-		(uuid "3b08ad8e-13ce-5e8c-9287-b161b2abdc02")
+		(uuid "6f10e3e1-1736-5eac-83f8-7cd4f5b94b00")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "C30"
 		(at 99.4 162.65 0)
 		(layer "F.SilkS")
-		(uuid "cd90d93d-e191-5200-92e5-6c8bbf653fee")
+		(uuid "3b08ad8e-13ce-5e8c-9287-b161b2abdc02")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "C31"
 		(at 92.34 175.09 0)
 		(layer "F.SilkS")
-		(uuid "640031d1-491c-5d20-bd7a-6b3a00bd7290")
+		(uuid "cd90d93d-e191-5200-92e5-6c8bbf653fee")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "C32"
 		(at 92.34 189.88 0)
 		(layer "F.SilkS")
-		(uuid "23ec75a7-48cf-5efb-b4f0-65b372c19cf6")
+		(uuid "640031d1-491c-5d20-bd7a-6b3a00bd7290")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "C34"
 		(at 99.9 121.25 0)
 		(layer "F.SilkS")
-		(uuid "37f88cc4-693f-5fa5-9f59-e9fc29390453")
+		(uuid "23ec75a7-48cf-5efb-b4f0-65b372c19cf6")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "C38"
 		(at 108.8 119.45 0)
 		(layer "F.SilkS")
-		(uuid "4e022769-3553-5286-a86a-c1ba6e341354")
+		(uuid "37f88cc4-693f-5fa5-9f59-e9fc29390453")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "C4"
 		(at 127.3 85.6 0)
 		(layer "F.SilkS")
-		(uuid "218cbd63-747b-5e07-b369-6f957790db57")
+		(uuid "4e022769-3553-5286-a86a-c1ba6e341354")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "C40"
 		(at 100.463 119.55 0)
 		(layer "F.SilkS")
-		(uuid "ff687d9f-b2fe-510e-a434-399ec7871901")
+		(uuid "218cbd63-747b-5e07-b369-6f957790db57")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "C42"
 		(at 91.738 180.815 0)
 		(layer "F.SilkS")
-		(uuid "15b3c57d-d894-544f-9d5b-526c43906c90")
+		(uuid "ff687d9f-b2fe-510e-a434-399ec7871901")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "C5"
 		(at 131.537 91.9 0)
 		(layer "F.SilkS")
-		(uuid "21939db1-3ccb-5d1d-985b-b52f46cd336a")
+		(uuid "15b3c57d-d894-544f-9d5b-526c43906c90")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "C6"
 		(at 142.137 84.7 0)
 		(layer "F.SilkS")
-		(uuid "d4c54ae4-a0d3-5046-a40e-7f7aa71a3b01")
+		(uuid "21939db1-3ccb-5d1d-985b-b52f46cd336a")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "C7"
 		(at 150.587 85.55 0)
 		(layer "F.SilkS")
-		(uuid "2f8cd482-5954-5e47-8bcb-2fb6f3a9825c")
+		(uuid "d4c54ae4-a0d3-5046-a40e-7f7aa71a3b01")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "C9"
 		(at 159.997 176.3 0)
 		(layer "F.SilkS")
-		(uuid "b8d406f5-b17e-56e4-adf7-831e9ef1c30b")
+		(uuid "2f8cd482-5954-5e47-8bcb-2fb6f3a9825c")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "D1"
 		(at 96.7 121.862 0)
 		(layer "F.SilkS")
-		(uuid "469cf134-02b8-5aa0-ab72-dfac3159832f")
+		(uuid "b8d406f5-b17e-56e4-adf7-831e9ef1c30b")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "D10"
 		(at 127.15 190.35 0)
 		(layer "F.SilkS")
-		(uuid "ba2c0ac6-6fbc-5618-bec6-df6a1d5b4bb3")
+		(uuid "469cf134-02b8-5aa0-ab72-dfac3159832f")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "D12"
-		(at 148.295 182.1 0)
+		(at 151.295 179.5 0)
 		(layer "F.SilkS")
-		(uuid "b17cef2b-92f0-52c6-918b-5ef357b1b94c")
+		(uuid "ba2c0ac6-6fbc-5618-bec6-df6a1d5b4bb3")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "D13"
 		(at 124.0 74.75 0)
 		(layer "F.SilkS")
-		(uuid "76e2139c-e276-562c-ba99-994bbde21665")
+		(uuid "b17cef2b-92f0-52c6-918b-5ef357b1b94c")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "D14"
 		(at 105.1 189.9 90)
 		(layer "F.SilkS")
-		(uuid "99940609-3cbb-5668-8c5b-1e8cf59b36cc")
+		(uuid "76e2139c-e276-562c-ba99-994bbde21665")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "D5"
 		(at 158.8 73.6 0)
 		(layer "F.SilkS")
-		(uuid "5db36f22-fda8-5af1-ab80-cbde906d0c91")
+		(uuid "99940609-3cbb-5668-8c5b-1e8cf59b36cc")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "F1"
 		(at 89.6 120.2 0)
 		(layer "F.SilkS")
-		(uuid "6fec83c4-c016-50e7-a9cc-ea6fb3fa0c5f")
+		(uuid "5db36f22-fda8-5af1-ab80-cbde906d0c91")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "F2"
 		(at 115.88 187.45 0)
 		(layer "F.SilkS")
-		(uuid "9de38023-4a75-56c4-bec7-8953e6919eb4")
+		(uuid "6fec83c4-c016-50e7-a9cc-ea6fb3fa0c5f")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "F3"
 		(at 93.6 182.1 0)
 		(layer "F.SilkS")
-		(uuid "88b5ad3d-df8a-553e-83f7-5ac0be6baec6")
+		(uuid "9de38023-4a75-56c4-bec7-8953e6919eb4")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "J10"
 		(at 132.24 193.9 0)
 		(layer "F.SilkS")
-		(uuid "0019f42f-fa9d-5ed2-8757-122babfe740a")
+		(uuid "88b5ad3d-df8a-553e-83f7-5ac0be6baec6")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "J12"
 		(at 126.6 80.7 0)
 		(layer "F.SilkS")
-		(uuid "151d4449-0496-50f0-b95c-f992e22fb7b7")
+		(uuid "0019f42f-fa9d-5ed2-8757-122babfe740a")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "J3"
 		(at 108.6 85.64 0)
 		(layer "F.SilkS")
-		(uuid "191e9316-e927-540a-9863-553cc1597d8d")
+		(uuid "151d4449-0496-50f0-b95c-f992e22fb7b7")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "J4"
 		(at 81.4 120.05 0)
 		(layer "F.SilkS")
-		(uuid "388f0370-6d26-5a07-a4a5-f991f2523573")
+		(uuid "191e9316-e927-540a-9863-553cc1597d8d")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "J8"
 		(at 160.0 86.5 0)
 		(layer "F.SilkS")
-		(uuid "21956536-5b42-58dc-a227-d29fcf09f551")
+		(uuid "388f0370-6d26-5a07-a4a5-f991f2523573")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "J9"
 		(at 153.215 193.7 90)
 		(layer "F.SilkS")
-		(uuid "118fa7bd-69b5-5b25-948d-f9e3d9257f80")
+		(uuid "21956536-5b42-58dc-a227-d29fcf09f551")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "Q3"
 		(at 93.7 139.32 0)
 		(layer "F.SilkS")
-		(uuid "1e0b8cb8-1908-5597-9651-562d49b233eb")
+		(uuid "118fa7bd-69b5-5b25-948d-f9e3d9257f80")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "Q4"
 		(at 94.4 155.35 0)
 		(layer "F.SilkS")
-		(uuid "767da727-32c1-5c45-a716-00e08ed90de5")
+		(uuid "1e0b8cb8-1908-5597-9651-562d49b233eb")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "R17"
 		(at 106.34 98.63 0)
 		(layer "F.SilkS")
-		(uuid "f2294f2e-d246-50a4-ba8e-e5af23517a62")
+		(uuid "767da727-32c1-5c45-a716-00e08ed90de5")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "R18"
 		(at 151.55 98.63 0)
 		(layer "F.SilkS")
-		(uuid "032b6091-6b2e-5765-ae5b-62a2a601bedb")
+		(uuid "f2294f2e-d246-50a4-ba8e-e5af23517a62")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "R21"
 		(at 104.4 188.1 0)
 		(layer "F.SilkS")
-		(uuid "70e8eefc-b982-5519-a315-3ff8d91f2ea8")
+		(uuid "032b6091-6b2e-5765-ae5b-62a2a601bedb")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "R24"
 		(at 92.15 136.298 0)
 		(layer "F.SilkS")
-		(uuid "17912022-871b-5917-ab43-47c4d92025a1")
+		(uuid "70e8eefc-b982-5519-a315-3ff8d91f2ea8")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "R28"
 		(at 97.5 143.058 0)
 		(layer "F.SilkS")
-		(uuid "94bc4837-3441-5c5e-b481-6ed39e4fd4a2")
+		(uuid "17912022-871b-5917-ab43-47c4d92025a1")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "R30"
 		(at 109.48 97.6 0)
 		(layer "F.SilkS")
-		(uuid "db956c51-b43c-52dd-93c0-16cd94890c0d")
+		(uuid "94bc4837-3441-5c5e-b481-6ed39e4fd4a2")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "R32"
 		(at 98.2 153.3 0)
 		(layer "F.SilkS")
-		(uuid "28cd460f-cc60-5d72-afa2-e29e0e2c3f11")
+		(uuid "db956c51-b43c-52dd-93c0-16cd94890c0d")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "R36"
 		(at 161.0 72.05 0)
 		(layer "F.SilkS")
-		(uuid "bfd5a20e-2f72-50e1-aa17-6485de2fd45b")
+		(uuid "28cd460f-cc60-5d72-afa2-e29e0e2c3f11")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "R38"
 		(at 159.83 185.325 0)
 		(layer "F.SilkS")
-		(uuid "6fba0e3a-1c59-5957-b9ec-6d94af0d3504")
-		(effects (font (size 0.8 0.8) (thickness 0.150)))
-	)
-	(gr_text "R39"
-		(at 161.597 180.2 0)
-		(layer "F.SilkS")
-		(uuid "e91a7930-9673-5d1d-8f0f-cfb901b94329")
+		(uuid "bfd5a20e-2f72-50e1-aa17-6485de2fd45b")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "R40"
-		(at 160.197 182.9 0)
+		(at 151.55 183.075 0)
 		(layer "F.SilkS")
-		(uuid "648ce467-08a0-5e33-8f32-23782280cf1a")
+		(uuid "6fba0e3a-1c59-5957-b9ec-6d94af0d3504")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "R41"
 		(at 154.573 173.5 0)
 		(layer "F.SilkS")
-		(uuid "e47e2490-f98a-59a2-a3c9-8a14a151b505")
+		(uuid "e91a7930-9673-5d1d-8f0f-cfb901b94329")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "R43"
 		(at 156.172 164.1 0)
 		(layer "F.SilkS")
-		(uuid "26512bcc-de4c-502c-9220-b7f21e172cb7")
+		(uuid "648ce467-08a0-5e33-8f32-23782280cf1a")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "R44"
 		(at 149.522 165.65 0)
 		(layer "F.SilkS")
-		(uuid "9a98b71c-05d6-5434-89ae-0b252db42b88")
+		(uuid "e47e2490-f98a-59a2-a3c9-8a14a151b505")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "R47"
 		(at 140.625 175.65 0)
 		(layer "F.SilkS")
-		(uuid "1dd8d316-5f69-5572-a36d-8b88be9ac486")
+		(uuid "26512bcc-de4c-502c-9220-b7f21e172cb7")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "R48"
-		(at 144.895 183.85 0)
+		(at 147.695 182.45 0)
 		(layer "F.SilkS")
-		(uuid "4ce512f6-09e4-5dbf-b630-c6b733d8995e")
+		(uuid "9a98b71c-05d6-5434-89ae-0b252db42b88")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "R49"
 		(at 140.925 173.35 0)
 		(layer "F.SilkS")
-		(uuid "b83df9e3-9854-565c-be5d-179cadb5852a")
+		(uuid "1dd8d316-5f69-5572-a36d-8b88be9ac486")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "R51"
 		(at 107.8 74.76 0)
 		(layer "F.SilkS")
-		(uuid "3abf7e4e-ad53-57ff-bde0-8d8ff710d2d0")
+		(uuid "4ce512f6-09e4-5dbf-b630-c6b733d8995e")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "R54"
 		(at 115.45 72.475 0)
 		(layer "F.SilkS")
-		(uuid "0fd722be-eb52-5f03-b0e0-4997ee1c72d9")
+		(uuid "b83df9e3-9854-565c-be5d-179cadb5852a")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "R55"
 		(at 124.575 72.675 0)
 		(layer "F.SilkS")
-		(uuid "c0b403d7-ce19-5845-b52a-12ddff74be36")
+		(uuid "3abf7e4e-ad53-57ff-bde0-8d8ff710d2d0")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "R57"
 		(at 110.088 86.45 90)
 		(layer "F.SilkS")
-		(uuid "e9460f23-7bac-5df4-bdfa-d440e095c3ea")
+		(uuid "0fd722be-eb52-5f03-b0e0-4997ee1c72d9")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "R62"
 		(at 77.6 181.965 0)
 		(layer "F.SilkS")
-		(uuid "f74efddf-5fb8-5240-943f-3bdceea84765")
+		(uuid "c0b403d7-ce19-5845-b52a-12ddff74be36")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "R63"
 		(at 106.0 111.05 0)
 		(layer "F.SilkS")
-		(uuid "f139a4f6-9ab1-5305-b9f5-9f136808c1fc")
+		(uuid "e9460f23-7bac-5df4-bdfa-d440e095c3ea")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "R71"
 		(at 123.15 100.23 0)
 		(layer "F.SilkS")
-		(uuid "34a63632-9027-57b7-ad3d-7d2b758fbd8e")
+		(uuid "f74efddf-5fb8-5240-943f-3bdceea84765")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "R72"
 		(at 88.2 118.3 0)
 		(layer "F.SilkS")
-		(uuid "83ea835f-dedb-54df-909b-25406c22501c")
+		(uuid "f139a4f6-9ab1-5305-b9f5-9f136808c1fc")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "R74"
 		(at 104.662 107.75 0)
 		(layer "F.SilkS")
-		(uuid "09f90307-bdcc-510c-a1ca-7855c82b55f1")
+		(uuid "34a63632-9027-57b7-ad3d-7d2b758fbd8e")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "RV1"
 		(at 159.972 167.7 0)
 		(layer "F.SilkS")
-		(uuid "aefd0717-500f-5322-aef1-b92d61768add")
+		(uuid "83ea835f-dedb-54df-909b-25406c22501c")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "SG1"
 		(at 135.16 193.1 0)
 		(layer "F.SilkS")
-		(uuid "06578af0-beab-5cc3-ab4d-dc6fc08e1240")
+		(uuid "09f90307-bdcc-510c-a1ca-7855c82b55f1")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "SG2"
 		(at 150.04 189.9 0)
 		(layer "F.SilkS")
-		(uuid "9f9e78c8-e757-5a0e-924a-1e6cc99db30a")
+		(uuid "aefd0717-500f-5322-aef1-b92d61768add")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "SW1"
 		(at 116.0 125.2 0)
 		(layer "F.SilkS")
-		(uuid "7e31f440-e2b2-5b3b-b56f-cb29c7149a0b")
+		(uuid "06578af0-beab-5cc3-ab4d-dc6fc08e1240")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "SW2"
 		(at 116.0 134.2 0)
 		(layer "F.SilkS")
-		(uuid "0f063a40-47d1-5efd-afc9-ad69938414cf")
+		(uuid "9f9e78c8-e757-5a0e-924a-1e6cc99db30a")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "TP1 DOSE_5V"
 		(at 119.099 98.5 0)
 		(layer "F.SilkS")
-		(uuid "d84e4ee9-35db-52f2-b3a5-12cc9e91782d")
+		(uuid "7e31f440-e2b2-5b3b-b56f-cb29c7149a0b")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "TP2 +5V_FIB"
 		(at 121.999 164.475 0)
 		(layer "F.SilkS")
-		(uuid "ba18271a-b4ef-545d-8c5a-8e64d647ed64")
+		(uuid "0f063a40-47d1-5efd-afc9-ad69938414cf")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "TP3 WITNESS_IN"
 		(at 137.362 95.2 90)
 		(layer "F.SilkS")
-		(uuid "f0f68c2a-8fd7-5227-9a99-c49dd2621919")
+		(uuid "d84e4ee9-35db-52f2-b3a5-12cc9e91782d")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "TP4 GND"
 		(at 144.062 92.2 0)
 		(layer "F.SilkS")
-		(uuid "f17b487a-7974-565a-8104-f900a0237047")
+		(uuid "ba18271a-b4ef-545d-8c5a-8e64d647ed64")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "TP5 PD_TIA"
 		(at 159.172 174.8 0)
 		(layer "F.SilkS")
-		(uuid "11190e14-679a-5a67-8f1d-4a20b69b0043")
+		(uuid "f0f68c2a-8fd7-5227-9a99-c49dd2621919")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "U1"
 		(at 89.5 71.0 0)
 		(layer "F.SilkS")
-		(uuid "5ece4f9c-3fed-52f0-a697-0986c5dc4335")
+		(uuid "f17b487a-7974-565a-8104-f900a0237047")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "U10"
 		(at 126.16 187.0 0)
 		(layer "F.SilkS")
-		(uuid "4297e7af-9147-5508-ae5a-dc60c9d7c1a0")
+		(uuid "11190e14-679a-5a67-8f1d-4a20b69b0043")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "U11"
 		(at 147.26 176.6 0)
 		(layer "F.SilkS")
-		(uuid "e7a2c979-f68a-5fe4-9909-2f5162fa27ef")
+		(uuid "5ece4f9c-3fed-52f0-a697-0986c5dc4335")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "U12"
 		(at 147.66 168.0 0)
 		(layer "F.SilkS")
-		(uuid "1eb5f964-5616-5ab2-97e9-6c66f1e24d51")
+		(uuid "4297e7af-9147-5508-ae5a-dc60c9d7c1a0")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "U13"
 		(at 116.0 95.9 0)
 		(layer "F.SilkS")
-		(uuid "8bad5d3f-3c6b-5046-835f-c90fc080354c")
+		(uuid "e7a2c979-f68a-5fe4-9909-2f5162fa27ef")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "U16"
 		(at 85.6 163.83 0)
 		(layer "F.SilkS")
-		(uuid "e622cb6c-4afe-5f46-b73d-eba6b0a1accd")
+		(uuid "1eb5f964-5616-5ab2-97e9-6c66f1e24d51")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "U17"
 		(at 85.6 165.72 0)
 		(layer "F.SilkS")
-		(uuid "4b37e887-5c30-5ca3-a406-f60096238825")
+		(uuid "8bad5d3f-3c6b-5046-835f-c90fc080354c")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "U19"
 		(at 102.7 110.4 90)
 		(layer "F.SilkS")
-		(uuid "eba1aff7-359c-5b64-8aac-e65152118d47")
+		(uuid "e622cb6c-4afe-5f46-b73d-eba6b0a1accd")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "U2"
 		(at 96.6 192.2 0)
 		(layer "F.SilkS")
-		(uuid "61262f8d-8705-5c75-af7b-7266158b3112")
+		(uuid "4b37e887-5c30-5ca3-a406-f60096238825")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "U20"
 		(at 77.25 199.6 0)
 		(layer "F.SilkS")
-		(uuid "58f3e2c6-1b23-5071-949c-eed859aa9189")
+		(uuid "eba1aff7-359c-5b64-8aac-e65152118d47")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "U22"
 		(at 85.8 118.0 0)
 		(layer "F.SilkS")
-		(uuid "e3f064bb-56ab-57da-8109-1fd90915d286")
+		(uuid "61262f8d-8705-5c75-af7b-7266158b3112")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "U23"
 		(at 83.6 181.965 90)
 		(layer "F.SilkS")
-		(uuid "6e9d240a-e5d5-5ec5-9d74-ed4e2a723dc2")
+		(uuid "58f3e2c6-1b23-5071-949c-eed859aa9189")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "U3"
 		(at 98.0 132.0 0)
 		(layer "F.SilkS")
-		(uuid "d57bd7ba-e296-5495-992d-27830c01bdca")
+		(uuid "e3f064bb-56ab-57da-8109-1fd90915d286")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "U4"
 		(at 131.0 88.2 0)
 		(layer "F.SilkS")
-		(uuid "ce0185c5-559c-5add-b029-856e728b782f")
+		(uuid "6e9d240a-e5d5-5ec5-9d74-ed4e2a723dc2")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "U5"
 		(at 131.0 96.0 0)
 		(layer "F.SilkS")
-		(uuid "bd73fc5e-4efd-5f77-9387-f9452f602d93")
+		(uuid "d57bd7ba-e296-5495-992d-27830c01bdca")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "U6"
 		(at 144.0 89.0 0)
 		(layer "F.SilkS")
-		(uuid "6385fb63-7e45-5b13-8595-40bc5dfc85b2")
+		(uuid "ce0185c5-559c-5add-b029-856e728b782f")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "U7"
 		(at 154.0 91.6 0)
 		(layer "F.SilkS")
-		(uuid "ef297521-3654-5da4-a83d-3e22ad050326")
+		(uuid "bd73fc5e-4efd-5f77-9387-f9452f602d93")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "U8"
-		(at 152.66 180.0 0)
+		(at 158.66 180.4 0)
 		(layer "F.SilkS")
-		(uuid "10c4813d-2646-51a8-87e7-0bd67d52eafd")
+		(uuid "6385fb63-7e45-5b13-8595-40bc5dfc85b2")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "U9"
 		(at 149.26 175.6 0)
 		(layer "F.SilkS")
-		(uuid "d2448b0e-3121-552c-90a8-d3705dc3cbca")
+		(uuid "ef297521-3654-5da4-a83d-3e22ad050326")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(gr_text "X1"
 		(at 121.612 87.725 0)
 		(layer "F.SilkS")
-		(uuid "f1e03574-7386-5e79-ad2c-9ead0bef52df")
+		(uuid "10c4813d-2646-51a8-87e7-0bd67d52eafd")
 		(effects (font (size 0.8 0.8) (thickness 0.150)))
 	)
 	(zone

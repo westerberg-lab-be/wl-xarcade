@@ -294,7 +294,7 @@ oe_default = "pull-down to GND"  # s7.1: 'OE should be tied to GND through a pul
 feeds = ["Task 10 reward sheet (the dose buffer)", "tests/test_fibre_budget.py: the gate leakage (R81)"]   # dose_out.cir was deleted with J6 (R77)
 
 [sn74lvc1g17]
-part = "SN74LVC1G17DBVR, Schmitt input buffers at 3.3 V"
+part = "SN74LVC1G17DBVT, Schmitt input buffers at 3.3 V (the small reel of the same part as DBVR: R142)"
 document = "TI SCES351Y"
 revised = "2025-10"
 retrieved = "2026-12-06"
@@ -393,15 +393,18 @@ feeds = ["fibre sheet: U21", "tests/test_stop_budget.py", "R132"]
 # ---------------------------------------------------------------------------
 
 [bat54s]
-part = "BAT54S-7-F"
-document = "Diodes Inc. DS11005 Rev. 35-2"
-revised = "2026"
-retrieved = "2026-12-06"
-url = "https://www.diodes.com/assets/Datasheets/ds11005.pdf"
-sha256 = "60fc13d1c6e1086759bfbb91871c1a4648db7464461d3904a539d5c52a668bfa"
-lcsc = "C571351 (extended)"
+part = "onsemi BAT54SLT1G (D10, the pair) and NSVBAT54LT1G (D12, the single diode); the parts since R142"
+document = "onsemi BAT54SLT1/D Rev. 18 (May 2021) and BAT54LT1/D Rev. 18 (November 2024): the same figures in both"
+revised = "2024-11"
+retrieved = "2026-12-27"
+url = "https://www.onsemi.com/pdf/datasheet/bat54slt1-d.pdf"
+sha256 = "89716f48ac51aebb186e5d32b1b1d32987a008329b9b6ae8fa289e78aa9d508f"
+url_single = "https://www.onsemi.com/pdf/datasheet/bat54lt1-d.pdf"
+sha256_single = "e6a0e43effeedbc792c16d7f784defb00dbb5a4f779675d12501895bf087f84b"
+# The first choice, Diodes BAT54S-7-F and BAT54-7-F (DS11005 Rev. 35-2, sha256 60fc13d1c6e1086759bfbb91871c1a4648db7464461d3904a539d5c52a668bfa),
+# had no stock at DigiKey on 2026-12-27. Allowed: every maximum below and both pin orders are the same there.
 vrrm_v = 30.0
-io_ma = 200.0                    # Maximum Ratings (BAT54 family, incl. single BAT54)
+io_ma = 200.0                    # Maximum Ratings, both parts
 ifrm_ma = 300.0
 vf_max_mv_0ma1 = 240.0
 vf_max_mv_1ma = 320.0
@@ -410,10 +413,10 @@ vf_max_mv_30ma = 500.0
 vf_max_mv_100ma = 800.0
 ir_max_ua_25v = 2.0
 ct_pf = 10.0                     # Electrical Characteristics, Total Capacitance, max, VR 1 V, 1 MHz (per diode)
-ir_typ_ua_25v_25c = 0.22         # Figure 2 Typical Reverse Characteristics, read at VR 25 V (typical)
-ir_typ_ua_25v_75c = 5.5          # Figure 2, TA 75 C, VR 25 V (typical)
-pins_sot23_bat54 = { A = 1, NC = 2, K = 3 }    # p.1 SOT23 (Standard) top-view drawings: BAT54 single, anode on pin 1, cathode on pin 3
-pins_sot23_bat54s = { A = 1, K = 2, COM = 3 }  # p.1: BAT54S series pair, lower anode on pin 1, upper cathode on pin 2, common on pin 3
+ir_typ_ua_25v_25c = 0.2          # Electrical Characteristics, typical: 0.2 for the single diode, 0.15 for the pair
+ir_typ_ua_25v_75c = 5.5          # from the Diodes sheet, Figure 2 (typical); nothing on this board uses it
+pins_sot23_bat54 = { A = 1, NC = 2, K = 3 }    # BAT54LT1/D p.1, case 318 style 8: anode 1, cathode 3
+pins_sot23_bat54s = { A = 1, K = 2, COM = 3 }  # BAT54SLT1/D p.1, case 318 style 11: anode 1, cathode 2, cathode/anode 3
 feeds = ["Task 11 sensors front ends (the lick; the witness BAT54S, D4, retired with J7, R77)"]
 
 [tlp291]
@@ -558,7 +561,7 @@ feeds = ["Task 11 pd_comp.cir"]
 note = "Screen photocurrent is UNVERIFIED (screen not chosen; illuminant A is not an LCD spectrum)"
 
 [opa376]
-part = "OPA376AIDBVR, transimpedance stage"
+part = "OPA376AIDCKR, transimpedance stage, SC70-5 (R143; the SOT-23-5 OPA376AIDBVR had no stock anywhere)"
 document = "TI SBOS406G"
 revised = "2015-12"
 retrieved = "2026-12-06"
@@ -584,11 +587,11 @@ cload_unity_max_pf = 250.0       # s7.3.3: "in a unity-gain configuration can di
 fig1_phase_deg = { 2 = -98.0, 5 = -114.0, 9 = -136.0 }   # Figure 1, open-loop phase read off the plot at 2, 5, 9 MHz (+-3 deg)
 excess_pole_mhz_fit = 22.0       # NOT a datasheet value: two coincident poles here reproduce fig1_phase_deg (pd_loop.cir, test_spice_pd.py)
 bypass_uf = 0.1                  # s10.1: "low-ESR, 0.1-uF ceramic bypass capacitors"; one from V+ to ground single-supply
-pins_dbv = { OUT = 1, VMINUS = 2, INP = 3, INN = 4, VPLUS = 5 }   # s5 Pin Configuration, DBV (= KiCad OPA376xxDBV)
+pins_dck = { INP = 1, VMINUS = 2, INN = 3, OUT = 4, VPLUS = 5 }   # s5 Pin Configuration, DCK (= KiCad OPA376xxDCK). Not the DBV's order: that is OUT 1, V- 2, +IN 3, -IN 4, V+ 5
 feeds = ["Task 11 pd_comp.cir", "Task 11 sensors"]
 
 [tlv3201]
-part = "TLV3201AIDBVR, comparator"
+part = "TLV3201AIDBVT, comparator (the small reel of the same part as DBVR: R142)"
 document = "TI SBOS561C"
 revised = "2024-05"
 retrieved = "2026-12-06"
@@ -773,22 +776,24 @@ r1max_ohm = 6.5
 ihold_a_40c = 0.12               # Thermal Derating Table
 feeds = ["Task 11 sensors (front-module +5V)"]
 
-[cdsod323_t08lc]
-part = "Bourns CDSOD323-T08LC, bidirectional TVS, SOD-323, mass-module line, J12 (ruling R42)"
-document = "Bourns CDSOD323-TxxLC TVS Diode Series data sheet"   # same document and hash as [cdsod323_t08l]
-revised = "REV. 04/25/23"
-retrieved = "2026-12-06"
-url = "https://www.bourns.com/docs/Product-Datasheets/CDSOD323-TxxLC.pdf"
-sha256 = "6d0c7007c5fa91b1e226652b743f35fd69b49e412e5deb11a49203fcb408ee30"
-vwm_v = 8.0                      # p.1 Electrical Characteristics, T08LC; note 2: both directions for C parts
+[cdsod323_t08c]
+part = "Bourns CDSOD323-T08C, bidirectional TVS, SOD-323: D8, D9, D13 to D16 (rulings R42, R46, R51, R75; the part since R142)"
+document = "Bourns CDSOD323-TxxC TVS Diode Array Series data sheet"
+revised = "REV. 04/23"
+retrieved = "2026-12-27"
+url = "https://www.bourns.com/docs/product-datasheets/cdsod323-txxc.pdf"
+sha256 = "bc389a5990c14e49301f868facfdcea6b0135907fbb2109372f256c8b2702248"
+vwm_v = 8.0                      # p.1 Electrical Characteristics, T08C; the C suffix is bidirectional
 vbr_min_v_1ma = 8.5
 vc_max_v_1a = 13.4               # Maximum Clamping Voltage @ IP = 1 A
-vc_typ_v_15a = 18.3              # Typical Clamping Voltage @ 8/20 us @ IPP 15 A
+vc_typ_v_17a = 18.5              # Typical Clamping Voltage @ 8/20 us @ IPP 17 A
 id_max_ua_vwm = 2.0
 esd_contact_min_kv = 8.0         # IEC 61000-4-2 contact, min
 ppp_w_8_20us = 350.0
-bidirectional = true             # note 1: suffix C = bidirectional
-cj_typ_pf = 1.0                  # Typical Capacitance @ 0 V, 1 MHz
+bidirectional = true
+cj_typ_pf = 3.0                  # Typical Capacitance @ 0 V, 1 MHz
+# The first choice, CDSOD323-T08LC (TxxLC data sheet, REV. 04/25/23, the hash under [cdsod323_t08l]), had no stock anywhere on
+# 2026-12-27. Allowed: the same VWM, VBR, VC at 1 A, leakage, power, package; 1 pF, and 18.3 V typical at 15 A.
 feeds = ["Task 11 scales (ch1 BNC), ch1_esd.cir", "Task 12 R46: FM_5V (M12 pin 3)"]   # the dose BNC (J6) and dose_out.cir retired by R77
 
 [cdsod323_t24lc]

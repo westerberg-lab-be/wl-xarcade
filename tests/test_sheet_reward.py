@@ -147,7 +147,7 @@ def test_no_path_from_the_mcu_to_the_gate_bypasses_the_buffer(nl, refs):
 
 def test_rwd_cmd_is_tapped_after_the_buffer_through_a_3v3_schmitt_to_pi_gpio22(nl, refs, pi):
     u = refs["RWD_BUF"]
-    assert nl.comps[u] == ("SN74LVC1G17DBVR", "74xGxx:74LVC1G17")
+    assert nl.comps[u] == ("SN74LVC1G17DBVT", "74xGxx:74LVC1G17")
     assert nl.net_of(u, LVC["A"]) == "DOSE_5V"
     assert nl.net_of(u, LVC["VCC"]) == "+3V3"              # 5 V-tolerant input, 3.3 V out
     assert nl.net_of(u, LVC["Y"]) == "RWD_CMD"
@@ -160,7 +160,7 @@ def test_witness_schmitt_reads_witness_in_on_3v3(nl, refs):
     """U6 stays: the fibre receiver's DATA and its 680 Ohm pull-up drive WITNESS_IN
     (test_sheet_fibre.py pins the net's exact membership)."""
     u = refs["WITNESS_BUF"]
-    assert nl.comps[u] == ("SN74LVC1G17DBVR", "74xGxx:74LVC1G17")
+    assert nl.comps[u] == ("SN74LVC1G17DBVT", "74xGxx:74LVC1G17")
     assert nl.net_of(u, LVC["A"]) == "WITNESS_IN"
     assert nl.net_of(u, LVC["VCC"]) == "+3V3"
     assert nl.net_of(u, LVC["GND"]) == "GND"
@@ -180,7 +180,7 @@ def test_witness_is_fanned_to_pi_gpio23_and_mcu_gpio19(nl, refs, mcu, pi):
 
 def test_barcode_pi_gpio17_to_buffer_to_100_ohm_to_bnc_and_to_mcu_gpio20(nl, refs, mcu, pi):
     u = refs["BARCODE_BUF"]
-    assert nl.comps[u] == ("SN74LVC1G17DBVR", "74xGxx:74LVC1G17")
+    assert nl.comps[u] == ("SN74LVC1G17DBVT", "74xGxx:74LVC1G17")
     assert nl.net_of(u, LVC["A"]) == "BARCODE"
     assert nl.net_of(u, LVC["VCC"]) == "+3V3"
     (rpd,) = resistor_to(nl, "BARCODE", "GND")

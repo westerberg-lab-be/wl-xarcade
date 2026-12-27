@@ -127,8 +127,8 @@
   ]
  ],
  "stamp": {
-  "code_sha256": "ef2bdb7f2be0c7544e6fd0c067bcf0064cd04b7995ce871b6f0f4658777b9394",
-  "placement_less_labels_and_notes_sha256": "f428be3093dcee1cd516d5350e2d10ad00ced449c7e2d421a0af4ae69dd8133d",
+  "code_sha256": "ed37637ba7c901f96426708df3e93269bba2f7b393be9cfaa322733ef8058827",
+  "placement_less_labels_and_notes_sha256": "5e8fcc9864244cee5c5b032a5d28b759eea49b9c4c245ad9b6c371a964614ed8",
   "rules_sha256": "368e8c2f409372e553ab5126b526e751b3855bfcb329f53f45511598bae0c55b"
  },
  "tracks": [
@@ -2550,216 +2550,280 @@
   },
   {
    "a": [
-    157.3975,
-    180.95
+    155.4225,
+    180.65
    ],
    "b": [
-    157.9475,
-    181.225
+    155.435,
+    182.25
    ],
    "hidden": false,
    "layer": "F.Cu",
    "net": "PD_INN",
-   "tag": "pd-inn",
+   "tag": "pd-corner",
    "trim": 0.0,
    "w": 0.25
   },
   {
    "a": [
-    157.9475,
-    181.225
+    155.435,
+    182.25
    ],
    "b": [
-    157.9475,
-    182.275
+    155.485,
+    183.9
    ],
    "hidden": false,
    "layer": "F.Cu",
    "net": "PD_INN",
-   "tag": "pd-inn",
+   "tag": "pd-corner",
    "trim": 0.0,
    "w": 0.25
   },
   {
    "a": [
-    157.9475,
-    182.275
+    155.435,
+    182.25
    ],
    "b": [
-    158.222,
-    182.7
+    153.75,
+    182.25
    ],
    "hidden": false,
    "layer": "F.Cu",
    "net": "PD_INN",
-   "tag": "pd-inn",
+   "tag": "pd-corner",
    "trim": 0.0,
    "w": 0.25
   },
   {
    "a": [
-    157.3975,
-    180.95
+    157.0975,
+    180.65
    ],
    "b": [
-    157.9725,
-    180.7
+    157.085,
+    182.25
    ],
    "hidden": false,
    "layer": "F.Cu",
-   "net": "PD_INN",
-   "tag": "pd-inn",
+   "net": "PD_TIA",
+   "tag": "pd-corner",
    "trim": 0.0,
    "w": 0.25
   },
   {
    "a": [
-    157.9725,
-    180.7
+    157.085,
+    182.25
    ],
    "b": [
-    158.9975,
-    179.675
+    157.035,
+    183.9
    ],
    "hidden": false,
    "layer": "F.Cu",
-   "net": "PD_INN",
-   "tag": "pd-inn",
+   "net": "PD_TIA",
+   "tag": "pd-corner",
    "trim": 0.0,
    "w": 0.25
   },
   {
    "a": [
-    158.9975,
-    179.675
+    157.0975,
+    180.65
    ],
    "b": [
-    159.397,
-    179.375
+    158.01,
+    180.65
    ],
    "hidden": false,
    "layer": "F.Cu",
-   "net": "PD_INN",
-   "tag": "pd-inn",
+   "net": "PD_TIA",
+   "tag": "pd-corner",
    "trim": 0.0,
    "w": 0.25
   },
   {
    "a": [
-    157.3975,
-    180.95
+    158.01,
+    180.65
    ],
    "b": [
-    156.772,
-    181.15
+    158.9,
+    179.76
    ],
    "hidden": false,
    "layer": "F.Cu",
-   "net": "PD_INN",
-   "tag": "pd-inn",
+   "net": "PD_TIA",
+   "tag": "pd-corner",
    "trim": 0.0,
    "w": 0.25
   },
   {
    "a": [
-    156.772,
-    181.15
+    158.9,
+    179.76
    ],
    "b": [
-    155.347,
-    182.575
+    158.9,
+    178.89
    ],
    "hidden": false,
    "layer": "F.Cu",
-   "net": "PD_INN",
-   "tag": "pd-inn",
+   "net": "PD_TIA",
+   "tag": "pd-corner",
    "trim": 0.0,
    "w": 0.25
   },
   {
    "a": [
-    155.347,
-    182.575
+    158.9,
+    178.89
    ],
    "b": [
-    154.897,
-    182.675
+    158.16,
+    178.15
    ],
    "hidden": false,
    "layer": "F.Cu",
-   "net": "PD_INN",
-   "tag": "pd-inn",
+   "net": "PD_TIA",
+   "tag": "pd-corner",
    "trim": 0.0,
    "w": 0.25
   },
   {
    "a": [
-    157.3975,
-    179.05
+    158.16,
+    178.15
    ],
    "b": [
-    158.3975,
-    178.3
+    155.3,
+    178.15
    ],
    "hidden": false,
    "layer": "F.Cu",
-   "net": "+3V3",
-   "tag": "fanout-U8.5@157.40,179.05",
+   "net": "PD_TIA",
+   "tag": "pd-corner",
    "trim": 0.0,
-   "w": 0.3
+   "w": 0.25
   },
   {
    "a": [
-    155.1225,
-    180.0
+    155.3,
+    178.15
    ],
    "b": [
-    153.8725,
-    180.0
+    154.373,
+    177.223
    ],
    "hidden": false,
    "layer": "F.Cu",
-   "net": "GND",
-   "tag": "gndvia-U8",
+   "net": "PD_TIA",
+   "tag": "pd-corner",
    "trim": 0.0,
-   "w": 0.3
+   "w": 0.25
   },
   {
    "a": [
-    155.1225,
-    180.95
+    154.373,
+    177.223
    ],
    "b": [
-    154.5225,
-    181.0
+    154.373,
+    176.8
+   ],
+   "hidden": false,
+   "layer": "F.Cu",
+   "net": "PD_TIA",
+   "tag": "pd-corner",
+   "trim": 0.0,
+   "w": 0.25
+  },
+  {
+   "a": [
+    155.4225,
+    179.35
+   ],
+   "b": [
+    154.7,
+    179.35
    ],
    "hidden": false,
    "layer": "F.Cu",
    "net": "PD_BIAS",
-   "tag": "pd-bias",
+   "tag": "pd-corner",
    "trim": 0.0,
    "w": 0.25
   },
   {
    "a": [
-    154.5225,
-    181.0
+    154.7,
+    179.35
    ],
    "b": [
-    154.0225,
-    181.5
+    154.25,
+    178.9
    ],
    "hidden": false,
    "layer": "F.Cu",
    "net": "PD_BIAS",
-   "tag": "pd-bias",
+   "tag": "pd-corner",
    "trim": 0.0,
    "w": 0.25
   },
   {
    "a": [
-    154.0225,
-    181.5
+    154.25,
+    178.9
+   ],
+   "b": [
+    153.95,
+    178.9
+   ],
+   "hidden": false,
+   "layer": "F.Cu",
+   "net": "PD_BIAS",
+   "tag": "pd-corner",
+   "trim": 0.0,
+   "w": 0.25
+  },
+  {
+   "a": [
+    153.95,
+    178.9
+   ],
+   "b": [
+    153.2369,
+    179.6131
+   ],
+   "hidden": false,
+   "layer": "B.Cu",
+   "net": "PD_BIAS",
+   "tag": "pd-corner",
+   "trim": 0.0,
+   "w": 0.25
+  },
+  {
+   "a": [
+    153.2369,
+    179.6131
+   ],
+   "b": [
+    153.2369,
+    185.15
+   ],
+   "hidden": false,
+   "layer": "B.Cu",
+   "net": "PD_BIAS",
+   "tag": "pd-corner",
+   "trim": 0.0,
+   "w": 0.25
+  },
+  {
+   "a": [
+    153.2369,
+    185.15
    ],
    "b": [
     157.6725,
@@ -2768,7 +2832,7 @@
    "hidden": false,
    "layer": "B.Cu",
    "net": "PD_BIAS",
-   "tag": "pd-bias",
+   "tag": "pd-corner",
    "trim": 0.0,
    "w": 0.25
   },
@@ -2784,7 +2848,7 @@
    "hidden": false,
    "layer": "F.Cu",
    "net": "PD_BIAS",
-   "tag": "pd-bias",
+   "tag": "pd-corner",
    "trim": 0.0,
    "w": 0.25
   },
@@ -2800,169 +2864,41 @@
    "hidden": false,
    "layer": "F.Cu",
    "net": "PD_BIAS",
-   "tag": "pd-bias",
+   "tag": "pd-corner",
    "trim": 0.0,
    "w": 0.25
   },
   {
    "a": [
-    155.1225,
-    179.05
+    157.0975,
+    179.35
    ],
    "b": [
-    154.497,
-    179.25
+    158.15,
+    179.35
    ],
    "hidden": false,
    "layer": "F.Cu",
-   "net": "PD_TIA",
-   "tag": "pd-tia",
+   "net": "+3V3",
+   "tag": "pd-corner",
    "trim": 0.0,
-   "w": 0.25
+   "w": 0.3
   },
   {
    "a": [
-    154.497,
-    179.25
+    155.4225,
+    180.0
    ],
    "b": [
-    153.197,
-    179.4
+    154.05,
+    179.7
    ],
    "hidden": false,
    "layer": "F.Cu",
-   "net": "PD_TIA",
-   "tag": "pd-tia",
+   "net": "GND",
+   "tag": "gndvia-U8",
    "trim": 0.0,
-   "w": 0.25
-  },
-  {
-   "a": [
-    153.197,
-    179.4
-   ],
-   "b": [
-    153.297,
-    182.9
-   ],
-   "hidden": false,
-   "layer": "F.Cu",
-   "net": "PD_TIA",
-   "tag": "pd-tia",
-   "trim": 0.0,
-   "w": 0.25
-  },
-  {
-   "a": [
-    153.297,
-    182.9
-   ],
-   "b": [
-    154.447,
-    184.05
-   ],
-   "hidden": false,
-   "layer": "F.Cu",
-   "net": "PD_TIA",
-   "tag": "pd-tia",
-   "trim": 0.0,
-   "w": 0.25
-  },
-  {
-   "a": [
-    154.447,
-    184.05
-   ],
-   "b": [
-    154.897,
-    184.225
-   ],
-   "hidden": false,
-   "layer": "F.Cu",
-   "net": "PD_TIA",
-   "tag": "pd-tia",
-   "trim": 0.0,
-   "w": 0.25
-  },
-  {
-   "a": [
-    155.1225,
-    179.05
-   ],
-   "b": [
-    155.7225,
-    179.15
-   ],
-   "hidden": false,
-   "layer": "F.Cu",
-   "net": "PD_TIA",
-   "tag": "pd-tia",
-   "trim": 0.0,
-   "w": 0.25
-  },
-  {
-   "a": [
-    155.7225,
-    179.15
-   ],
-   "b": [
-    156.3225,
-    179.75
-   ],
-   "hidden": false,
-   "layer": "F.Cu",
-   "net": "PD_TIA",
-   "tag": "pd-tia",
-   "trim": 0.0,
-   "w": 0.25
-  },
-  {
-   "a": [
-    156.3225,
-    179.75
-   ],
-   "b": [
-    159.4725,
-    181.95
-   ],
-   "hidden": false,
-   "layer": "B.Cu",
-   "net": "PD_TIA",
-   "tag": "pd-tia",
-   "trim": 0.0,
-   "w": 0.25
-  },
-  {
-   "a": [
-    159.4725,
-    181.95
-   ],
-   "b": [
-    159.4725,
-    181.4
-   ],
-   "hidden": false,
-   "layer": "F.Cu",
-   "net": "PD_TIA",
-   "tag": "pd-tia",
-   "trim": 0.0,
-   "w": 0.25
-  },
-  {
-   "a": [
-    159.4725,
-    181.4
-   ],
-   "b": [
-    159.397,
-    181.025
-   ],
-   "hidden": false,
-   "layer": "F.Cu",
-   "net": "PD_TIA",
-   "tag": "pd-tia",
-   "trim": 0.0,
-   "w": 0.25
+   "w": 0.3
   },
   {
    "a": [
@@ -9018,27 +8954,11 @@
   },
   {
    "at": [
-    158.3975,
-    178.3
-   ],
-   "net": "+3V3",
-   "tag": "fanout-U8.5@157.40,179.05"
-  },
-  {
-   "at": [
-    153.8725,
-    180.0
-   ],
-   "net": "GND",
-   "tag": "gndvia-U8"
-  },
-  {
-   "at": [
-    154.0225,
-    181.5
+    153.95,
+    178.9
    ],
    "net": "PD_BIAS",
-   "tag": "pd-bias"
+   "tag": "pd-corner"
   },
   {
    "at": [
@@ -9046,23 +8966,23 @@
     185.15
    ],
    "net": "PD_BIAS",
-   "tag": "pd-bias"
+   "tag": "pd-corner"
   },
   {
    "at": [
-    156.3225,
-    179.75
+    158.15,
+    179.35
    ],
-   "net": "PD_TIA",
-   "tag": "pd-tia"
+   "net": "+3V3",
+   "tag": "pd-corner"
   },
   {
    "at": [
-    159.4725,
-    181.95
+    154.05,
+    179.7
    ],
-   "net": "PD_TIA",
-   "tag": "pd-tia"
+   "net": "GND",
+   "tag": "gndvia-U8"
   },
   {
    "at": [

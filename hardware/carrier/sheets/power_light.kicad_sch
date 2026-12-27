@@ -1546,15 +1546,15 @@
 			(at 114.3 50.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "CL32B106KBJNNNE"
+		(property "MPN" "12105C106KAT4A"
 			(at 114.3 50.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "KYOCERA AVX"
 			(at 114.3 50.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "1210, 50 V X7R. Murata GRM32ER71H106KA12L is discontinued"
+		(property "BOM Comments" "1210, 50 V X7R, 10 %. Allowed: Samsung CL32B106KBJNNNE, TDK C3225X7R1H106K250AC"
 			(at 114.3 50.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1707,15 +1707,15 @@
 			(at 50.8 114.3 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "C0603C105K3RACTU"
 			(at 50.8 114.3 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "KEMET"
 			(at 50.8 114.3 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 25 V"
+		(property "BOM Comments" "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC"
 			(at 50.8 114.3 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1774,15 +1774,15 @@
 			(at 101.6 114.3 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "C0603C105K3RACTU"
 			(at 101.6 114.3 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "KEMET"
 			(at 101.6 114.3 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 25 V"
+		(property "BOM Comments" "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC"
 			(at 101.6 114.3 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1841,7 +1841,7 @@
 			(at 38.1 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "RC0603FR-07100RL"
+		(property "MPN" "RC0603FR-10100RL"
 			(at 38.1 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1849,7 +1849,7 @@
 			(at 38.1 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-07100RL"
 			(at 38.1 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -1983,7 +1983,7 @@
 			(at 68.58 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" ""
+		(property "BOM Comments" "Alpha & Omega only: others sell copies under this number"
 			(at 68.58 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2053,7 +2053,7 @@
 			(at 88.9 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "RC0603FR-07100RL"
+		(property "MPN" "RC0603FR-10100RL"
 			(at 88.9 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2061,7 +2061,7 @@
 			(at 88.9 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-07100RL"
 			(at 88.9 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2195,7 +2195,7 @@
 			(at 119.38 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" ""
+		(property "BOM Comments" "Alpha & Omega only: others sell copies under this number"
 			(at 119.38 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2265,7 +2265,7 @@
 			(at 139.7 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "RC0603FR-07100RL"
+		(property "MPN" "RC0603FR-10100RL"
 			(at 139.7 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2273,7 +2273,7 @@
 			(at 139.7 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 1 %"
+		(property "BOM Comments" "0603, 1 %. Allowed: the same on another reel, RC0603FR-07100RL"
 			(at 139.7 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -2407,7 +2407,7 @@
 			(at 170.18 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" ""
+		(property "BOM Comments" "Alpha & Omega only: others sell copies under this number"
 			(at 170.18 177.8 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)

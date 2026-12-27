@@ -37,7 +37,7 @@ ch1, THE MASS MODULE: TI ADS131M02IPWR (SBAS853A), TSSOP-20 (ads131m02.pins_tsso
     ap2112k_3v3.vout_tol_pct; design.ch1_protect_min_v, ch1_pin_window_max_v). The BNC's TVS
     (below) narrows the top: VWM 8 V, VBR 8.5 V min, rated for 8/20 us pulses only, so a
     source held above 8 V would hold it in breakdown. The sustained window is -7.97 V to
-    +8 V (design.ch1_protect_max_v = cdsod323_t08lc.vwm_v; its -8 V lies just outside the
+    +8 V (design.ch1_protect_max_v = cdsod323_t08c.vwm_v; its -8 V lies just outside the
     pin's -7.97 V). A 24 V source is outside it: NOT a protected case. The intended source is wl-xreward's mass
     module: battery-powered (its plan, docs/superpowers/plans/2026-09-19-wl-juicer-mass-
     module.md, line 5), -5.0 to +5.0 V at its BNC (Task M7 step 1), with its own series
@@ -47,16 +47,16 @@ ch1, THE MASS MODULE: TI ADS131M02IPWR (SBAS853A), TSSOP-20 (ads131m02.pins_tsso
     AIN1P-to-AVDD diode through ~1.05 V behind ~18.4 kOhm: about 0.45 V and 33 uA, 1/300 of
     SBAS853A s6.1's +-10 mA continuous input current (ads131m02.input_current_abs_max_ma).
     Low risk on that current; not a rated condition (the pin is above AVDD + 0.3 V).
-  - The TVS's leakage (<= 2 uA at 8 V, cdsod323_t08lc.id_max_ua_vwm) shunts the BNC, upstream
+  - The TVS's leakage (<= 2 uA at 8 V, cdsod323_t08c.id_max_ua_vwm) shunts the BNC, upstream
     of the divider: the ratio, measured from a stiff source, never sees it. In use the error
     is I_leak x the module's source resistance: <= 0.2 mV at 100 Ohm (part-selection s16.4).
-  - ESD on the panel BNC (R42): Bourns CDSOD323-T08LC, bidirectional, centre to shell
-    ([cdsod323_t08lc]): VWM 8 V, so off across the module's +-5 V; IEC 61000-4-2 contact
+  - ESD on the panel BNC (R42): Bourns CDSOD323-T08C, bidirectional, centre to shell
+    ([cdsod323_t08c]): VWM 8 V, so off across the module's +-5 V; IEC 61000-4-2 contact
     +-8 kV (min). The divider alone does not survive a contact discharge: in
     hardware/spice/ch1_esd.cir at 8 kV without the TVS the pin goes to +4.2 V with 85 mA in
     the AVDD diode, or to -96 V, and the 82.5k sees 7.8 kV. With it the BNC is held to
-    +-21.5 V, the pins stay within +-0.24 V (the 2 x 1k / 10 nF filter integrates the
-    short clamp interval) and the 82.5k sees 21 V (tests/test_spice_ch1_esd.py).
+    +-20.8 V, the pins stay within +-0.23 V (the 2 x 1k / 10 nF filter integrates the
+    short clamp interval) and the 82.5k sees 20.3 V (tests/test_spice_ch1_esd.py).
   - Antialiasing: SBAS853A s9.1.2 ("an analog low-pass filter is required"), Figure 9-1:
     MASS_DIV -> 1 kOhm -> AIN1P, GND -> 1 kOhm -> AIN1N, 10 nF C0G across them
     (ads131m02.aaf_r_ohm, aaf_c_nf; s11.1: C0G on the analog inputs). Not in part-selection
@@ -105,7 +105,7 @@ FP_R = "Resistor_SMD:R_0603_1608Metric"
 FP_C = "Capacitor_SMD:C_0603_1608Metric"
 FP_M02 = "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
 FP_OSC = "wl-xarcade:TI_DLE0004A_VSON-4_2.5x3.2mm"   # SNAS843D land pattern (Task 13, K4)
-FP_SOD323 = "Diode_SMD:D_SOD-323"              # Bourns CDSOD323-T08LC
+FP_SOD323 = "Diode_SMD:D_SOD-323"              # Bourns CDSOD323-T08C
 FP_SMA = "Connector_Coaxial:SMA_Wurth_60312002114503_Vertical"   # ruling R76
 
 Y_M02 = 101.6
@@ -161,7 +161,7 @@ def build() -> tuple[Sheet, dict]:
                       25.4, Y_M02, FP_SMA)
     s.wire(j, 25.4, Y_M02, pins, {"1": "MASS_BNC", "2": "GND"})   # 2 = shell
     refs["MASS_BNC"] = j
-    refs["MASS_TVS"] = s.two_pin("Device", "D_TVS", "D", "CDSOD323-T08LC", 33.02, Y_M02 + 25.4,
+    refs["MASS_TVS"] = s.two_pin("Device", "D_TVS", "D", "CDSOD323-T08C", 33.02, Y_M02 + 25.4,
                                  "MASS_BNC", "GND", FP_SOD323)
     refs["MASS_SER"] = r(s, D["ch1_series_ohm"], 45.72, Y_M02, "MASS_BNC", "MASS_R", " 0.1%")
     refs["MASS_TOP"] = r(s, D["ch1_divider_top_kohm"] * 1e3, 58.42, Y_M02, "MASS_R",
@@ -184,7 +184,7 @@ def build() -> tuple[Sheet, dict]:
         "ADS131M02 (ch1, mass): DRDY -> MCU GPIO21 + Pi GPIO25. SYNC/RESET 10k to GND (R33). CLKIN from CDC6C 8.192 MHz.",
         "ch1: BNC -> 100R -> 82.5k / 22.1k (0.1 %, ratio ~4.98, measured per board) -> 1k/1k + 10nF C0G -> AIN1. NO clamp at the ADC (s4.1).",
         "ch1 sustained: -7.97 V (SBAS853A s6.1 pin window / 4.98) .. +8 V (the TVS's VWM) at the BNC; outside that is out of scope (R42).",
-        "ch1 BNC: CDSOD323-T08LC bidirectional TVS to the shell (VWM 8 V): +-8 kV contact keeps the pins within +-0.24 V.",
+        "ch1 BNC: CDSOD323-T08C bidirectional TVS to the shell (VWM 8 V): +-8 kV contact keeps the pins within +-0.24 V.",
         "ADS131M02: AVDD, DVDD 1 uF each; CAP 220 nF; ch0 inputs to AGND; pins 7-10 NC.",
         "The load cell (J13) and its ADS1220 (U14) left the board in revision 2 (R123). Layout: MISO <= 10 ns; clock trace short.",
     ], X_NOTE, Y_NOTE)

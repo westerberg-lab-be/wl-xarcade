@@ -3471,15 +3471,15 @@
 			(at 50.8 63.5 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "CL32B106KBJNNNE"
+		(property "MPN" "12105C106KAT4A"
 			(at 50.8 63.5 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "KYOCERA AVX"
 			(at 50.8 63.5 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "1210, 50 V X7R. Murata GRM32ER71H106KA12L is discontinued"
+		(property "BOM Comments" "1210, 50 V X7R, 10 %. Allowed: Samsung CL32B106KBJNNNE, TDK C3225X7R1H106K250AC"
 			(at 50.8 63.5 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3538,15 +3538,15 @@
 			(at 106.68 63.5 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "CL32B106KBJNNNE"
+		(property "MPN" "12105C106KAT4A"
 			(at 106.68 63.5 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "KYOCERA AVX"
 			(at 106.68 63.5 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "1210, 50 V X7R. Murata GRM32ER71H106KA12L is discontinued"
+		(property "BOM Comments" "1210, 50 V X7R, 10 %. Allowed: Samsung CL32B106KBJNNNE, TDK C3225X7R1H106K250AC"
 			(at 106.68 63.5 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3672,15 +3672,15 @@
 			(at 40.64 114.3 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "CL32B106KBJNNNE"
+		(property "MPN" "12105C106KAT4A"
 			(at 40.64 114.3 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "KYOCERA AVX"
 			(at 40.64 114.3 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "1210, 50 V X7R. Murata GRM32ER71H106KA12L is discontinued"
+		(property "BOM Comments" "1210, 50 V X7R, 10 %. Allowed: Samsung CL32B106KBJNNNE, TDK C3225X7R1H106K250AC"
 			(at 40.64 114.3 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3739,15 +3739,15 @@
 			(at 55.88 114.3 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 55.88 114.3 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 55.88 114.3 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 55.88 114.3 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -3923,7 +3923,7 @@
 			(at 76.2 165.1 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" ""
+		(property "BOM Comments" "Alpha & Omega only: others sell copies under this number"
 			(at 76.2 165.1 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4102,15 +4102,15 @@
 			(at 76.2 208.28 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 76.2 208.28 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 76.2 208.28 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 76.2 208.28 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4345,15 +4345,15 @@
 			(at 76.2 309.88 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 76.2 309.88 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 76.2 309.88 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 76.2 309.88 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -4727,15 +4727,15 @@
 			(at 287.02 317.5 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 287.02 317.5 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 287.02 317.5 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 287.02 317.5 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5231,7 +5231,7 @@
 			(at 301.752 375.92 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Value" "CDSOD323-T08LC"
+		(property "Value" "CDSOD323-T08C"
 			(at 301.752 378.46000000000004 0)
 			(effects (font (size 1.27 1.27)))
 		)
@@ -5243,7 +5243,7 @@
 			(at 299.72 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "CDSOD323-T08LC"
+		(property "MPN" "CDSOD323-T08C"
 			(at 299.72 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5251,7 +5251,7 @@
 			(at 299.72 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "bidirectional"
+		(property "BOM Comments" "bidirectional: the C at the end. Allowed: CDSOD323-T08LC. Never the T08 or T08L, which conduct one way"
 			(at 299.72 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5377,15 +5377,15 @@
 			(at 360.68 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "C0603C105K3RACTU"
 			(at 360.68 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "KEMET"
 			(at 360.68 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 25 V"
+		(property "BOM Comments" "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC"
 			(at 360.68 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5444,15 +5444,15 @@
 			(at 375.92 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "C0603C105K3RACTU"
 			(at 375.92 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "KEMET"
 			(at 375.92 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 25 V"
+		(property "BOM Comments" "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC"
 			(at 375.92 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5511,15 +5511,15 @@
 			(at 391.16 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "C0603C105K3RACTU"
 			(at 391.16 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "KEMET"
 			(at 391.16 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 25 V"
+		(property "BOM Comments" "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, TDK CGA3E1X7R1E105K080AC"
 			(at 391.16 375.92 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -5712,15 +5712,15 @@
 			(at 304.8 154.94 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 304.8 154.94 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 304.8 154.94 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 304.8 154.94 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -6007,7 +6007,7 @@
 			(at 325.12 205.74 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" ""
+		(property "BOM Comments" "Alpha & Omega only: others sell copies under this number"
 			(at 325.12 205.74 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -6211,15 +6211,15 @@
 			(at 228.6 205.74 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 228.6 205.74 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 228.6 205.74 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 228.6 205.74 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -6266,7 +6266,7 @@
 			(at 78.232 381.0 0)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Value" "SN74LVC1G17DBVR"
+		(property "Value" "SN74LVC1G17DBVT"
 			(at 78.232 383.54 0)
 			(effects (font (size 1.27 1.27)))
 		)
@@ -6278,7 +6278,7 @@
 			(at 76.2 381.0 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "SN74LVC1G17DBVR"
+		(property "MPN" "SN74LVC1G17DBVT"
 			(at 76.2 381.0 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -6286,7 +6286,7 @@
 			(at 76.2 381.0 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "TI only: DigiKey also lists a UMW part under this number"
+		(property "BOM Comments" "TI only: others sell copies under this number. Allowed: TI's SN74LVC1G17DBVR, the same on a large reel"
 			(at 76.2 381.0 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
@@ -6372,15 +6372,15 @@
 			(at 111.76 381.0 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 111.76 381.0 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 111.76 381.0 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "BOM Comments" "0603, 50 V"
+		(property "BOM Comments" "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"
 			(at 111.76 381.0 0)
 			(effects (font (size 1.27 1.27)) (hide yes))
 		)

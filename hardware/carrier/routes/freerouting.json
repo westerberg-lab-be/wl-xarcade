@@ -1,4 +1,20 @@
 {
+ "carried": [
+  {
+   "footprints": [
+    "C10",
+    "R39",
+    "R40",
+    "U8"
+   ],
+   "from": {
+    "placement_less_labels_and_notes_sha256": "f428be3093dcee1cd516d5350e2d10ad00ced449c7e2d421a0af4ae69dd8133d",
+    "rules_sha256": "368e8c2f409372e553ab5126b526e751b3855bfcb329f53f45511598bae0c55b",
+    "special_sha256": "f151356447a0380b49c789ae332795eff06ac92a18510da1276f7b02f6a79645"
+   },
+   "why": "R143: U8 is the SC70-5 OPA376AIDCKR; its corner (R39, R40, C10) is laid by hand and nothing else moves"
+  }
+ ],
  "dsn_sha256": "c7368966e1d25234b3cc994fb08f604d22775fafa7211aef5861412cd713f45c",
  "finished": [
   {
@@ -68,9 +84,9 @@
   "sha256": "533ea417e4baa773d98cf9009bd632b616883c50398a9abfbeeace6a74f03383"
  },
  "stamp": {
-  "placement_less_labels_and_notes_sha256": "f428be3093dcee1cd516d5350e2d10ad00ced449c7e2d421a0af4ae69dd8133d",
+  "placement_less_labels_and_notes_sha256": "5e8fcc9864244cee5c5b032a5d28b759eea49b9c4c245ad9b6c371a964614ed8",
   "rules_sha256": "368e8c2f409372e553ab5126b526e751b3855bfcb329f53f45511598bae0c55b",
-  "special_sha256": "f151356447a0380b49c789ae332795eff06ac92a18510da1276f7b02f6a79645"
+  "special_sha256": "3d0b108b610754e36af8fefbdcf9de12802bf5af0e486b3688268245b813cce4"
  },
  "stitch": [
   [

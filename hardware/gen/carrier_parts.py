@@ -8,7 +8,9 @@ symbol properties"). A part with no row fails the generator: nothing reaches the
 without a buying decision.
 
 Every MPN was looked up in the DigiKey Product Information API v4 on 2026-12-07 and was an
-exact match there, with the status given; the parts of board revision 2 on 2026-12-25.
+exact match there, with the status given; the parts of board revision 2 on 2026-12-25. On 2026-12-27
+fifteen of them had no stock, or next to none: rulings R142 and R143 name the ones that replace them, and each
+BOM comment the parts PCBWay may fit instead.
 hardware/carrier/procurement-check.md records the lookup row by row. An MPN of "" is copper
 only (test pads); on any other part it would be a line with no orderable part, and
 procurement-check.md would list it as a blocker. Since ruling R56 there is none.
@@ -29,33 +31,42 @@ U1_ORIENTATION = (
 # (lib:symbol, value): (MPN, Manufacturer, BOM comment)
 PARTS: dict[tuple[str, str], tuple[str, str, str]] = {
     # -- capacitors -----------------------------------------------------------------------
-    ("Device:C", "10uF 50V X7R"): ("CL32B106KBJNNNE", "Samsung Electro-Mechanics",
-                                   "1210, 50 V X7R. Murata GRM32ER71H106KA12L is discontinued"),
-    ("Device:C", "1uF X7R"): ("CL10B105KA8NNNC", "Samsung Electro-Mechanics", "0603, 25 V"),
-    ("Device:C", "100nF X7R"): ("CL10B104KB8NNNC", "Samsung Electro-Mechanics", "0603, 50 V"),
+    ("Device:C", "10uF 50V X7R"): ("12105C106KAT4A", "KYOCERA AVX",
+                                   "1210, 50 V X7R, 10 %. Allowed: Samsung CL32B106KBJNNNE, TDK C3225X7R1H106K250AC"),
+    ("Device:C", "1uF X7R"): ("C0603C105K3RACTU", "KEMET", "0603, 25 V X7R, 10 %. Allowed: Samsung CL10B105KA8NNNC, "
+                              "TDK CGA3E1X7R1E105K080AC"),
+    ("Device:C", "100nF X7R"): ("CC0603KRX7R9BB104", "YAGEO", "0603, 50 V X7R, 10 %. Allowed: Samsung CL10B104KB8NNNC"),
     ("Device:C", "4.7uF 25V X7R"): ("CL21B475KAFNNNE", "Samsung Electro-Mechanics",
                                     "0805, 25 V: the stop light's bulk. Do not fit 10 uF: USB allows "
                                     "10 uF in all on J14's 5 V (ruling R125)"),
     ("Device:C", "220nF X7R"): ("CL10B224KO8NNNC", "Samsung Electro-Mechanics", "0603, 16 V"),
     ("Device:C", "22pF C0G 1%"): ("CC0603FRNPO9BN220", "YAGEO",
                                   "TIA Cf: C0G and 1 % are the design, do not substitute X7R"),
-    ("Device:C", "10nF C0G"): ("GRM1885C1H103JA01D", "Murata Electronics", "0603 C0G, 50 V"),
+    ("Device:C", "10nF C0G"): ("CC0603JRNPO9BN103", "YAGEO", "0603 C0G, 50 V, 5 %. Never X7R. Allowed: Murata GRM1885C1H103JA01D, "
+                               "TDK C1608C0G1H103J080AA"),
     # -- resistors ------------------------------------------------------------------------
     **{("Device:R", v): (YAGEO_RC.format(code), "YAGEO", "0603, 1 %")
-       for v, code in [("15", "15R"), ("33", "33R"), ("100", "100R"), ("330", "330R"), ("1k", "1K"), ("3.3k", "3K3"),
+       for v, code in [("15", "15R"), ("330", "330R"), ("1k", "1K"), ("3.3k", "3K3"),
                        ("4.7k", "4K7"), ("5.1k", "5K1"), ("7.5k", "7K5"), ("1.8k", "1K8"), ("8.2k", "8K2"),
                        ("10k", "10K"), ("22k", "22K"), ("47k", "47K"), ("68k", "68K"),
-                       ("100k", "100K"), ("200k", "200K"), ("220k", "220K")]},
+                       ("200k", "200K"), ("220k", "220K")]},
+    # The same resistors on a 10 or 13 inch reel, for the 7 inch reel's had no stock (R142): the YAGEO RC data sheet's
+    # field (5), "07", "10" or "13", is the reel and nothing else.
+    **{("Device:R", v): (mpn, "YAGEO", f"0603, 1 %. Allowed: the same on another reel, {YAGEO_RC.format(code)}")
+       for v, code, mpn in [("33", "33R", "RC0603FR-1033RL"), ("100", "100R", "RC0603FR-10100RL"),
+                            ("100k", "100K", "RC0603FR-13100KL")]},
     # The witness receiver's pull-up (contract s2.2, part-selection s17.3): its Value carries the
     # contract's 1 %, as the plan names it. The same 1 % RC0603 as every plain value above.
     # The status receiver's pull-up to U19's own 3.45 V (ruling R124).
     ("Device:R", "1.5k 1%"): ("RC0603FR-071K5L", "YAGEO", "0603, 1 %"),
     ("Device:R", "680 1%"): ("RC0603FR-07680RL", "YAGEO", "0603, 1 %"),
-    ("Device:R", "100 0.1%"): ("RT0603BRD07100RL", "YAGEO", "0603 thin film, 0.1 %"),
+    ("Device:R", "100 0.1%"): ("TNPW0603100RBEEA", "Vishay Dale", "0603 thin film, 0.1 %, 25 ppm/K. Allowed: YAGEO "
+                                "RT0603BRD07100RL, Panasonic ERA-3AEB101V"),
     ("Device:R", "10k 0.1%"): ("RT0603BRB0710KL", "YAGEO",
                            "0603 thin film, 0.1 %, 10 ppm/K: the witness pull-up (ruling R71). "
                            "Do not substitute a 1 % part"),
-    ("Device:R", "82.5k 0.1%"): ("RT0603BRD0782K5L", "YAGEO", "0603 thin film, 0.1 %"),
+    ("Device:R", "82.5k 0.1%"): ("TNPW060382K5BEEA", "Vishay Dale", "0603 thin film, 0.1 %, 25 ppm/K. Allowed: YAGEO "
+                                  "RT0603BRD0782K5L, Panasonic ERA-3AEB8252V"),
     ("Device:R", "22.1k 0.1%"): ("RT0603BRD0722K1L", "YAGEO", "0603 thin film, 0.1 %"),
     ("Device:R", "1k 1% 1W"): ("RC2512FK-071KL", "YAGEO",
                                "2512, 1 W: the camera LED's series resistor dissipates 0.53 W"),
@@ -66,17 +77,21 @@ PARTS: dict[tuple[str, str], tuple[str, str, str]] = {
                                              "photodiode threshold trimmer"),
     # -- diodes, fuses, FETs --------------------------------------------------------------
     ("Device:D_Schottky", "MBRS140T3G"): ("MBRS140T3G", "onsemi", ""),
-    ("Device:D_TVS", "CDSOD323-T08LC"): ("CDSOD323-T08LC", "Bourns Inc.", "bidirectional"),
+    ("Device:D_TVS", "CDSOD323-T08C"): ("CDSOD323-T08C", "Bourns Inc.", "bidirectional: the C at the end. Allowed: "
+                                       "CDSOD323-T08LC. Never the T08 or T08L, which conduct one way"),
     ("Device:D_TVS", "CDSOD323-T24LC"): ("CDSOD323-T24LC", "Bourns Inc.", "bidirectional"),
     ("Device:D_TVS", "ESD321DYAR"): ("ESD321DYAR", "Texas Instruments",
                                      "polarised: pin 1 (the ID band) is GND, footprint pad 1"),
-    ("Diode:BAT54S", "BAT54S-7-F"): ("BAT54S-7-F", "Diodes Incorporated", ""),
-    ("Diode:BAT54W", "BAT54-7-F"): ("BAT54-7-F", "Diodes Incorporated",
-                                    "single BAT54 in SOT-23 (symbol is a stand-in, review K5)"),
+    ("Diode:BAT54S", "BAT54SLT1G"): ("BAT54SLT1G", "onsemi", "the series pair: 1 anode, 2 cathode, 3 common. Allowed: "
+                                     "Diodes BAT54S-7-F. Never the BAT54A or BAT54C"),
+    ("Diode:BAT54W", "NSVBAT54LT1G"): ("NSVBAT54LT1G", "onsemi",
+                                       "single BAT54 in SOT-23: 1 anode, 3 cathode (symbol is a stand-in, review K5). "
+                                       "Allowed: onsemi BAT54LT1G, Diodes BAT54-7-F"),
     ("Device:Polyfuse", "MF-MSMF050/24X"): ("MF-MSMF050/24X-2", "Bourns Inc.", ""),
     ("Device:Polyfuse", "MF-MSMF014"): ("MF-MSMF014-2", "Bourns Inc.",
                                         "DigiKey status Not For New Designs (2026-12-07)"),
-    ("wl-xarcade:AO3400A", "AO3400A"): ("AO3400A", "Alpha & Omega Semiconductor", ""),
+    ("wl-xarcade:AO3400A", "AO3400A"): ("AO3400A", "Alpha & Omega Semiconductor",
+                                        "Alpha & Omega only: others sell copies under this number"),
     # -- ICs ------------------------------------------------------------------------------
     ("wl-xarcade:PGA2350", "PGA2350"): (
         "PIM722", "Pimoroni",
@@ -107,15 +122,18 @@ PARTS: dict[tuple[str, str], tuple[str, str, str]] = {
     ("Regulator_Linear:AP2112K-3.3", "AP2112K-3.3TRG1"): ("AP2112K-3.3TRG1",
                                                           "Diodes Incorporated", ""),
     ("74xGxx:74AHCT1G126", "SN74AHCT1G126DBVR"): ("SN74AHCT1G126DBVR", "Texas Instruments", ""),
-    ("74xGxx:74LVC1G17", "SN74LVC1G17DBVR"): ("SN74LVC1G17DBVR", "Texas Instruments",
-                                              "TI only: DigiKey also lists a UMW part under "
-                                              "this number"),
+    ("74xGxx:74LVC1G17", "SN74LVC1G17DBVT"): ("SN74LVC1G17DBVT", "Texas Instruments",
+                                              "TI only: others sell copies under this number. Allowed: TI's "
+                                              "SN74LVC1G17DBVR, the same on a large reel"),
     ("74xGxx:74LVC1G97", "SN74LVC1G97DBVR"): ("SN74LVC1G97DBVR", "Texas Instruments",
                                               "the stop light's gate (ruling R132). Never the 1G57, 1G58 or "
                                               "1G98: same package and pins, and with a 1G98 the stop light is "
                                               "lit at rest"),
-    ("Amplifier_Operational:OPA376xxDBV", "OPA376AIDBVR"): ("OPA376AIDBVR", "Texas Instruments", ""),
-    ("wl-xarcade:TLV3201", "TLV3201AIDBVR"): ("TLV3201AIDBVR", "Texas Instruments", ""),
+    ("Amplifier_Operational:OPA376xxDCK", "OPA376AIDCKR"): (
+        "OPA376AIDCKR", "Texas Instruments",
+        "SC70-5 (DCK), ruling R143. Never the SOT-23-5 (OPA376AIDBV): another footprint and another pin order"),
+    ("wl-xarcade:TLV3201", "TLV3201AIDBVT"): ("TLV3201AIDBVT", "Texas Instruments",
+                                              "Allowed: TI's TLV3201AIDBVR, the same on a large reel"),
     ("Isolator:TLP291", "TLP291(GB-TP,SE"): ("TLP291(GB-TP,SE", "Toshiba",
                                              "rank GB required, marked GB (Toshiba TLP291(SE "
                                              "Rev.3.0 p.3: procurement-check.md B1)"),

@@ -232,13 +232,13 @@ CLAMPS = {   # clamp: (its signal pad, the connector, that connector's pin)
     "D5": ("2", "J8", "1"),      # ESD321, BARCODE_BNC
     "D6": ("2", "J9", "2"),      # ESD321, PD_K
     "D7": ("2", "J9", "3"),      # ESD321, PD_BIAS
-    "D8": ("1", "J10", "5"),     # T08LC, LICK_RAW
-    "D9": ("1", "J10", "3"),     # T08LC, FM_5V
+    "D8": ("1", "J10", "5"),     # T08C, LICK_RAW
+    "D9": ("1", "J10", "3"),     # T08C, FM_5V
     "D10": ("3", "J10", "5"),    # BAT54S on LICK_IN, behind the 1 kOhm
     "D11": ("1", "J11", "1"),    # T24LC across the camera pair
-    "D13": ("1", "J12", "1"),    # T08LC, MASS_BNC
-    "D14": ("1", "J2", "A9"),    # T08LC, VBUS_HOST (ruling R75)
-    "D15": ("1", "J10", "4"),    # T08LC, LICK_MOD (revision 2)
+    "D13": ("1", "J12", "1"),    # T08C, MASS_BNC
+    "D14": ("1", "J2", "A9"),    # T08C, VBUS_HOST (ruling R75)
+    "D15": ("1", "J10", "4"),    # T08C, LICK_MOD (revision 2)
     FIB["USB_STAT_TVS"]: ("1", FIB["JUSB_STAT"], "A9"),    # D16, USB_STAT_VBUS (revision 2)
     "U2": ("3", "J2", "A6"),     # TPD2E2U06, USB_DP
     # the status USB-C's TPD2E2U06 (R79), on USB_STAT_DP

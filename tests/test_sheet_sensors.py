@@ -30,7 +30,7 @@ SHEET = "sensors.kicad_sch"
 SENSOR_NETS = {"PD_COMP", "LICK", "CAM_FRAME"}
 LVC = {k: str(v) for k, v in P["sn74lvc1g17"]["pins_dbv"].items()}
 CMP = {k: str(v) for k, v in P["tlv3201"]["pins_dbv"].items()}
-OPA = {k: str(v) for k, v in P["opa376"]["pins_dbv"].items()}
+OPA = {k: str(v) for k, v in P["opa376"]["pins_dck"].items()}
 TLP = {k: str(v) for k, v in P["tlp291"]["pins"].items()}
 B54 = {k: str(v) for k, v in P["bat54s"]["pins_sot23_bat54"].items()}
 B54S = {k: str(v) for k, v in P["bat54s"]["pins_sot23_bat54s"].items()}
@@ -109,15 +109,15 @@ def test_front_module_connector_carries_only_its_allocated_nets(nl, refs):
 def test_the_lick_flicker_is_dark_by_itself_and_clamped_at_the_connector(nl, refs):
     """R129: a square wave for a lick sensor whose receiver hears only 38 kHz. Until firmware
     drives GPIO23 the pad is an input, and 100 kOhm to GND keeps the line LOW: the pad's and
-    the clamp's leakage lift it by 0.3 V at most, under any logic input's LOW. The clamp is a T08LC and not an ESD321, for
+    the clamp's leakage lift it by 0.3 V at most, under any logic input's LOW. The clamp is a T08C and not an ESD321, for
     R51's reason: the line shares the cable with FM_5V and must take 5 V."""
     pd, tvs = refs["LICK_MOD_PD"], refs["LICK_MOD_TVS"]
     assert value_si(nl.comps[pd][0]) == D["lick_mod_pulldown_kohm"] * 1e3 == 100e3
     assert {nl.net_of(pd, "1"), nl.net_of(pd, "2")} == {"LICK_MOD", "GND"}
-    assert nl.comps[tvs] == ("CDSOD323-T08LC", "Device:D_TVS")
+    assert nl.comps[tvs] == ("CDSOD323-T08C", "Device:D_TVS")
     assert {nl.net_of(tvs, "1"), nl.net_of(tvs, "2")} == {"LICK_MOD", "GND"}
-    assert P["cdsod323_t08lc"]["vwm_v"] > D["vbus_max_v"]
-    leak = (P["rp2350"]["iin_max_ua"] + P["cdsod323_t08lc"]["id_max_ua_vwm"]) * 1e-6
+    assert P["cdsod323_t08c"]["vwm_v"] > D["vbus_max_v"]
+    leak = (P["rp2350"]["iin_max_ua"] + P["cdsod323_t08c"]["id_max_ua_vwm"]) * 1e-6
     assert leak * D["lick_mod_pulldown_kohm"] * 1e3 <= P["rp2350"]["vil_max_v"] / 2
     # Driven, 100 kOhm behind 330 Ohm costs 0.3 % of the level.
     assert P["rp2350"]["voh_min_v"] * 100e3 / (100e3 + D["lick_mod_series_ohm"]) >= 2.6
@@ -207,12 +207,13 @@ def test_front_module_connector_footprint_is_the_wire_to_board_header(refs):
 
 def test_tia_is_the_opa376_on_3v3(nl, refs):
     u = refs["TIA"]
-    assert nl.comps[u] == ("OPA376AIDBVR", "Amplifier_Operational:OPA376xxDBV")
+    assert nl.comps[u] == ("OPA376AIDCKR", "Amplifier_Operational:OPA376xxDCK")
     assert nl.net_of(u, OPA["VPLUS"]) == "+3V3"
     assert nl.net_of(u, OPA["VMINUS"]) == "GND"
     assert nl.net_of(u, OPA["INN"]) == "PD_INN"          # PD_K (the cathode) through 1 kOhm
     assert nl.net_of(u, OPA["INP"]) == "PD_BIAS"         # the photodiode anode, biased
     assert nl.net_of(u, OPA["OUT"]) == "PD_TIA"
+    assert g.build()[0].sch.footprints[u] == "Package_TO_SOT_SMD:SOT-353_SC-70-5"      # TI DCK
 
 
 def test_tia_feedback_is_rf_parallel_cf(nl, refs):
@@ -257,7 +258,7 @@ def test_pd_bias_is_a_stiff_divider_held_by_a_capacitor(nl, refs):
 def test_comparator_is_the_tlv3201_noninverting_with_external_hysteresis(nl, refs):
     """TLV3201 s8.1.2.2 (Figure 8-5): VIN -> R1 -> IN+, R2 from OUT to IN+, VREF on IN-."""
     u = refs["CMP"]
-    assert nl.comps[u] == ("TLV3201AIDBVR", "wl-xarcade:TLV3201")
+    assert nl.comps[u] == ("TLV3201AIDBVT", "wl-xarcade:TLV3201")
     assert nl.net_of(u, CMP["VCC"]) == "+3V3"
     assert nl.net_of(u, CMP["GND"]) == "GND"
     assert nl.net_of(u, CMP["INP"]) == "PD_HYS"
@@ -310,12 +311,12 @@ def test_lick_front_end_pullup_1k_bat54s_schmitt(nl, refs, pi):
     assert value_si(nl.comps[rs][0]) == D["lick_series_ohm"] == 1000.0
     assert {r for r, _ in nl.nets["LICK_RAW"]} == {refs["FRONT"], rpu, rs, refs["LICK_TVS"]}
     d = refs["LICK_CLAMP"]
-    assert nl.comps[d] == ("BAT54S-7-F", "Diode:BAT54S")
+    assert nl.comps[d] == ("BAT54SLT1G", "Diode:BAT54S")
     assert nl.net_of(d, B54S["COM"]) == "LICK_IN"
     assert nl.net_of(d, B54S["A"]) == "GND"
     assert nl.net_of(d, B54S["K"]) == "+3V3"
     u = refs["LICK_BUF"]
-    assert nl.comps[u] == ("SN74LVC1G17DBVR", "74xGxx:74LVC1G17")
+    assert nl.comps[u] == ("SN74LVC1G17DBVT", "74xGxx:74LVC1G17")
     assert nl.net_of(u, LVC["A"]) == "LICK_IN"
     assert nl.net_of(u, LVC["VCC"]) == "+3V3"
     assert {r for r, _ in nl.nets["LICK_IN"]} == {rs, d, u}
@@ -339,7 +340,7 @@ def test_camera_led_side_series_r_shunt_and_reverse_diode(nl, refs):
     (rsh,) = two_pin_between(nl, "CAM_LED_A", "CAM_IN_N")
     assert value_si(nl.comps[rsh][0]) == D["cam_in_rsh_ohm"]
     d = refs["CAM_DR"]
-    assert nl.comps[d][0] == "BAT54-7-F"
+    assert nl.comps[d][0] == "NSVBAT54LT1G"
     # Antiparallel to the LED: its anode on the LED's cathode, its cathode on the anode.
     assert nl.net_of(d, B54["A"]) == "CAM_IN_N"
     assert nl.net_of(d, B54["K"]) == "CAM_LED_A"
@@ -376,22 +377,22 @@ def test_low_voltage_connector_lines_have_an_esd321_to_gnd(nl, refs, net, key):
 
 
 @pytest.mark.parametrize("net,key", [("FM_5V", "FM_5V_TVS"), ("LICK_RAW", "LICK_TVS")])
-def test_the_m12_lines_have_a_t08lc_to_gnd(nl, refs, net, key):
+def test_the_m12_lines_have_a_t08c_to_gnd(nl, refs, net, key):
     """R46, R51: FM_5V (pin 3) and LICK_RAW (pin 5) share the M12 cable, so either may sit at
-    5 V. Both get the T08LC: VWM 8 V, so a short between them leaves it off. (An ESD321,
+    5 V. Both get the T08C: VWM 8 V, so a short between them leaves it off. (An ESD321,
     VBRF 4.5 V min, would be held in breakdown through the polyfuse.)"""
     d = refs[key]
-    assert nl.comps[d] == ("CDSOD323-T08LC", "Device:D_TVS")
+    assert nl.comps[d] == ("CDSOD323-T08C", "Device:D_TVS")
     assert {nl.net_of(d, "1"), nl.net_of(d, "2")} == {net, "GND"}
     assert g.build()[0].sch.footprints[d] == "Diode_SMD:D_SOD-323"
-    assert P["cdsod323_t08lc"]["vwm_v"] > 5.25 > P["esd321"]["vbr_min_v"]
+    assert P["cdsod323_t08c"]["vwm_v"] > 5.25 > P["esd321"]["vbr_min_v"]
 
 
 def test_the_lick_front_end_tolerates_5v_on_lick_raw(nl, refs):
     """R51, R52: a short from FM_5V (5.25 V taken) to LICK_RAW. The pull-up passes 0.2 mA
     back into +3V3. The 1 kOhm and the BAT54S's upper diode pass <= (5.25 - 3.25) / 1k =
     2.0 mA (the diode drop taken as 0; ~1.7 mA at a 0.3 V drop) and hold LICK_IN within 0.40 V
-    of +3V3 (DS11005 VF <= 400 mV at 10 mA, which bounds the 2 mA case; the 1 mA row's 320 mV
+    of +3V3 (BAT54SLT1/D VF <= 400 mV at 10 mA, which bounds the 2 mA case; the 1 mA row's 320 mV
     does not). The SN74LVC1G17's input takes 5.5 V at any VCC
     (SCES351Y s5.3), so even LICK_RAW itself would be in range. All the short costs +3V3 is
     <= 2.2 mA of back-feed, which the AP2112K cannot sink: at 100 Ohm it was ~20 mA."""
@@ -412,11 +413,11 @@ def test_the_lick_front_end_tolerates_5v_on_lick_raw(nl, refs):
 
 def test_the_lick_series_resistor_leaves_the_edge_and_the_low_alone(nl):
     """R52: the 1 kOhm into LICK_IN's capacitance, the buffer's CI 4.5 pF (SCES351Y s5.5,
-    typical: no maximum is given), the BAT54S's two diodes at 10 pF max each (DS11005 CT, VR 1 V)
+    typical: no maximum is given), the BAT54S's two diodes at 10 pF max each (onsemi BAT54SLT1/D CT, VR 1 V)
     and 3 pF of trace (ASSUMED), is 1 kOhm x 27.5 pF = 28 ns, against a beam break that
     lasts milliseconds (and the 10 kOhm pull-up's own rise into the M12 cable, slower than
     that). The LOW: the buffer's II 5 uA and the BAT54S's IR 2 uA through 1 kOhm, 7 mV, against
-    VT- min 0.89 V. A strike the T08LC clamps at 13.4 V (1 A) puts <= 10 mA into the BAT54S."""
+    VT- min 0.89 V. A strike the T08C clamps at 13.4 V (1 A) puts <= 10 mA into the BAT54S."""
     (rs,) = two_pin_between(nl, "LICK_RAW", "LICK_IN")
     r = value_si(nl.comps[rs][0])
     c = (P["sn74lvc1g17"]["ci_typ_pf"] + 2 * P["bat54s"]["ct_pf"] + D["lick_in_trace_pf"]) * 1e-12
@@ -424,7 +425,7 @@ def test_the_lick_series_resistor_leaves_the_edge_and_the_low_alone(nl):
     assert r * c < 1e-6
     drop = (P["sn74lvc1g17"]["ii_max_ua"] + P["bat54s"]["ir_max_ua_25v"]) * 1e-6 * r
     assert drop < 0.01 < P["sn74lvc1g17"]["vt_neg_min_v_3v"]
-    i_strike = (P["cdsod323_t08lc"]["vc_max_v_1a"] - 3.3 * 1.015 - 0.25) / r
+    i_strike = (P["cdsod323_t08c"]["vc_max_v_1a"] - 3.3 * 1.015 - 0.25) / r
     assert i_strike < 10.5e-3 < P["bat54s"]["ifrm_ma"] * 1e-3
 
 
@@ -465,7 +466,7 @@ def test_camera_carrier_side_is_the_phototransistor_pulled_up_then_a_schmitt(nl,
     (rpu,) = two_pin_between(nl, "+3V3", "CAM_C")
     assert value_si(nl.comps[rpu][0]) == D["cam_in_pullup_kohm"] * 1e3
     b = refs["CAM_BUF"]
-    assert nl.comps[b] == ("SN74LVC1G17DBVR", "74xGxx:74LVC1G17")
+    assert nl.comps[b] == ("SN74LVC1G17DBVT", "74xGxx:74LVC1G17")
     assert nl.net_of(b, LVC["A"]) == "CAM_C"
     assert nl.net_of(b, LVC["VCC"]) == "+3V3"
     assert {r for r, _ in nl.nets["CAM_C"]} == {u, rpu, b}
@@ -488,7 +489,7 @@ def test_opto_footprint_is_toshibas_so4(refs):
 ])
 def test_every_ic_has_its_bypass_capacitor(nl, refs, key, vcc_pin, uf):
     u = refs[key]
-    table = P[vcc_pin[0]].get("pins_dbv")
+    table = P[vcc_pin[0]].get("pins_dck") or P[vcc_pin[0]]["pins_dbv"]      # the OPA376 is the SC70
     rail = nl.net_of(u, str(table[vcc_pin[1]]))
     assert rail == "+3V3"
     c = refs["BYPASS"][key]

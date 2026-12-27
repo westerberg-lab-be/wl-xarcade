@@ -218,7 +218,7 @@ def test_ch1_has_no_clamp_to_agnd_only_the_bnc_tvs(nl, refs):
     j = refs["MASS_BNC"]
     centre = nl.net_of(j, "1")
     tvs = refs["MASS_TVS"]
-    assert nl.comps[tvs] == ("CDSOD323-T08LC", "Device:D_TVS")
+    assert nl.comps[tvs] == ("CDSOD323-T08C", "Device:D_TVS")
     assert {nl.net_of(tvs, "1"), nl.net_of(tvs, "2")} == {centre, "GND"}
     assert {r for r, _ in nl.nets[centre]} == {j, tvs, refs["MASS_SER"]}
     seen, todo = set(), [other_end(nl, refs["MASS_SER"], centre)]
@@ -256,13 +256,13 @@ def test_ch1_protected_range_is_the_pin_window_over_the_divider_capped_by_the_tv
     current limit, +-10 mA, is the looser of the two here), and s8.3.1 gives no negative clamp
     short of the AVDD diode's unstated reverse breakdown. With nothing conducting, the pin is
     the BNC over the divider: [-1.6, AVDD_min + 0.3] x ratio = -7.97 .. +17.7 V (AVDD at the
-    AP2112's -1.5 %). The BNC's CDSOD323-T08LC conducts from VBR 8.5 V (min) and is rated for
+    AP2112's -1.5 %). The BNC's CDSOD323-T08C conducts from VBR 8.5 V (min) and is rated for
     8/20 us pulses only, so the sustained window is capped at its VWM, 8 V, each way:
     -7.97 .. +8 V. The intended source, wl-xreward's mass module, spans -5.0 .. +5.0 V (its
     plan, Task M7 step 1): inside, with 2.97 V and 3.0 V to spare. A 24 V source is NOT
     protected."""
     r = ch1_ratio()
-    tvs = P["cdsod323_t08lc"]
+    tvs = P["cdsod323_t08c"]
     avdd_min = 3.3 * (1 - P["ap2112k_3v3"]["vout_tol_pct"] / 100)
     pin_lo, pin_hi = -1.6 * r, (avdd_min + 0.3) * r
     assert pin_lo == pytest.approx(D["ch1_protect_min_v"], abs=0.02)
@@ -297,7 +297,7 @@ def test_tvs_leakage_error_is_the_leakage_times_the_source_resistance():
     a stiff source never sees it; in use the error is I_leak x R_source. 2 uA (the datasheet's
     bound at 8 V) x 100 Ohm (ASSUMED: this repository's house panel series value; the
     module's plan gives none) is 0.2 mV, 0.004 % of 5 V."""
-    i_leak = P["cdsod323_t08lc"]["id_max_ua_vwm"] * 1e-6
+    i_leak = P["cdsod323_t08c"]["id_max_ua_vwm"] * 1e-6
     err = i_leak * D["barcode_series_ohm"]
     assert err == pytest.approx(0.2e-3)
     assert err / 5.0 < 1e-4

@@ -276,7 +276,7 @@ FIXED_RUN: dict[str, tuple[float, float, float]] = {
         ("R2", "R1", "R3", "R4", "R5", "R6", "R7", "R8", "R9", "R10", "R11", "R12", "R13", "R14"))},
 }
 FIXED.update(FIXED_RUN)
-# Ruling R75 (the user's decision): VBUS_HOST's clamp D14 (CDSOD323-T08LC) at J2, pad 1
+# Ruling R75 (the user's decision): VBUS_HOST's clamp D14 (CDSOD323-T08C) at J2, pad 1
 # (VBUS_HOST) toward the receptacle's A9/B4 pins, and the VBUS_SENSE divider's top, R21
 # (47 kOhm), beside it, pad 1 (VBUS_HOST) toward D14. R21 was about 80 mm away by U1, so a
 # strike on VBUS crossed the board before it met 47 kOhm (review.md UC-002); now the long run
@@ -360,6 +360,13 @@ FIXED.update(FIXED_STOP)
 SPARK_GAPS = {"SG1": ("CAM_IN_P", 137.3 + ROW_SHIFT, 154.5 + DY, 180),
               "SG2": ("CAM_IN_N", 148.78 + ROW_SHIFT, 154.5 + DY, 0)}
 
+# The photodiode amplifier's corner since U8 is the SC70-5 (R143): its -IN is pin 3 and its output pin 4, side by side at the
+# bottom, so Rf (R39) and Cf (C10) lie across them, one below the other, and the 1 kOhm (R40) stands beside Rf with its
+# connector end down, toward J9. C9 and the test pad TP5 stand where they stood for the SOT-23-5.
+FIXED_PD = {"R39": (156.26, 182.25, 180), "C10": (156.26, 183.9, 180), "R40": (153.75, 183.075, 90),
+            "C9": (157.397, 177.3, 0), "TP5": (154.373, 176.8, 0)}
+FIXED.update(FIXED_PD)
+
 # Parts placed beside a given pad (ref -> (owner, owner pad)), in this order, before the rest.
 NEAR: dict[str, tuple[str, str]] = {
     # clamps at their connector pins (R46: "within a few mm")
@@ -371,13 +378,12 @@ NEAR: dict[str, tuple[str, str]] = {
     "X1": ("U13", "17"),
     # camera, LED side, between U11's pins 1-2 and J11
     "R47": ("U11", "1"), "R48": ("U11", "2"), "D12": ("U11", "2"),
-    # the PD_INN node, tight at U8's -IN (R49)
-    "R40": ("U8", "4"), "R39": ("U8", "4"), "C10": ("U8", "4"),
+    # (the PD_INN node, R40, R39 and C10, at U8's -IN: FIXED_PD)
     # power entry
     "F1": ("J4", "1"), "D1": ("F1", "2"), "C1": ("J5", "1"), "F2": ("J10", "3"),
     # decoupling (by sheet order, as the schematic's BYPASS tables give them)
     "C2": ("U3", "1"), "C3": ("U3", "5"), "C5": ("U5", "5"),
-    "C6": ("U6", "5"), "C7": ("U7", "5"), "C9": ("U8", "5"), "C11": ("U9", "5"),
+    "C6": ("U6", "5"), "C7": ("U7", "5"), "C11": ("U9", "5"),
     "C13": ("U10", "5"), "C14": ("U12", "5"), "C15": ("U13", "1"), "C16": ("U13", "20"),
     "C18": ("X1", "4"),
     # revision 2: the hysteresis resistor at the comparator's input (it stood at J1, 70 mm away), the
@@ -385,7 +391,7 @@ NEAR: dict[str, tuple[str, str]] = {
     # the recorder's header, and the test pads: PD_TIA at U8's output, never on its input nodes
     "R42": ("U9", "3"), "R41": ("U9", "3"),
     "R69": ("U1", "I5"), "D15": ("J10", "4"), "R70": ("J10", "4"), "R71": ("J1", "16"),
-    "TP5": ("U8", "1"), "TP3": ("U6", "2"), "TP4": ("U6", "3"),
+    "TP3": ("U6", "2"), "TP4": ("U6", "3"),
     # the fibre sheet (R84): each receiver's 100 nF at its VCC pin (contract s2.2: leads
     # <= 20 mm), the LED's resistor, FET and capacitors at the transmitter, R32 (the gate's
     # 47 kOhm, R81) at the FET's gate, the pull-ups at each DATA pin, the MCP2221A's parts at
