@@ -23,8 +23,8 @@ rework or a second kiosk.
 
 **Checked 2026-12-07**, against the DigiKey Product Information API v4. Every MPN was looked up
 exactly, and Newark was searched where DigiKey had nothing. Stock is a snapshot: re-check
-before ordering. **Board revision 2's parts were checked 2026-12-25**, the same way. "stock not shown" means the API returned no quantity for the product, not
-that it has none.
+before ordering. **Board revision 2's parts were checked 2026-12-25**, the same way. "stock not shown" means the API returned no total for the product.
+**Corrected 2026-12-27: that does mean none.** The same answer gives 0 for each packaging, and Farnell shows 0 too for several of these parts. Section 3a.
 
 ## 1. Blockers: resolve before the order is placed
 
@@ -84,7 +84,7 @@ Every MPN below was an exact match and **Active** unless the table says otherwis
 | SN74AHCT1G126DBVR | TI | U4 | 30 508 |
 | SN74LVC1G17DBVR | TI | U5–U7, U10, U12, U23 | (see §2) |
 | SN74LVC1G97DBVR | TI | U21, the stop light's gate (R132) | Active, 57 925 (2026-12-25; see §2) |
-| OPA376AIDBVR / TLV3201AIDBVR | TI | U8 / U9 | not shown |
+| OPA376AIDBVR / TLV3201AIDBVR | TI | U8 / U9 | none: see 3a |
 | TLP291(GB-TP,SE | Toshiba | U11 | 428 004 (**B1**) |
 | ADS131M02IPWR | TI | U13 | 3 485 |
 | CDC6CE008192ADLER | TI | X1 | 2 598 |
@@ -99,6 +99,33 @@ Every MPN below was an exact match and **Active** unless the table says otherwis
 | HFBR-1414TZ | Broadcom | U16 (reward), U22 (stop light) | Active, 3 020, $31.91 (2026-12-25) |
 | HFBR-2412TZ | Broadcom | U17, U18 (witness and status receivers) | status and stock UNVERIFIED (no product page read) |
 | CP2105-F01-GM | Silicon Labs | U19 (R124) | Active, 2 198, $5.70 (2026-12-25) |
+
+## 3a. What nobody had in stock, 2026-12-27, and what could replace it
+
+DigiKey's API (each part looked up by its order code) and Farnell's (be.farnell.com). 69 of the 102 order codes are active at DigiKey under that very code with at least
+ten times the need. **These board parts are at 0, or nearly, at DigiKey.** Nothing in the parts lists is changed: PCBWay buys through its own channels and may have them.
+**Before a replacement of another maker is used, compare its data sheet with the figures in `datasheet-params.toml`;** that isn't done yet, except where the table says "same part".
+
+| Part | DigiKey | Farnell | In stock instead (DigiKey unless named) |
+|---|---|---|---|
+| **OPA376AIDBVR** (U8, the photodiode's amplifier) | 0, and 0 of the small reel -DBVT | not sold | **Same chip in another package:** OPA376AIDCKR, SC70-5, 52 336; OPA376AIDR, SOIC-8, 1 708. **Either needs a new footprint and a few new tracks** |
+| TLV3201AIDBVR (U9) | 0 | 0 | Same part on a small reel: TLV3201AIDBVT, 769 |
+| SN74LVC1G17DBVR (U5, U6, U7, U10, U12, U23) | 0 from TI | not sold | Same part: SN74LVC1G17DBVT, 73 674. Not the copy by UMW that DigiKey lists under the same number |
+| CL32B106KBJNNNE, 10 µF 50 V 1210 (C1, C27 to C29) | 0 | 74 269 | TDK C3225X7R1H106K250AC, 10 610 |
+| CL10B105KA8NNNC, 1 µF 25 V 0603 | 0 | 0 | TDK C1608X7R1E105K080AB: 0 at DigiKey, 188 072 at Farnell |
+| CL10B104KB8NNNC, 100 nF 50 V 0603 | 0 | 0 | Yageo CC0603KRX7R9BB104, 9 470 714 |
+| GRM1885C1H103JA01D, 10 nF C0G (C19) | 0 | 55 922 | TDK C1608C0G1H103J080AA, 72 574 |
+| CDSOD323-T08LC (D8, D9, D13 to D16) | 0 | 0 | CDSOD323-T08C, 8 903: the family's version that isn't low-capacitance; **check capacitance and clamping where each one stands** |
+| BAT54S-7-F (D10) | 0 | 0 | onsemi BAT54SLT1G, 4 178 134 |
+| BAT54-7-F (D12) | 1 | 86 232 | the same at Farnell |
+| RC0603FR-0733RL, -07100RL, -07100KL | 0, 1, 0 | 635 000, 2 036 641, 655 000 | the same at Farnell |
+| RT0603BRD07100RL, 100 Ω 0.1 % (R53) | 0 | 5 171 | Vishay TNPW0603100RBEEA, 127 135 |
+| RT0603BRD0782K5L, 82.5 kΩ 0.1 % (R54) | 0 | 0 | Panasonic ERA-3AEB8252V, 19 377 |
+| AO3400A (Q1 to Q5) | 767 from Alpha & Omega | not sold | enough for one board; others sell copies under the same number: order it by maker |
+| PIM722 (U1, the module; the lab supplies it) | 0 | not sold | Pimoroni's own shop: not looked up |
+
+Also at 0 at DigiKey: the fibre cords (FODSTC50-03, FCA-M2SR-STST-03M), the front module's cable and socket (1407285, 1556854) and Raspberry Pi's SC1566. The lead times given
+for the capacitors are up to 61 weeks, so **look again on the day of the order, and put the replacements above into the request to PCBWay as allowed ones once they are compared.**
 
 ## 4. Off-board items (in `carrier-bom-order.csv`, Reference "--")
 
