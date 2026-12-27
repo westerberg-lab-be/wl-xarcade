@@ -20,6 +20,10 @@ fitted ESD protection at every conductor that leaves the board (K1, K2, J11). Fi
 T08LC, and made the camera's common-mode strike a Task 13 layout requirement. The figures
 below are from those rounds.
 
+> **Since rulings R142 and R143 (2026-12-27)** the clamps named T08LC below are the CDSOD323-T08C (3 pF instead of 1 pF, otherwise the same), the
+> BAT54 parts are onsemi's, and U8 is the OPA376 in the SC70-5, whose −IN is pin 3 and output pin 4. No finding below changes with them:
+> `procurement-check.md` §3a goes through the clamps place by place.
+
 ## 1. What was run
 
 | Check | Result |
@@ -268,13 +272,14 @@ short (R52). Left:
 
 ### Revision 2, on the routed board (2026-12-26)
 
-The same three commands on revision 2's schematic and `routed/carrier.kicad_pcb`. **149 findings (41 errors, 95 warnings, 13 info), score 0/100**; revision 1 had 137. The
+The same three commands on revision 2's schematic and `routed/carrier.kicad_pcb`. **148 findings (41 errors, 94 warnings, 13 info), score 0/100** (run again
+2026-12-27 with U8 in the SC70-5; one warning fewer than the day before); revision 1 had 137. The
 score counts findings and does not weigh them. "Measured" means again on the board file with KiCad's geometry. The two runs below it are revision 1's.
 
 | Rule | Findings | Disposition |
 |---|---|---|
-| GP-001 (31 errors, 56 warnings) | Plane cover under tracks | **By design at the camera** (its barrier keeps every plane away). **Accepted elsewhere.** Measured: no track of another net runs more than 2.05 mm without In1's GND under it (the light's three lines and 12 V, in the ring of a pad's own hole). In1 has no split and no track. |
-| RP-001 (1 error, 14 warnings, 7 info) | Layer changes with no GND via within 1 mm | **Accepted; a real weakness, as in revision 1.** Measured over 199 signal vias: 16 have a GND hole within 1 mm, 72 within 2 mm, 115 within 3 mm, 156 within 5 mm; the median is 2.6 mm and the worst 17.6 mm. If the board fails a scan, look here first. |
+| GP-001 (31 errors, 55 warnings) | Plane cover under tracks | **By design at the camera** (its barrier keeps every plane away). **Accepted elsewhere.** Measured: no track of another net runs more than 2.05 mm without In1's GND under it (the light's three lines and 12 V, in the ring of a pad's own hole). In1 has no split and no track. |
+| RP-001 (1 error, 14 warnings, 7 info) | Layer changes with no GND via within 1 mm | **Accepted; a real weakness, as in revision 1.** Measured on 2026-12-26 over 199 signal vias (U8's new corner has since taken two away): 16 have a GND hole within 1 mm, 72 within 2 mm, 115 within 3 mm, 156 within 5 mm; the median is 2.6 mm and the worst 17.6 mm. If the board fails a scan, look here first. |
 | CK-001, CK-003 (7 warnings) | ADC_SCLK, ADC_CLK, MCU_SWCLK on outer layers or near a connector | **Accepted, and better than before.** ADC_SCLK is 45 mm with 1 via (it was 121.5 mm with 9) and passes 4.2 mm from J12's shell; ADC_CLK is 3.8 mm; MCU_SWCLK is idle in service. |
 | BE-001 (1 error, 5 warnings) | Six nets near the board edge | **False positive.** Measured, the nearest of the six is 16 mm from the edge. |
 | DC-002 (2 errors) | No capacitor near U16 and U22 | **False positive.** They are the reward and stop ports' LEDs, with no supply pin. The capacitors stand at their resistors: C29 and C30 at R60, C39 and C40 at R72. |

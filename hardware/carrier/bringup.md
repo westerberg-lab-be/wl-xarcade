@@ -60,7 +60,7 @@ Two more checks belong here because the order relied on them:
   end nearest U1. The pin key on the board ("12V IN: 1 +12V, 2 GND" and so on) counts from there.
 - **U11** is a TLP291 of rank GB (B1). **U21 is the SN74LVC1G97** (six leads): read its mark under a lens. With a
   1G98, the same package and pins, the stop light is lit at rest (R132).
-- **No solder bridges** on U13 (TSSOP, 0.65 mm pitch), U19 (QFN, 0.5 mm), U4-U10 and U12 (SOT-23-5), or
+- **No solder bridges** on U13 (TSSOP, 0.65 mm pitch), U19 (QFN, 0.5 mm), U4-U7, U9, U10 and U12 (SOT-23-5), U8 (SC70-5, 0.65 mm pitch), or
   the USB-C receptacle J2.
 - **The SMA jacks (J8, J12), J3, SW1 and SW2** are fitted and square. The three ST ports (U16 reward
   transmitter, U17 witness receiver, U18 status receiver) and the stop light's (U22) stand flush with the left edge and each

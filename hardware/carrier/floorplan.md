@@ -478,7 +478,7 @@ wrong-plug risk. Each label is clear by 0.2 mm of every part, pad, mask opening,
 and **USB** (J2); the buttons **BOOTSEL** and **RUN**. A key in clear board gives the board's name, "REV 2", and the pins of the 12 V, light, front (its unused ones too), camera and
 photodiode terminals and the SWD header by number (`test_the_pin_key_is_readable_and_says_what_the_netlist_says`).
 
-**The parts' names.** 99 of the 165 names stand on the silkscreen, 0.8 mm high, each clear of everything and nearer to its own part than to any other;
+**The parts' names.** 97 of the 165 names stand on the silkscreen, 0.8 mm high, each clear of everything and nearer to its own part than to any other;
 `hardware/gen/fit_refs.py` finds the places on the routed board and writes `ref_silk.json`. The rest would have to stand on another part or be read as
 its neighbor's: they are only on the assembly drawings, `fab/carrier-assembly-top.pdf` and `fab/carrier-assembly-bottom.pdf`, which name every part. The route files
 are stamped with the placement less its labels and names (`route_carrier.without_silk_text`), so moving one makes no route stale.
@@ -571,7 +571,10 @@ The ESD321s have pad 1 on GND, which is the ID-band pin in SLVSEN8C Table 4-2
 
 ### Photodiode (R49, K9)
 
-- R40 (1 kΩ), R39 (Rf) and C10 (Cf) sit at U8's −IN (pin 4).
+- U8 is the SC70-5 (ruling R143). R39 (Rf) and C10 (Cf) lie across its −IN (pin 3) and output (pin 4), one below the other,
+  and R40 (1 kΩ) stands beside R39 with its connector end toward J9. From the middle of pin 3 to the middle of the part's
+  pad: R39 1.60 mm, R40 2.32, C10 3.25. `PD_INN` has 4.9 mm of track in all (7.9 with the SOT-23-5), on F.Cu, no via.
+  `PD_TIA` needs no via either. This corner was laid by hand (`route_carrier.PD_CORNER`, `RELAID`); the rest is the search's.
 - Keep PD_INN to a few mm and guard it with GND on F.Cu, with no other net within 1 mm.
 - Route PD_K from J9 pin 2, past D6, to R40 over unbroken In1.
 - J9 pin 2 (PD_K) enters 39 mm from J10 pin 5 (LICK_RAW)
@@ -596,7 +599,7 @@ The ESD321s have pad 1 on GND, which is the ID-band pin in SLVSEN8C Table 4-2
   and H13's bare circles, on the way to U1, so neither line forks at J2.
 - **Both USB pairs are laid first, each as a pair** (revision 2; revision 1's took two vias in one line and none in the other, and were 3.3 mm apart in length): 0.2 mm wide, 0.2 mm apart, at most 4 vias a line and 5 mm between the two
   lengths (`test_both_usb_pairs_are_routed_as_pairs`). §0 has the lengths.
-- VBUS_HOST (ruling R75): J2's VBUS pads meet the clamp D14 (CDSOD323-T08LC) first, with no
+- VBUS_HOST (ruling R75): J2's VBUS pads meet the clamp D14 (CDSOD323-T08C) first, with no
   via, and D14's GND pad has its own via. Since the final review D14 sits above H13 at
   (101.6, 188.8); since revision 2 it stands right of H13 at (105.1, 192.9), its pad 1 toward J2's A9. The divider's top R21 (47 kΩ) sits beside D14, so
   the long run to U1's GPIO25 pad is VBUS_SENSE, behind both.
@@ -650,7 +653,7 @@ The ESD321s have pad 1 on GND, which is the ID-band pin in SLVSEN8C Table 4-2
 6. **The VBUS_HOST strike question: decided (ruling R75, the user's decision).** It was a
    deferred Task 12 minor (ruling R46, `review.md` UC-002): R21, the 47 kΩ the strike was to
    meet, sat about 80 mm from J2. R75 takes both measures: the clamp D14
-   (CDSOD323-T08LC) at J2, and R21 moved beside it (§5 USB). `review.md` UC-002 records the
+   (CDSOD323-T08C) at J2, and R21 moved beside it (§5 USB). `review.md` UC-002 records the
    part and its figures.
 
 ## 7. Stackup (B6: PCBWay's published build, read 2026-12-07)

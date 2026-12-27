@@ -250,7 +250,7 @@ With nothing conducting, the pin is the BNC divided by (82.5 k + 100 + 20.7 k) /
 where 20.7 kΩ = 22.1 kΩ ‖ (330 kΩ + 2 kΩ). The pin window alone would allow the BNC
 −1.6 V × 4.98 = −7.97 V to (3.25 V + 0.3 V) × 4.98 = +17.7 V (AVDD at the AP2112's −1.5 %;
 `design.ch1_protect_min_v`, `ch1_pin_window_max_v`). The BNC's TVS (§16.2) narrows the top:
-the CDSOD323-T08LC's working voltage is 8 V and its breakdown 8.5 V minimum, and it is rated for
+the CDSOD323-T08C's working voltage is 8 V and its breakdown 8.5 V minimum, and it is rated for
 8/20 µs pulses only (`cdsod323_t08lc.vwm_v`, `vbr_min_v_1ma`, `ppp_w_8_20us`), so a source held
 between 8.5 V and 17.7 V would hold it in breakdown. **The sustained window is −7.97 V to +8 V**
 (`ch1_protect_max_v`: the TVS's VWM; its −8 V VWM lies just outside the pin's −7.97 V). A 24 V
@@ -475,7 +475,7 @@ bound.
 
 ## 6. Input buffers: TI SN74LVC1G17 (Schmitt), at 3.3 V
 
-Source: TI SCES351Y, *SN74LVC1G17*, revised October 2025. DigiKey: SN74LVC1G17DBVR Active.
+Source: TI SCES351Y, *SN74LVC1G17*, revised October 2025. DigiKey, 2026-12-27: SN74LVC1G17DBVT, the small reel, 73 674; the large one, -DBVR, had none (R142).
 jlcsearch: **not found**.
 
 Used for: `RWD_CMD` (the 5 V dose line, tapped), `WITNESS`, `LICK`, `CAM_FRAME`, and the drive
@@ -514,10 +514,10 @@ VCC 3 V, but its datasheet has no row at 3.3 V. §15.4 has the details and the o
 > **Retired by R77 (2026-12-19) for the witness.** J7, its 100 Ω, the BAT54S (D4) and the 10 kΩ
 > pull-up R34 are gone, with `witness_in.cir`; the witness is a fibre receiver and a 680 Ω pull-up
 > (§17.3). This section is the copper analysis as it stood. The lick and barcode front ends use the
-> same BAT54S-7-F (D10) and 100 Ω pattern (§9, §16).
+> same series pair (D10; onsemi BAT54SLT1G since R142) and 100 Ω pattern (§9, §16).
 
 Source: Diodes Inc. DS11005, *BAT54/A/C/S*, Rev. 35-2 (© 2026). LCSC **C571351** (extended).
-DigiKey: BAT54S-7-F Active.
+DigiKey: BAT54S-7-F had none on 2026-12-27; the board has onsemi's BAT54SLT1G, the same in every maximum and pin (R142).
 
 | Check | Value | Source |
 |---|---|---|
@@ -612,7 +612,8 @@ for illuminant A, whose spectrum is not an LCD's. Task 11 sets the TIA gain (an 
 
 ### 8.2 Transimpedance amplifier: TI OPA376
 
-Source: TI SBOS406G, revised December 2015. DigiKey: OPA376AIDBVR Active.
+Source: TI SBOS406G, revised December 2015. DigiKey, 2026-12-27: OPA376AIDCKR (SC70-5), 52 336; the SOT-23-5
+OPA376AIDBVR, this board's until then, had none (R143).
 
 | Check | Value |
 |---|---|
@@ -632,7 +633,7 @@ is not chosen).
 ### 8.3 Comparator: TI TLV3201
 
 Source: TI SBOS561C, March 2012, revised May 2024. LCSC **C105188** (extended). DigiKey:
-TLV3201AIDBVR Active.
+TLV3201AIDBVT, the small reel, 769 on 2026-12-27; -DBVR had none (R142).
 
 | Check | 2.7 V table | 5 V table |
 |---|---|---|
@@ -1010,7 +1011,7 @@ designators from its `hardware/gen/bnc_designators.py`).
 | `DOSE_MCU` pull-down | 10 kΩ [call] | `design.dose_in_pulldown_kohm`; spec §6.5 |
 | Dose series | 100 Ω | `design.dose_series_ohm`; spec §6.5, wl-xreward §2.1 |
 | Gate pull-down (R32; the BNC-side pull-down until R81) | **4.7 kΩ** (R126; 47 kΩ before) | `design.fib_gate_pulldown_kohm`, §17.5 |
-| `RWD_CMD`, witness, barcode buffers | SN74LVC1G17DBVR on +3V3 (§6) | SCES351Y |
+| `RWD_CMD`, witness, barcode buffers | SN74LVC1G17DBVT on +3V3 (§6) | SCES351Y |
 | Witness clamp | BAT54S-7-F, pin 1 to GND, pin 2 to +3V3, pin 3 on the node (§7) | DS11005 p.1, SOT23 BAT54S drawing |
 | Witness series, pull-up | 100 Ω; 10 kΩ to +3V3 | spec §6.3; `design.witness_pullup_kohm` |
 | Barcode series | 100 Ω [call] | `design.barcode_series_ohm` |
@@ -1198,14 +1199,14 @@ citations next to the parts.
 | Its pins | 1 GND (the drain; the shield's only bond), 2 `PD_K`, 3 `PD_BIAS` [call] | §16.4 |
 | Photodiode cable | Belden 8761: one 22 AWG pair, foil shield 100 %, drain; 150 pF/m conductor to other + shield | `[belden_8761]` (Rev. 0.537, 2026-02-20) |
 | Front-module +5V | Bourns MF-MSMF014 PTC, 1812: +5V → `FM_5V` | ruling R41, §16.3 |
-| TIA | OPA376AIDBVR on +3V3; −IN `PD_INN`, +IN `PD_BIAS` | §8.2; `opa376.pins_dbv` (SBOS406G §5) |
+| TIA | OPA376AIDCKR (SC70-5, R143) on +3V3; −IN `PD_INN` (pin 3), +IN `PD_BIAS` (pin 1), out pin 4 | §8.2; `opa376.pins_dck` (SBOS406G §5) |
 | `PD_K` → −IN | **1 kΩ 0603** (`PD_K` → `PD_INN`); J9 and its ESD321 on `PD_K` | ruling R49, `design.pd_k_series_ohm`: bounds −IN current behind the ESD321 to ≤ 8.7 mA against the 10 mA absolute maximum (SBOS406G §6.1, `opa376.iin_abs_max_ma`) |
 | Rf ‖ Cf | 200 kΩ ‖ **22 pF** C0G, `PD_TIA` to `PD_INN`; Rf Cf = 4.4 µs | `design.pd_rf_kohm`, `pd_cf_pf`; the smallest E12 value above the loop's floor (4.7 pF with R49's 1 kΩ; 6.8 pF before it) and the lick residual's (18.9 pF): ruling R44, §16.4 |
 | `PD_BIAS` | 7.5 kΩ / 1 kΩ from +3V3, 1 µF: 0.388 V [call] | `design.pd_bias_*`; below |
-| Comparator | TLV3201AIDBVR on +3V3, R1 10 kΩ, R2 220 kΩ: 150 mV band [call] | §8.3; SBOS561C §8.1.2.2 Eq. 4–6; `design.pd_hys_*` |
+| Comparator | TLV3201AIDBVT on +3V3, R1 10 kΩ, R2 220 kΩ: 150 mV band [call] | §8.3; SBOS561C §8.1.2.2 Eq. 4–6; `design.pd_hys_*` |
 | Threshold | 8.2 kΩ + 10 kΩ trimmer + 3.3 kΩ, 100 nF on the wiper [call] | `design.pd_vth_*`; trimmer Bourns 3314J class, **no datasheet opened** |
-| Lick | 10 kΩ to +3V3, 1 kΩ (R52: a FM_5V short back-feeds ≤ 2.2 mA; 28 ns into LICK_IN), BAT54S-7-F, SN74LVC1G17 | §9.1; `adafruit_breakbeam.pullup_suggested_kohm`, `design.lick_series_ohm` |
-| Camera LED side | 1.0 kΩ 1 % 2512 ≥ 1 W, 4.7 kΩ shunt, BAT54-7-F antiparallel | §9.2; `design.cam_in_*`; DS11005 p.1 (`bat54s.pins_sot23_bat54`) |
+| Lick | 10 kΩ to +3V3, 1 kΩ (R52: a FM_5V short back-feeds ≤ 2.2 mA; 28 ns into LICK_IN), BAT54SLT1G, SN74LVC1G17 | §9.1; `adafruit_breakbeam.pullup_suggested_kohm`, `design.lick_series_ohm` |
+| Camera LED side | 1.0 kΩ 1 % 2512 ≥ 1 W, 4.7 kΩ shunt, NSVBAT54LT1G antiparallel | §9.2; `design.cam_in_*`; BAT54LT1/D p.1 (`bat54s.pins_sot23_bat54`) |
 | Camera opto | TLP291(GB-TP,SE on `SOIC-4_4.55x2.6mm_P1.27mm` | §9.2, §15.3; Toshiba 11-3C1 drawing (`tlp291.package`, `tlp291.pins`) |
 | Camera carrier side | 22 kΩ to +3V3, SN74LVC1G17 → `CAM_FRAME` | §9.2; `design.cam_in_pullup_kohm` |
 | Bypass | 100 nF X7R per IC | SBOS406G §10.1, SBOS561C §8.4.1, SCES351Y §8.3 |
@@ -1266,7 +1267,7 @@ the signal, and more phase margin in the loop):
 | ch1 ADC | ADS131M02IPWR, `TSSOP-20_4.4x6.5mm_P0.65mm` | §4.1; `ads131m02.pins_tssop` |
 | Its supplies | AVDD, DVDD 1 µF each; CAP 220 nF to DGND | SBAS853A §10.3, §10.1 (`avdd_cap_uf`, `dvdd_cap_uf`, `cap_pin_nf`) |
 | ch1 input | BNC → 100 Ω → 82.5 kΩ / 22.1 kΩ, 0.1 %; **no clamp at the ADC** | §4.1; `design.ch1_*` |
-| ch1 BNC ESD | Bourns CDSOD323-T08LC, bidirectional TVS, centre to shell, `D_SOD-323` | ruling R42, §16.3; `[cdsod323_t08lc]` |
+| ch1 BNC ESD | Bourns CDSOD323-T08C, bidirectional TVS, centre to shell, `D_SOD-323` | rulings R42, R142, §16.3; `[cdsod323_t08c]` |
 | ch1 antialiasing | 1 kΩ each leg, 10 nF C0G across | SBAS853A §9.1.2 Figure 9-1 ("an analog low-pass filter is required"), §11.1 (`aaf_r_ohm`, `aaf_c_nf`) |
 | Unused ch0 | AIN0P, AIN0N to AGND | SBAS853A §9.1.1 |
 | Clock | CDC6CE008192ADLER, OE to +3V3, 1 µF; `Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm` | §4.3; SNAS843D §9.3, Table 8-1 |
@@ -1330,10 +1331,10 @@ already fitted at the 12 V input) → `FM_5V` → J pin 3.
 - **ESD.** The divider alone does not survive an IEC 61000-4-2 contact discharge. In
   `hardware/spice/ch1_esd.cir` (150 pF, 330 Ω, 8 kV) the pin reaches +4.2 V with 85 mA in the
   AVDD diode, or −96 V, and the 0603 82.5 kΩ sees 7.8 kV.
-- **The TVS.** A **Bourns CDSOD323-T08LC** (bidirectional, VWM 8 V, VC 13.4 V max at 1 A,
-  18.3 V typ at 15 A, ±8 kV contact min; REV. 04/25/23) from centre to shell holds the BNC to
-  ±21.5 V. The pins stay within ±0.24 V, and the 82.5 kΩ sees 21 V. The divided static clamp,
-  18.3 V / 4.98 = 3.7 V, would breach §6.1. It does not here, because the clamp lasts a few
+- **The TVS.** A **Bourns CDSOD323-T08C** (bidirectional, VWM 8 V, VC 13.4 V max at 1 A,
+  18.5 V typ at 17 A, 3 pF; REV. 04/23; the 1 pF T08LC until R142) from centre to shell holds the BNC to
+  ±20.8 V. The pins stay within ±0.23 V, and the 82.5 kΩ sees 20.3 V. The divided static clamp,
+  18.5 V / 4.98 = 3.7 V, would breach §6.1. It does not here, because the clamp lasts a few
   microseconds against the 1 kΩ / 10 nF antialias filter's ~0.2 ms (`tests/test_spice_ch1_esd.py`).
 - The TVS's leakage: see §16.4 (fix round 2 corrected the reasoning given here).
 
@@ -1513,9 +1514,9 @@ Every number is in `datasheet-params.toml`; `tests/test_stop_budget.py` recomput
 | USB to two serial ports, U19 | Silicon Labs **CP2105-F01-GM**, QFN-24, data sheet Rev. 1.2, `[cp2105]` | Active, 2 198, $5.70 |
 | The stop light's gate, U21 | TI **SN74LVC1G97DBVR**, SOT-23-6, `[sn74lvc1g97]` (R132) | Active, 57 925, $0.31 |
 | Before U19's 5 V pins, R75 | RC0603FR-0715RL, 15 Ω (R133) | Active, 128 000 |
-| Status buffer, U23 | SN74LVC1G17DBVR, as U5 to U7 | |
+| Status buffer, U23 | SN74LVC1G17DBVT, as U5 to U7 | |
 | Stop light, U22, with R72 and Q5 | HFBR-1414TZ, RC2512FK-0743RL, AO3400A, as the reward sender | Active, 3 020, $31.91 |
-| Fuse, F3, and clamp, D16 | MF-MSMF050/24X-2 as F1; CDSOD323-T08LC as D14 | Active, 866 |
+| Fuse, F3, and clamp, D16 | MF-MSMF050/24X-2 as F1; CDSOD323-T08C as D14 | Active, 866 |
 | Bulk at the light, C39 | Samsung CL21B475KAFNNNE, 4.7 µF 25 V X7R, 0805 | Active, 307 000 |
 
 **Why the CP2105.** The stop is light held for 3 s, a line break of any length. Its Enhanced port holds a break as long as asked (§6), through Linux's own

@@ -21,10 +21,10 @@ many words: the board file's stackup (B6) is drawn for it. Assembly is **partial
 PCBWay quotes assembly by hand (1–2 business days). The four bare boards are spares, for
 rework or a second kiosk.
 
-**Checked 2026-12-07**, against the DigiKey Product Information API v4. Every MPN was looked up
+**First checked 2026-12-07**, against the DigiKey Product Information API v4. Every MPN was looked up
 exactly, and Newark was searched where DigiKey had nothing. Stock is a snapshot: re-check
-before ordering. **Board revision 2's parts were checked 2026-12-25**, the same way. "stock not shown" means the API returned no total for the product.
-**Corrected 2026-12-27: that does mean none.** The same answer gives 0 for each packaging, and Farnell shows 0 too for several of these parts. Section 3a.
+before ordering. **Every board line was checked again on 2026-12-27** (section 3), and what had no stock was replaced (3a).
+Where the API gives no total for a product, there is none.
 
 ## 1. Blockers: resolve before the order is placed
 
@@ -45,87 +45,130 @@ before ordering. **Board revision 2's parts were checked 2026-12-25**, the same 
 |---|---|
 | F1, F3, MF-MSMF050/24X | **Land pattern.** Bourns' (Rev. BE p.7, style 2): pads 1.68 × 2.95 mm, 3.1 mm apart. Ours is KiCad's `Fuse_1812_4532Metric`: 1.125 × 3.4 mm, 3.15 mm apart. The gap is the same, and our pads cover the part's width (3.07 to 3.41 mm); outward they reach 0.29 to 0.52 mm past its ends, where Bourns' reach 0.8 to 1.05. Kept: that is room enough for a fillet, and longer pads would come nearer to J4's and J14's 5 V and 12 V neighbors. |
 | F2, MF-MSMF014-2 | DigiKey: **Not For New Designs**, 82 773 in stock. Enough for this build. For a later build, find a 140 mA hold, 60 V, 1812 replacement. |
-| R49, RC0603FR-0722KL | Active but **only 349 in stock**. Any 22 kΩ 1 % 0603 thick-film part is equivalent (part-selection: not a precision position). |
-| U5–U7, U10, U12, U23, SN74LVC1G17DBVR; **U21, SN74LVC1G97DBVR** | **U21 must be the 1G97: 1G57, 1G58 and 1G98 have the same package and pins, and with a 1G98 the stop light is lit at rest (R132).** For U5 and the others, DigiKey's exact match is listed under **UMW**, a second-source maker using TI's number. Order **Texas Instruments** (the BOM comment says so). The TI listing is the one the datasheets cite. |
+| R49, RC0603FR-0722KL | 349 in stock on 2026-12-07, 217 853 on 2026-12-27. Any 22 kΩ 1 % 0603 thick-film part is equivalent (part-selection: not a precision position). |
+| U5–U7, U10, U12, U23, SN74LVC1G17DBVT; **U21, SN74LVC1G97DBVR** | **U21 must be the 1G97: 1G57, 1G58 and 1G98 have the same package and pins, and with a 1G98 the stop light is lit at rest (R132).** For U5 and the others, DigiKey's exact match is listed under **UMW**, a second-source maker using TI's number. Order **Texas Instruments** (the BOM comment says so). The TI listing is the one the datasheets cite. |
 | SW1, SW2, PTS645SM43SMTR92 LFS | DigiKey lists the maker as "Littelfuse/C&K". Same part. |
 | ESQ-120-23-G-D, PIM722, 1407285, 1556854 | Low or unshown stock: confirm the lead time before PCBWay's quote is accepted. |
 | U1, PIM722 | **The lab supplies it** (consigned), **pre-pinned** (B5). The method, for PCBWay's assembly notes: "U1 is a customer-supplied module, already fitted with four 2.54 mm pin headers. Insert its 64 pins (0.64 mm square, 2.54 mm tails) into U1's 1.02 mm holes from the top, with the header insulators resting on the board, and hand- or selective-solder them on the bottom. Do not reflow it. ORIENTATION: module pad A1 (the corner next to GP0/GP1/GP2) goes to U1's square pad, at the corner mark on the silkscreen. Any other way round puts +5V on a GPIO and destroys the module." The module fits four ways round, and the other three put the board's +5V (pad A3) on the module's GP44, GP28 or GP14. A1 and its neighbours were read off Pimoroni's pinout diagram on 2026-12-13 (`pga2350_pinout_diagram.webp`, sha256 `03d28296…0747`); the square pad and the corner mark are in `wl-xarcade.pretty/PGA2350.kicad_mod`, and `tests/test_bom_matches_netlist.py` holds this text to the order files. Fallback, if PCBWay asks for parts instead: ship the module and the four HTSW headers loose, and ask them to pin the module first. |
 | J3, HTSW-103-07-G-S | **Cleared (ruling R58, fix round 1).** Samtec F-226 rates TSW (PBT) "Lead Wave Only" and HTSW (LCP) lead-free solderable; PCBWay assembles lead-free, so J3 moved from TSW-103-07-G-S to HTSW-103-07-G-S. Same F-226 page, same 2.54 mm pitch, 0.64 mm post and recommended 1.02 ± 0.03 mm hole, so the footprint is unchanged: KiCad's PinHeader_1x03_P2.54mm_Vertical, 1.0 mm drill. DigiKey Active, 8 380 in stock (2026-12-07). |
 | J1 | **Bottom side**, through-hole: PCBWay must fit it on the opposite side to every other part. Hand-solder after reflow is the fallback. Put both in the assembly notes. |
 
-## 3. Every board line (DigiKey, 2026-12-07)
+## 3. Every board line (DigiKey, 2026-12-27)
 
-Every MPN below was an exact match and **Active** unless the table says otherwise.
+Each code was looked up by itself through DigiKey's API. All are **Active** unless the table says otherwise, and all but the
+module, PIM722, which the lab supplies, are in stock at ten times the need of one board or more. The last column names the ruling that
+changed the part (R142, U8 R143).
 
-| MPN | Manufacturer | Lines | Stock |
+| MPN | Manufacturer | Lines | Need | Stock | |
+|---|---|---|---|---|---|
+| 12105C106KAT4A | KYOCERA AVX | C1, C27-C29 | 4 | 119 459 | R142 |
+| C0603C105K3RACTU | KEMET | C2, C3, C8, C15, C16, C18, C36-C38 | 9 | 668 466 | R142 |
+| CC0603KRX7R9BB104 | YAGEO | C4-C7, C9, C11-C14, C30-C32, C34, C35, C40-C42 | 17 | 9 470 714 | R142 |
+| CC0603FRNPO9BN220 | YAGEO | C10 | 1 | 39 873 | Cf: C0G, 1 % |
+| CL10B224KO8NNNC | Samsung Electro-Mechanics | C17 | 1 | 547 131 |  |
+| CC0603JRNPO9BN103 | YAGEO | C19 | 1 | 84 203 | R142 |
+| CL21B475KAFNNNE | Samsung Electro-Mechanics | C39 | 1 | 307 466 | never 10 µF (R125) |
+| MBRS140T3G | onsemi | D1 | 1 | 70 780 |  |
+| ESD321DYAR | Texas Instruments | D5-D7 | 3 | 873 403 |  |
+| CDSOD323-T08C | Bourns Inc. | D8, D9, D13-D16 | 6 | 8 903 | R142 |
+| BAT54SLT1G | onsemi | D10 | 1 | 4 178 134 | R142 |
+| CDSOD323-T24LC | Bourns Inc. | D11 | 1 | 10 921 |  |
+| NSVBAT54LT1G | onsemi | D12 | 1 | 89 219 | R142 |
+| MF-MSMF050/24X-2 | Bourns Inc. | F1, F3 | 2 | 866 |  |
+| MF-MSMF014-2 | Bourns Inc. | F2 | 1 | 70 919 | **Not For New Designs** (§2) |
+| ESQ-120-23-G-D | Samtec Inc. | J1 | 1 | 164 | bottom side (§2) |
+| USB4105-GF-A | GCT | J2, J14 | 2 | 275 480 |  |
+| HTSW-103-07-G-S | Samtec Inc. | J3 | 1 | 17 692 |  |
+| 1803277 | Phoenix Contact | J4 | 1 | 47 466 |  |
+| 1803293 | Phoenix Contact | J5 | 1 | 15 603 |  |
+| 60312002114503 | Würth Elektronik | J8 | 1 | 314 | R76 |
+| 1803280 | Phoenix Contact | J9 | 1 | 13 459 |  |
+| 1803332 | Phoenix Contact | J10 | 1 | 6 495 |  |
+| 1757242 | Phoenix Contact | J11 | 1 | 47 139 |  |
+| 60312002114503 | Würth Elektronik | J12 | 1 | 314 | R76 |
+| AO3400A | Alpha & Omega Semiconductor | Q1-Q5 | 5 | 767 | from Alpha & Omega; others sell copies under the number |
+| RC0603FR-1033RL | YAGEO | R1-R17 | 17 | 150 001 | R142 |
+| RC0603FR-0710KL | YAGEO | R18, R24, R26, R28-R30, R41, R45, R50, R68, R74, R76 | 12 | 429 881 |  |
+| RC0603FR-075K1L | YAGEO | R19, R20, R66, R67 | 4 | 1 104 801 |  |
+| RC0603FR-0747KL | YAGEO | R21, R71 | 2 | 6 065 000 |  |
+| RC0603FR-0768KL | YAGEO | R22 | 1 | 768 891 |  |
+| RC0603FR-10100RL | YAGEO | R23, R25, R27, R36 | 4 | 224 534 | R142 |
+| RC0603FR-074K7L | YAGEO | R32, R48, R51, R63, R73 | 5 | 1 695 191 |  |
+| RC0603FR-13100KL | YAGEO | R35, R70 | 2 | 27 264 | R142 |
+| RC0603FR-077K5L | YAGEO | R37 | 1 | 1 228 579 |  |
+| RC0603FR-071KL | YAGEO | R38, R40, R46, R56, R57 | 5 | 915 000 |  |
+| RC0603FR-07200KL | YAGEO | R39 | 1 | 68 641 |  |
+| RC0603FR-07220KL | YAGEO | R42 | 1 | 242 020 |  |
+| RC0603FR-078K2L | YAGEO | R43 | 1 | 260 558 |  |
+| RC0603FR-073K3L | YAGEO | R44 | 1 | 559 367 |  |
+| RC2512FK-071KL | YAGEO | R47 | 1 | 5 693 |  |
+| RC0603FR-0722KL | YAGEO | R49 | 1 | 217 853 |  |
+| TNPW0603100RBEEA | Vishay Dale | R53 | 1 | 127 135 | R142 |
+| TNPW060382K5BEEA | Vishay Dale | R54 | 1 | 4 985 | R142 |
+| RT0603BRD0722K1L | YAGEO | R55 | 1 | 22 383 |  |
+| RC2512FK-0743RL | YAGEO | R60, R72 | 2 | 3 980 |  |
+| RC0603FR-07680RL | YAGEO | R61 | 1 | 477 304 |  |
+| RC0603FR-071K5L | YAGEO | R62 | 1 | 142 437 |  |
+| RC0603FR-07330RL | YAGEO | R69 | 1 | 1 127 846 |  |
+| RC0603FR-0715RL | YAGEO | R75 | 1 | 128 089 |  |
+| 3314J-1-103E | Bourns Inc. | RV1 | 1 | 8 469 |  |
+| PTS645SM43SMTR92 LFS | C&K | SW1 | 1 | 166 972 |  |
+| PTS645SM43SMTR92 LFS | C&K | SW2 | 1 | 166 972 |  |
+| PIM722 | Pimoroni | U1 | 1 | none | the lab supplies it (B5) |
+| TPD2E2U06DRLR | Texas Instruments | U2, U20 | 2 | 44 913 |  |
+| AP2112K-3.3TRG1 | Diodes Incorporated | U3 | 1 | 164 780 |  |
+| SN74AHCT1G126DBVR | Texas Instruments | U4 | 1 | 23 626 |  |
+| SN74LVC1G17DBVT | Texas Instruments | U5-U7, U10, U12, U23 | 6 | 73 674 | R142; the small reel; TI's, not a copy |
+| OPA376AIDCKR | Texas Instruments | U8 | 1 | 52 336 | R143 |
+| TLV3201AIDBVT | Texas Instruments | U9 | 1 | 769 | R142; the small reel |
+| TLP291(GB-TP,SE | Toshiba | U11 | 1 | 414 776 | B1 |
+| ADS131M02IPWR | Texas Instruments | U13 | 1 | 3 339 |  |
+| TPS7B8150QDRVRQ1 | Texas Instruments | U15 | 1 | 255 | R82; the least of the chips: order early |
+| HFBR-1414TZ | Broadcom Limited | U16, U22 | 2 | 2 990 | $31.91 (2026-12-25) |
+| HFBR-2412TZ | Broadcom Limited | U17, U18 | 2 | 1 989 |  |
+| CP2105-F01-GM | Silicon Laboratories Inc. | U19 | 1 | 2 198 | R124 |
+| SN74LVC1G97DBVR | Texas Instruments | U21 | 1 | 57 913 | R132, §2 |
+| CDC6CE008192ADLER | Texas Instruments | X1 | 1 | 2 534 |  |
+
+## 3a. What nobody had in stock on 2026-12-27, and what stands in its place
+
+Fifteen order codes were at 0 or 1 at DigiKey. Each was replaced after its substitute's data sheet was compared with the figures
+in `datasheet-params.toml` and with every calculation that uses them. **The parts in the column "allowed" may be fitted
+instead**; each BOM line says so, and PCBWay reads it there. Any other substitute needs our word first.
+
+| Was | Is | Why it is equal | Allowed |
 |---|---|---|---|
-| CL32B106KBJNNNE | Samsung | C1 (replaces the discontinued GRM32ER71H106KA12L) | 235 436 |
-| CL10B105KA8NNNC | Samsung | C2, C3, C8, C15, C16, C18, C36–C38 | not shown |
-| CL10B104KB8NNNC | Samsung | 17 × 100 nF X7R | not shown |
-| CL10B224KO8NNNC | Samsung | C17 | 618 253 |
-| CC0603FRNPO9BN220 | Yageo | C10 (Cf, C0G 1 %) | 25 108 |
-| GRM1885C1H103JA01D | Murata | C19 | not shown |
-| CL21B475KAFNNNE | Samsung | C39, 4.7 µF: never 10 µF (R125) | 307 000 (2026-12-25) |
-| RC0603FR-07xxxL (15 values) | Yageo | the 0603 1 % resistors | ≥ 6 065 for every value except 22K (349) |
-| RT0603BRD07100RL, RT0603BRD0782K5L, RT0603BRD0722K1L | Yageo | R53–R55 (0.1 % thin film) | not shown |
-| RT0603BRB0710KL | Yageo | **Not on the board since R77** (it was R34, the witness pull-up, retired with J7; the row is kept as the 2026-12-07 reading). 0.1 %, 10 ppm/°C thin film, ruling R71. RT0603BRD0710KL, the 25 ppm/°C part, is Active but had 0 in stock; Panasonic ERA-3AEB103V (0.1 %, 25 ppm/°C, 145 636) is a second source | 5 986 |
-| RC2512FK-071KL | Yageo | R47 (1 W) | 11 847 |
-| RC2512FK-0743RL | Yageo | R60, R72 (1 W) | Active (2026-12-25) |
-| 3314J-1-103E | Bourns | RV1 | 8 922 |
-| MBRS140T3G | onsemi | D1 | 81 978 |
-| CDSOD323-T08LC / -T24LC | Bourns | D8, D9, D13–D16 / D11 | 45 215 / 14 055 |
-| ESD321DYAR | TI | D5–D7 | 364 801 |
-| BAT54S-7-F / BAT54-7-F | Diodes Inc. | D10 / D12 | not shown / 37 197 |
-| MF-MSMF050/24X-2 / MF-MSMF014-2 | Bourns | F1, F3 / F2 (NRND) | 866 (2026-12-25) / 82 773 |
-| AO3400A | AOS | Q1–Q5 (Q4: the reward LED's switch, R77; Q5: the stop light's, R125) | 66 945 |
-| PIM722 | Pimoroni | U1 (consigned, pre-pinned: B5) | not shown |
-| TPD2E2U06DRLR | TI | U2, U20 | 62 122 (2026-12-07, for U2) |
-| AP2112K-3.3TRG1 | Diodes Inc. | U3 | 395 444 |
-| SN74AHCT1G126DBVR | TI | U4 | 30 508 |
-| SN74LVC1G17DBVR | TI | U5–U7, U10, U12, U23 | (see §2) |
-| SN74LVC1G97DBVR | TI | U21, the stop light's gate (R132) | Active, 57 925 (2026-12-25; see §2) |
-| OPA376AIDBVR / TLV3201AIDBVR | TI | U8 / U9 | none: see 3a |
-| TLP291(GB-TP,SE | Toshiba | U11 | 428 004 (**B1**) |
-| ADS131M02IPWR | TI | U13 | 3 485 |
-| CDC6CE008192ADLER | TI | X1 | 2 598 |
-| ESQ-120-23-G-D | Samtec | J1 | 165 |
-| USB4105-GF-A | GCT | J2, J14 | 296 283 (2026-12-07, for J2) |
-| HTSW-103-07-G-S | Samtec | J3 (R58) | 8 380 |
-| 1803277, 1803293, 1803280, 1803332 | Phoenix Contact | J4, J5, J9, J10 | 49 984, 19 080, 12 210, 2 385 |
-| 1757242 | Phoenix Contact | J11 (MSTBA 5.08) | 51 171 |
-| 60312002114503 | Würth Elektronik | J8, J12 (R76; R77 took J6 and J7 off the board) | 2 000 (2026-12-13) |
-| PTS645SM43SMTR92 LFS | C&K | SW1, SW2 | 119 371 |
-| TPS7B8150QDRVRQ1 | TI | U15 (+5V_FIB regulator, R82) | status and stock UNVERIFIED (no product page read) |
-| HFBR-1414TZ | Broadcom | U16 (reward), U22 (stop light) | Active, 3 020, $31.91 (2026-12-25) |
-| HFBR-2412TZ | Broadcom | U17, U18 (witness and status receivers) | status and stock UNVERIFIED (no product page read) |
-| CP2105-F01-GM | Silicon Labs | U19 (R124) | Active, 2 198, $5.70 (2026-12-25) |
+| CL32B106KBJNNNE (C1, C27 to C29) | KYOCERA AVX 12105C106KAT4A | 10 µF, 10 %, 50 V, X7R, 1210; 2.8 mm high at most, as against 2.7. The regulators ask 1 µF or more, 5 Ω or less (U15). The AVX sheet has no DC-bias curve; see below | CL32B106KBJNNNE; TDK C3225X7R1H106K250AC |
+| CL10B105KA8NNNC (nine 1 µF) | KEMET C0603C105K3RACTU | 1 µF, 10 %, 25 V, X7R, 0603 | CL10B105KA8NNNC; TDK CGA3E1X7R1E105K080AC |
+| CL10B104KB8NNNC (seventeen 100 nF) | YAGEO CC0603KRX7R9BB104 | 100 nF, 10 %, 50 V, X7R, 0603 | CL10B104KB8NNNC |
+| GRM1885C1H103JA01D (C19) | YAGEO CC0603JRNPO9BN103 | 10 nF, 5 %, 50 V, C0G, 0603 | GRM1885C1H103JA01D; TDK C1608C0G1H103J080AA |
+| CDSOD323-T08LC (D8, D9, D13 to D16) | Bourns CDSOD323-T08C | same standoff 8 V, breakdown 8.5 V, 13.4 V at 1 A, 2 µA, 350 W, both directions, SOD-323. 3 pF, not 1 pF: by place below | CDSOD323-T08LC |
+| BAT54S-7-F (D10) | onsemi BAT54SLT1G | every maximum the same (30 V, 200 mA, VF, 2 µA, 10 pF); pins 1 A, 2 K, 3 common | BAT54S-7-F |
+| BAT54-7-F (D12) | onsemi NSVBAT54LT1G | the same; pins 1 A, 3 K | onsemi BAT54LT1G; BAT54-7-F |
+| RC0603FR-0733RL, -07100RL, -07100KL | YAGEO RC0603FR-1033RL, -10100RL, -13100KL | the same resistor: the two digits are the reel's diameter in inches | the same on any reel |
+| RT0603BRD07100RL, RT0603BRD0782K5L (R53, R54) | Vishay TNPW0603100RBEEA, TNPW060382K5BEEA | 0.1 %, 25 ppm/K, thin film, 0603; 0.11 W or more | the YAGEO parts; Panasonic ERA-3AEB101V, ERA-3AEB8252V |
+| TLV3201AIDBVR, SN74LVC1G17DBVR | TI TLV3201AIDBVT, SN74LVC1G17DBVT | the same chip and package on a small reel | the large reel, from TI |
+| OPA376AIDBVR (U8) | TI OPA376AIDCKR | the same chip in the SC70-5, **with another pin order and another footprint** (R143) | none |
 
-## 3a. What nobody had in stock, 2026-12-27, and what could replace it
+**The clamps, place by place** (3 pF where there was 1 pF):
 
-DigiKey's API (each part looked up by its order code) and Farnell's (be.farnell.com). 69 of the 102 order codes are active at DigiKey under that very code with at least
-ten times the need. **These board parts are at 0, or nearly, at DigiKey.** Nothing in the parts lists is changed: PCBWay buys through its own channels and may have them.
-**Before a replacement of another maker is used, compare its data sheet with the figures in `datasheet-params.toml`;** that isn't done yet, except where the table says "same part".
+- **D8, LICK_RAW:** behind 10 kΩ to 3.3 V, 2 pF more is 20 ns, on a signal of milliseconds. A strike still leaves the 1 kΩ and
+  D10 with 10 mA at most.
+- **D13, MASS:** a slow voltage from the mass module; through 100 Ω the corner is at 500 MHz. The clamp's slope is a little
+  lower: at 8 kV the jack stays within ±20.8 V (it was 21.5), the ADC's pins within ±0.23 V (`ch1_esd.cir`).
+- **D9, D14 and D16, 5 V lines:** beside microfarads or a divider, 2 pF is nothing. 8 V of standoff over 5.25 V.
+- **D15, LICK_MOD:** 330 Ω × 3 pF is 1 ns, on a 38 kHz square wave.
+- None of the six is on a USB data line: those have the TPD2E2U06.
 
-| Part | DigiKey | Farnell | In stock instead (DigiKey unless named) |
-|---|---|---|---|
-| **OPA376AIDBVR** (U8, the photodiode's amplifier) | 0, and 0 of the small reel -DBVT | not sold | **Same chip in another package:** OPA376AIDCKR, SC70-5, 52 336; OPA376AIDR, SOIC-8, 1 708. **Either needs a new footprint and a few new tracks** |
-| TLV3201AIDBVR (U9) | 0 | 0 | Same part on a small reel: TLV3201AIDBVT, 769 |
-| SN74LVC1G17DBVR (U5, U6, U7, U10, U12, U23) | 0 from TI | not sold | Same part: SN74LVC1G17DBVT, 73 674. Not the copy by UMW that DigiKey lists under the same number |
-| CL32B106KBJNNNE, 10 µF 50 V 1210 (C1, C27 to C29) | 0 | 74 269 | TDK C3225X7R1H106K250AC, 10 610 |
-| CL10B105KA8NNNC, 1 µF 25 V 0603 | 0 | 0 | TDK C1608X7R1E105K080AB: 0 at DigiKey, 188 072 at Farnell |
-| CL10B104KB8NNNC, 100 nF 50 V 0603 | 0 | 0 | Yageo CC0603KRX7R9BB104, 9 470 714 |
-| GRM1885C1H103JA01D, 10 nF C0G (C19) | 0 | 55 922 | TDK C1608C0G1H103J080AA, 72 574 |
-| CDSOD323-T08LC (D8, D9, D13 to D16) | 0 | 0 | CDSOD323-T08C, 8 903: the family's version that isn't low-capacitance; **check capacitance and clamping where each one stands** |
-| BAT54S-7-F (D10) | 0 | 0 | onsemi BAT54SLT1G, 4 178 134 |
-| BAT54-7-F (D12) | 1 | 86 232 | the same at Farnell |
-| RC0603FR-0733RL, -07100RL, -07100KL | 0, 1, 0 | 635 000, 2 036 641, 655 000 | the same at Farnell |
-| RT0603BRD07100RL, 100 Ω 0.1 % (R53) | 0 | 5 171 | Vishay TNPW0603100RBEEA, 127 135 |
-| RT0603BRD0782K5L, 82.5 kΩ 0.1 % (R54) | 0 | 0 | Panasonic ERA-3AEB8252V, 19 377 |
-| AO3400A (Q1 to Q5) | 767 from Alpha & Omega | not sold | enough for one board; others sell copies under the same number: order it by maker |
-| PIM722 (U1, the module; the lab supplies it) | 0 | not sold | Pimoroni's own shop: not looked up |
+**Capacitors under voltage.** X7R loses capacitance with DC, and no maker's sheet read here gives the curve. The board doesn't lean on it:
+U15 needs 1 µF of the 10 µF at 5 V, C1 and C27 are bulk on 12 V, a quarter of the rating, and the 1 µF parts see 5 V or less of 25.
 
-Also at 0 at DigiKey: the fibre cords (FODSTC50-03, FCA-M2SR-STST-03M), the front module's cable and socket (1407285, 1556854) and Raspberry Pi's SC1566. The lead times given
-for the capacitors are up to 61 weeks, so **look again on the day of the order, and put the replacements above into the request to PCBWay as allowed ones once they are compared.**
+**AO3400A** (Q1 to Q5): 767 from Alpha & Omega, for a need of 5. If it runs out, onsemi's NTR4170NT1G (30 054) will do **for Q1 to
+Q3, the ready light, only**: same pins, 30 V, ±12 V gate, 110 mΩ at 2.5 V against 48, at milliamperes. Q4 and Q5, the reward's and the stop light's,
+keep the AO3400A: their margins at rest are worked out with its threshold of 0.65 V at least, and the NTR4170N's is 0.6 V.
+
+Not read: TDK's and Panasonic's own data sheets (their sites refused the download); their parts are allowed on DigiKey's figures and are nobody's first choice here.
+**Stock is a snapshot: look again on the day of the order.**
 
 ## 4. Off-board items (in `carrier-bom-order.csv`, Reference "--")
 

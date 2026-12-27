@@ -1129,7 +1129,7 @@ Moved from the README, unchanged:
 >     - **Cable.** The photodiode run (Belden 8761, panel pigtail included) is at most 25 m
 >       (`design.pd_cable_len_max_m`); the shield's drain is bonded at the carrier only.
 
-`PD_TIA` is U8 pin 1, `PD_VTH` is RV1's wiper (U9 pin 4), and `PD_COMP` is U9 pin 1 and
+`PD_TIA` is U8 pin 4 and the test pad TP5, `PD_VTH` is RV1's wiper (U9 pin 4), and `PD_COMP` is U9 pin 1 and
 header pin 38 (the netlist). The dark/white toggle needs a full-screen flip on the host; any
 program that alternates black and white frames serves **[composed]**.
 

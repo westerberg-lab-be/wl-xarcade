@@ -1785,3 +1785,19 @@ The design's own decisions are not repeated here; these are what building it add
 - **Why:** at rest only 4.7 kΩ holds the line down, so one bridge to any driven line would light the reward's LED. GND holds it dark. `DOSE_MCU` or `DOSE_OE` alone lights nothing: U4 needs both.
 - **Cost if wrong:** at the header, a bridge from LICK, CODE10 or the recorder's 3.3 V to the line gives a reward nobody asked for; the witness line reports it. Look there with a lens (`bringup.md` §1).
 - **Superseded by:** —
+
+### R142 — The parts nobody had in stock are replaced by equal ones
+- **Decided:** the user wants a complete board at once and no measurements first (2026-12-27), so every line has to be buyable now. Fifteen order codes were at 0 or 1 at DigiKey. Fourteen get
+  an equal part: four capacitor lines (KYOCERA AVX, KEMET, YAGEO twice), Bourns' CDSOD323-T08C for the T08LC, onsemi's BAT54SLT1G and NSVBAT54LT1G for the Diodes parts, Vishay's TNPW for two
+  0.1 % resistors, three YAGEO resistors and two TI chips on another reel. `procurement-check.md` §3a gives each comparison and which parts PCBWay may fit instead. The AO3400A stays: 767 from its maker, for 5.
+- **Why:** each was compared by data sheet with the figures the calculations use, and the tests read the new figures. The one figure that differs is the clamps' capacitance, 3 pF instead of 1 pF. It matters at none
+  of their six places.
+- **Cost if wrong:** one 0603, SOT-23 or SOD-323 part changed by hand.
+- **Superseded by:** —
+
+### R143 — U8 is the OPA376 in the SC70-5
+- **Decided:** OPA376AIDCKR. The SOT-23-5 this board had, OPA376AIDBVR, is nowhere in stock, on either reel. The chip is the same; **the pins are not in the same order** (+IN 1, −IN 3, OUT 4, where the SOT-23-5 has
+  OUT 1, +IN 3, −IN 4), so symbol, footprint and tracks changed together. R39, R40 and C10 moved to the new −IN, and their corner was laid by hand. No other net's track or via moved.
+- **Why:** the other package in stock, SOIC-8, is larger and had 1 708. The corner came out shorter: 4.9 mm of track on −IN instead of 7.9, and the output needs no via.
+- **Cost if wrong:** the SC70-5 is harder to solder by hand, 0.65 mm between pins. A SOT-23-5 does not fit its place: never allow it as a substitute.
+- **Superseded by:** —

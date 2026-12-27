@@ -460,3 +460,12 @@ front of the screen, and the side boards had screw holes that met no other board
   sort that is 3 mm long. Compute the place. Don't raise its limit after the result.
 - **KiCad 10 has a rule for the mask's openings** (`solder_mask_expansion`): one part can have its own without touching its footprint, and the Gerbers follow it.
 - **A check of a short circuit needs the supply's own limit.** With "25 A, as a big supply might give", every 12 V track on the board failed. The named supply can't give more than 2 A.
+
+## Choosing parts that can be bought (2026-12-27)
+
+- **A distributor's answer without a stock figure means none.** We read it as "not shown" for three weeks, and fifteen of the board's order codes had nothing behind them. Look up the
+  stock of every line before the layout, not before the order.
+- **Two packages of one chip may have two pin orders.** The OPA376's SOT-23-5 and SC70-5 share only the supply pins. Take the pins from the sheet's drawing of the very package, and test the symbol against
+  them, with the other package as the case that must fail.
+- **The digits after a YAGEO resistor's code are the reel** (07, 10, 13 inches). When one reel is sold out, the same resistor is often there on another.
+- **One corner can be laid anew without a new search** if the rest is proved unmoved: compare the two placements footprint by footprint, and the two boards track by track (`route_carrier.carry`).
