@@ -1,0 +1,52 @@
+ASSEMBLY NOTES: WL-XARCADE CARRIER REV 2
+
+BOARD
+5 boards, 1 of them assembled. 4 layers, FR-4, 1.6 mm, ENIG, outer copper 1 oz, inner copper 1 oz, 89 x 135.5 mm.
+Lead-free assembly, turnkey, except U1, which we supply.
+Smallest clearance: 0.2 mm on every layer, except on the top layer 0.125 mm between the pads of U2 and of U20, and
+0.15 mm at the two spark gaps. The job file reads 0.0 for the inner layers: that is KiCad's job-file writer, not a rule.
+
+SOLDER MASK
+The mask openings in the files are already expanded. Do not widen them again. Every web is then 0.10 mm (4 mil) or more.
+U2's and U20's pads are 0.15 mm apart: if you cannot hold the web there, tell us before you make the boards. Do not
+remove it unasked. The spark gaps SG1 and SG2 are open on purpose. U19's centre pad has a tented 0.3 mm ground via,
+covered from below: do not fill it.
+
+PANEL
+FID1 is 2.2 mm from the top edge, FID2 2.4 mm from the right, FID3 2.5 mm from the left: add rails of 5 mm or more, with
+your own fiducials if you need them. J2 and J14 stand 0.6 mm over the bottom edge and the four fibre ports (U16, U17,
+U18, U22) 14.6 mm over the left edge: cut the rails free there, and fit the ports after the panel is broken up.
+
+U1: SUPPLIED BY US
+U1 is a customer-supplied module, already fitted with four 2.54 mm pin headers. Insert its 64 pins (0.64 mm square,
+2.54 mm tails) into U1's 1.02 mm holes from the top, with the header insulators resting on the board, and hand- or
+selective-solder them on the bottom. Do not reflow it.
+ORIENTATION: module pad A1 (the corner next to GP0/GP1/GP2) goes to U1's square pad, at the corner mark on the
+silkscreen. Any other way round puts +5V on a GPIO and destroys the module. The module fits four ways round, so please
+check this twice.
+
+J1: BOTTOM SIDE
+J1 is a through-hole socket on the BOTTOM side, opposite to every other part. Hand-solder it after reflow. Its pin 1 is
+the square pad. Please confirm its side and its turn with us before you solder it.
+
+FIBRE PORTS U16, U17, U18, U22
+Press each port's housing face against a straight edge laid along the board's left edge while soldering, so that all four
+faces are in one plane, flush with the board edge. The leads float about 0.3 mm in their holes.
+Lead soldering limit: 260 C for 10 s, 2.0 mm from the case (Broadcom AV02-0176EN). Use selective or wave soldering to that
+profile, not prolonged hand soldering.
+
+HEAT
+Through-hole GND pads join the outer copper with no thermal relief. Preheat the board, or use a hot iron with a large
+tip, and check that the solder fills the holes. The fibre ports' limit above still holds.
+
+PARTS
+Substitutes only as the BOM's "Allowed" text says; ask us about any other.
+U21 must be the SN74LVC1G97. Never the 1G57, 1G58 or 1G98: they have the same package and pins.
+U5, U6, U7, U10, U12, U23: Texas Instruments, not a second source.
+J8, J12: Würth 60312002114503, or Cinch 142-0701-201. No other.
+U19 is a QFN-24, 0.5 mm pitch, with a centre pad: X-ray or inspect its leads. Do not program it.
+D1, U11, D5 to D16 and all ICs: check pin 1 and polarity against the assembly drawings.
+
+BEFORE SHIPPING
+Send us photos of both sides, and one of U1 from above with the silkscreen corner mark in view (U1's lower left corner,
+the one nearest the STOP port, with the board's name upright).

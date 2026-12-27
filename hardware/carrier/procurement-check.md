@@ -235,24 +235,24 @@ First choice: 2 × ($13.35 + $27.33) = **$81** a kiosk. Pasternack: 2 × $69.84 
 
 ## 6. Notes for PCBWay
 
-Send these with the order, besides U1's and J1's notes in §2.
+**`pcbway-notes.txt`** is the text to send: this section with U1's and J1's notes of §2, in plain words. Change both together.
 
 - **The through-hole GND pads need heat.** The outer GND pours join them solidly, with no thermal
   relief (`connect_pads yes` in the routed board; only the inner planes have reliefs). Preheat the
   board, or use a hot iron with a large tip, and check that the solder fills the hole. U1 and
   every connector except J5 and J11 have such pads.
-- **Solder the three fibre ports against a straight edge** (U16, U17, U18, and U22 where the layout puts it; R84). Before
+- **Solder the four fibre ports against a straight edge** (U16, U17, U18 and U22; R84). Before
   soldering, press each port's housing face against a straight-edge fixture laid along the
-  board's left edge (x 76.0), so the three faces are in one plane, flush with the edge. Hold
+  board's left edge (x 76.0), so the four faces are in one plane, flush with the edge. Hold
   them there while soldering: the leads float about ±0.3 mm in their holes, and a port set back
   from the edge does not seat on the box wall.
 - **The fibre ports' leads have a soldering limit, and the receivers' COMMON pins sit in GND
   copper.** U17's and U18's COMMON pins (3 and 7) are joined to the GND pour on both outer
-  layers, with no relief, as above; U16, the transmitter, has no COMMON pin (its leads are on
+  layers, with no relief, as above; U16 and U22, the transmitters, have no COMMON pin (their leads are on
   tracks). Broadcom limits the lead soldering cycle to **260 °C for 10 s, measured 2.0 mm from
   where the leads enter the case** (AV02-0176EN p.26, the HFBR-24x2Z receivers' absolute
   maximum ratings, note a; p.19 gives the transmitter the same 260 °C and 10 s). Solder all
-  three, U16–U18, by **selective or wave soldering to that profile**, not by prolonged hand
+  four by **selective or wave soldering to that profile**, not by prolonged hand
   soldering: a hand iron held long on a pad in a pour, to fill the hole, can exceed it.
 - **The job file's inner PadToPad and PadToTrack read 0.0; the board's inner clearance is
   0.2 mm.** `carrier-job.gbrjob` lists 0.0 for both on the inner layers. The cause is KiCad's
